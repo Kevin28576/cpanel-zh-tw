@@ -17,7 +17,12 @@ ARGS=(--manual --category System --event upcp --stage post)
 [ -x "$MH" ] || { echo "錯誤：找不到 $MH，未做任何變更。"; exit 1; }
 [ -f "$HOOK" ] || { echo "錯誤：找不到 $HOOK，未做任何變更。"; exit 1; }
 
-installed() { "$MH" list 2>/dev/null | grep -qF "$HOOK"; }
+# 先把輸出存起來再比對：直接接 grep -q 會讓 manage_hooks 收到 SIGPIPE，在 pipefail 下被誤判成失敗
+installed() {
+  local out
+  out="$("$MH" list 2>/dev/null || true)$(cat /var/cpanel/hooks.yaml 2>/dev/null || true)"
+  grep -qF "$HOOK" <<<"$out"
+}
 
 if [ "${1:-}" = "--remove" ]; then
   if installed; then
