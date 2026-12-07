@@ -1,0 +1,23 @@
+{
+  "primary_goal.text": "您主要想建立什麼？",
+  "primary_goal.subtitle": "協助我們為您顯示相關的內容。",
+  "primary_goal.option.blog": "個人部落格",
+  "primary_goal.option.builder": "接案網站製作者",
+  "primary_goal.option.agency": "多網站代理商",
+  "primary_goal.option.business": "企業網站",
+  "primary_goal.option.store": "網路商店",
+  "primary_goal.option.portfolio": "作品集",
+  "primary_goal.option.other": "其他",
+  "experience_level.text": "您的經驗程度如何？",
+  "experience_level.subtitle": "我們會依您的程度提供合適的提示。",
+  "experience_level.option.not_at_all": "完全沒有經驗",
+  "experience_level.option.slightly": "略有經驗",
+  "experience_level.option.moderately": "有一些經驗",
+  "experience_level.option.very": "經驗豐富",
+  "experience_level.option.extremely": "非常有經驗",
+  "priorities.text": "您最重視什麼？",
+  "priorities.subtitle": "協助我們決定優先為您顯示哪些內容。",
+  "priorities.option.getting_started": "入門提示",
+  "priorities.option.performance": "效能分析",
+  "priorities.option.security": "安全性設定"
+}

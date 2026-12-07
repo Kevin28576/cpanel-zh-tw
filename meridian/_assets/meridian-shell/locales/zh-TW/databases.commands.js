@@ -1,0 +1,63 @@
+{
+  "databases.label": "資料庫",
+  "databases.sub": "資料庫、使用者與 phpMyAdmin。",
+  "databases.keywords": [
+    "資料庫",
+    "mysql",
+    "mariadb",
+    "postgresql",
+    "postgres",
+    "phpmyadmin",
+    "phppgadmin",
+    "db",
+    "sql"
+  ],
+  "create-database.label": "建立資料庫",
+  "create-database.sub": "建立新的資料庫。",
+  "create-database.keywords": [
+    "新增",
+    "建立",
+    "資料庫",
+    "add",
+    "new",
+    "database",
+    "mysql",
+    "mariadb",
+    "postgresql",
+    "postgres"
+  ],
+  "browse-query-database.label": "瀏覽與查詢資料庫",
+  "browse-query-database.sub": "開啟 phpMyAdmin 或 phpPgAdmin 來瀏覽資料表與執行 SQL。",
+  "browse-query-database.keywords": [
+    "瀏覽",
+    "查詢",
+    "資料表",
+    "資料庫",
+    "phpmyadmin",
+    "phppgadmin",
+    "mysql",
+    "mariadb",
+    "postgresql",
+    "postgres",
+    "browse",
+    "query",
+    "sql",
+    "tables"
+  ],
+  "database-users.label": "資料庫使用者",
+  "database-users.sub": "管理資料庫使用者與權限。",
+  "database-users.keywords": [
+    "使用者",
+    "權限",
+    "授權",
+    "資料庫使用者",
+    "mysql",
+    "postgresql",
+    "postgres",
+    "mariadb",
+    "users",
+    "privileges",
+    "permissions",
+    "grants"
+  ]
+}

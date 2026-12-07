@@ -1,0 +1,20 @@
+{
+  "autossl.started": "正在更新 SSL 憑證… 這可能需要幾分鐘。",
+  "autossl.startFailed": "無法開始更新 SSL。",
+  "autossl.done": "SSL 更新已完成",
+  "autossl.doneUnknown": "SSL 更新已完成。請查看 SSL 狀態以取得最新詳細資訊。",
+  "autossl.doneWithProblems": "SSL 更新已完成：部分網域仍需處理。請查看 SSL 狀態。",
+  "autossl.timedOut": "SSL 更新花費的時間比預期長。更新完成時您會收到通知。",
+  "autossl.doneNamed_one": "SSL 更新已完成：{{domains}} 仍需處理。",
+  "autossl.doneNamed_other": "SSL 更新已完成：{{domains}} 仍需處理。",
+  "autossl.doneCount_one": "SSL 更新已完成：{{count}} 個網域仍需處理。",
+  "autossl.doneCount_other": "SSL 更新已完成：{{count}} 個網域仍需處理。",
+  "fullBackup.started": "正在產生備份… 帳號較大時可能需要一段時間。",
+  "fullBackup.done": "備份完成",
+  "fullBackup.doneUnknown": "備份已結束。請查看「備份」分頁以取得最新詳細資訊。",
+  "fullBackup.didNotFinish": "備份未完成。請檢查「備份」分頁與備份記錄，然後再試一次。",
+  "fullBackup.timedOut": "備份花費的時間比預期長。完成時您會收到通知。",
+  "backupExtract.started": "正在解壓縮備份…",
+  "backupExtract.done": "備份已解壓縮至 {{path}}",
+  "backupExtract.failed": "無法解壓縮備份。"
+}

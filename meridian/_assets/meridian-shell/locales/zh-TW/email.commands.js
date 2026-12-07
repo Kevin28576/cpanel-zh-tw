@@ -1,0 +1,93 @@
+{
+  "email.label": "電子郵件",
+  "email.sub": "電子郵件帳號、轉寄程式與自動回覆。",
+  "email.keywords": [
+    "郵件",
+    "收件匣",
+    "帳號",
+    "電子郵件",
+    "mail",
+    "inbox",
+    "accounts"
+  ],
+  "create-email-account.label": "建立電子郵件帳號",
+  "create-email-account.sub": "在任一網域上設定新的電子郵件地址。",
+  "create-email-account.keywords": [
+    "新增",
+    "建立",
+    "電子郵件",
+    "地址",
+    "信箱",
+    "add",
+    "new",
+    "email",
+    "address",
+    "mailbox"
+  ],
+  "check-webmail.label": "查看 Webmail",
+  "check-webmail.sub": "開啟 Webmail 以閱讀與傳送電子郵件。",
+  "check-webmail.keywords": [
+    "Webmail",
+    "網頁郵件",
+    "閱讀",
+    "收件匣",
+    "read",
+    "inbox",
+    "roundcube",
+    "horde"
+  ],
+  "email-forwarders.label": "電子郵件轉寄程式",
+  "email-forwarders.sub": "將電子郵件轉寄到另一個地址。",
+  "email-forwarders.keywords": [
+    "轉寄程式",
+    "轉寄",
+    "重新導向",
+    "forwarder",
+    "forward",
+    "redirect"
+  ],
+  "autoresponders.label": "自動回覆",
+  "autoresponders.sub": "設定電子郵件自動回覆。",
+  "autoresponders.keywords": [
+    "自動回覆",
+    "自動",
+    "回覆",
+    "休假",
+    "不在辦公室",
+    "autoresponder",
+    "auto",
+    "reply",
+    "vacation",
+    "out of office"
+  ],
+  "email-filters.label": "電子郵件篩選器",
+  "email-filters.sub": "建立規則來篩選收到的郵件。",
+  "email-filters.keywords": [
+    "篩選器",
+    "規則",
+    "分類",
+    "垃圾郵件",
+    "filter",
+    "rules",
+    "sort",
+    "spam"
+  ],
+  "connect-email-to-device.label": "將電子郵件連接到裝置",
+  "connect-email-to-device.sub": "在手機或桌面用戶端上設定電子郵件。",
+  "connect-email-to-device.keywords": [
+    "連接",
+    "裝置",
+    "手機",
+    "行動裝置",
+    "郵件用戶端",
+    "connect",
+    "device",
+    "phone",
+    "mobile",
+    "outlook",
+    "thunderbird",
+    "imap",
+    "pop3",
+    "smtp"
+  ]
+}
