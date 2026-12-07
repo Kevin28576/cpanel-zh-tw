@@ -40392,7 +40392,7 @@
           <item key="Aliases:">別名:</item>
           <item key="Alignment:">對齊:</item>
           <item key="All">全部</item>
-          <item key="All (Forget Search [output,amp] Sort)">全部（忽略搜尋 [output,amp] 排序）</item>
+          <item key="All (Forget Search [output,amp] Sort)">全部（忽略搜尋與排序）</item>
           <item key="All (Forget Search/Sort)">全部（忽略搜尋／排序）</item>
           <item key="All Archives">所有封存</item>
           <item key="All DNS records updated OK">所有 DNS 記錄已成功更新</item>
@@ -41383,10 +41383,10 @@
           <item key="Contact">聯絡人</item>
           <item key="Contact Email">聯絡電子郵件</item>
           <item key="Contact Email Address">聯絡電子郵件地址</item>
-          <item key="Contact Email [output,amp] Preferences">連絡人電子郵件 [output,amp] 喜好設定</item>
+          <item key="Contact Email [output,amp] Preferences">聯絡電子郵件與偏好設定</item>
           <item key="Contact Email:">聯絡電子郵件：</item>
           <item key="Contact Information">聯絡資訊</item>
-          <item key="Contact Information [output,amp] Preferences">聯絡資訊 [output,amp] 偏好設定</item>
+          <item key="Contact Information [output,amp] Preferences">聯絡資訊與偏好設定</item>
           <item key="Contact Manager">聯絡人管理員</item>
           <item key="Contact Preferences">聯絡偏好設定</item>
           <item key="Contact [asis,cPanel]">聯絡 [asis,cPanel]</item>
@@ -42224,7 +42224,7 @@
           <item key="Edit White/Black/Ignore Lists">編輯白名單／黑名單／忽略清單</item>
           <item key="Edit Whitelist">編輯白名單</item>
           <item key="Edit Zone Templates">編輯區域範本</item>
-          <item key="Edit [output,amp] View">編輯 [output,amp] 檢視</item>
+          <item key="Edit [output,amp] View">編輯與檢視</item>
           <item key="Edit a Filter">編輯篩選條件</item>
           <item key="Edit a Filter for All Mail on Your Account.">編輯「您帳號中所有郵件」的篩選條件。</item>
           <item key="Edit a Filter for “[_1]”.">編輯「[_1]」的篩選條件。</item>
@@ -42262,7 +42262,7 @@
           <item key="Email Archiving allows you to store a copy of each message this server sends or receives.">電子郵件封存可讓您儲存此伺服器傳送或接收之每個訊息的複本。</item>
           <item key="Email Filters">電子郵件篩選器</item>
           <item key="Email Forwarders">電子郵件轉寄</item>
-          <item key="Email Forwarders [output,amp] Filters">電子郵件轉寄 [output,amp] 篩選條件</item>
+          <item key="Email Forwarders [output,amp] Filters">電子郵件轉寄與篩選條件</item>
           <item key="Email Forwarders and Filters →">電子郵件轉寄站與篩選 →</item>
           <item key="Email Forwarders →">電子郵件轉寄站 →</item>
           <item key="Email Forwarding Maintenance">電子郵件轉寄維護</item>
@@ -49149,7 +49149,7 @@
           <item key="View Styles">檢視樣式</item>
           <item key="View Transfer Session Summary">檢視傳輸工作階段摘要</item>
           <item key="View Trash">檢視垃圾桶</item>
-          <item key="View [output,amp] Edit">檢視 [output,amp] 編輯</item>
+          <item key="View [output,amp] Edit">檢視與編輯</item>
           <item key="View all the accounts after removing the current filter.">移除目前的篩選條件後，檢視所有帳號。</item>
           <item key="View all the accounts matching the current filter.">檢視符合目前篩選條件的所有帳號。</item>
           <item key="View all the items matching the current filter.">檢視符合目前篩選條件的所有項目。</item>
@@ -49351,7 +49351,7 @@
           <item key="While the scan runs, do not create, transfer, or restore new user accounts.">掃描執行期間，請勿建立、轉移或還原新的使用者帳號。</item>
           <item key="Whitelist">白名單</item>
           <item key="Whitelist Management">白名單管理</item>
-          <item key="Whitelist [output,amp] Deliver">列於白名單 [output,amp] 傳送</item>
+          <item key="Whitelist [output,amp] Deliver">加入白名單並遞送</item>
           <item key="Whitelist and Deliver">加入白名單並遞送</item>
           <item key="Whitelist and deliver all messages from this sender.">將此寄件者的所有郵件加入白名單並遞送。</item>
           <item key="Whitelist and deliver this message from this sender.">將此寄件者的這封郵件加入白名單並遞送。</item>
@@ -52495,7 +52495,7 @@
           <item key="Aliases:">別名：</item>
           <item key="Alignment:">對齊方式：</item>
           <item key="All">全部</item>
-          <item key="All (Forget Search [output,amp] Sort)">全部（忽略搜尋 [output,amp] 排序）</item>
+          <item key="All (Forget Search [output,amp] Sort)">全部（忽略搜尋與排序）</item>
           <item key="All (Forget Search/Sort)">全部（忽略搜尋／排序）</item>
           <item key="All Archives">所有封存</item>
           <item key="All DNS records updated OK">所有 DNS 記錄已成功更新</item>
@@ -53531,7 +53531,7 @@
           <item key="Calendar Delegation">行事曆委派</item>
           <item key="Calendar Manual Settings">行事曆手動設定</item>
           <item key="Calendar Owner">行事曆擁有者</item>
-          <item key="Calendar [output,amp] Contacts Manual Settings">行事曆 [output,amp] 聯絡人手動設定</item>
+          <item key="Calendar [output,amp] Contacts Manual Settings">行事曆與聯絡人手動設定</item>
           <item key="Calendars and Contacts">行事曆與聯絡人</item>
           <item key="Calendars and Contacts Configuration">行事曆與聯絡人設定</item>
           <item key="Calendars and Contacts Configuration for: [_1]">[_1] 的行事曆與聯絡人設定</item>
@@ -53556,7 +53556,7 @@
           <item key="Cancel Rule Deletion">取消刪除規則</item>
           <item key="Cancel Search">取消搜尋</item>
           <item key="Cancel Submission">取消送出</item>
-          <item key="Cancel [output,amp] Exit">取消 [output,amp] 離開</item>
+          <item key="Cancel [output,amp] Exit">取消並離開</item>
           <item key="Cancel account removals ([_1])">取消移除帳號（[_1]）</item>
           <item key="Cancel and Exit">取消並離開</item>
           <item key="Cancel apply for new [asis,PHP].">取消套用新的 [asis,PHP]。</item>
@@ -54351,10 +54351,10 @@
           <item key="Contact Email">聯絡電子郵件</item>
           <item key="Contact Email (optional)">聯絡電子郵件（選填）</item>
           <item key="Contact Email Address">聯絡電子郵件地址</item>
-          <item key="Contact Email [output,amp] Preferences">聯絡電子郵件 [output,amp] 偏好設定</item>
+          <item key="Contact Email [output,amp] Preferences">聯絡電子郵件與偏好設定</item>
           <item key="Contact Email:">聯絡電子郵件：</item>
           <item key="Contact Information">聯絡資訊</item>
-          <item key="Contact Information [output,amp] Preferences">聯絡資訊 [output,amp] 偏好設定</item>
+          <item key="Contact Information [output,amp] Preferences">聯絡資訊與偏好設定</item>
           <item key="Contact Information:">聯絡資訊：</item>
           <item key="Contact Information[comment,title]">聯絡資訊[comment,title]</item>
           <item key="Contact Manager">聯絡人管理員</item>
@@ -55076,7 +55076,7 @@
           <item key="Define the match limit of the [asis,Perl Compatible Regular Expressions] library.">定義 [asis,Perl Compatible Regular Expressions] 函式庫的比對上限。</item>
           <item key="Define the match limit recursion of the [asis,Perl Compatible Regular Expressions] library.">定義 [asis,Perl Compatible Regular Expressions] 函式庫的比對遞迴上限。</item>
           <item key="Delegate">委派</item>
-          <item key="Delegate access rights for a user’s calendar [output,amp] contacts to other users.">將使用者的行事曆[output,amp]聯絡人存取權限委派給其他使用者。</item>
+          <item key="Delegate access rights for a user’s calendar [output,amp] contacts to other users.">將使用者的行事曆與聯絡人存取權限委派給其他使用者。</item>
           <item key="Delegate access rights for a user’s calendars to other users.">將使用者的行事曆存取權限委派給其他使用者。</item>
           <item key="Delegate administrative privileges to the selected user(s).">將管理權限委派給選定的使用者。</item>
           <item key="Delegated to [_1], [_2], [_3], [_4], and [quant,_5,other,others].">已委派給 [_1]、[_2]、[_3]、[_4] 及其他 [quant,_5,位,位]。</item>
@@ -55731,7 +55731,7 @@
           <item key="Earlier versions of Nautilus will not allow you to access Web Disk (WebDAV) shares.">較舊版本的 Nautilus 無法存取 Web Disk（WebDAV）分享。</item>
           <item key="Earlier versions of [asis,Nautilus] do not allow access to Web Disk shares.">較舊版本的 [asis,Nautilus] 無法存取 Web Disk 分享。</item>
           <item key="Easier to recover from disk failure.">更容易從磁碟故障中復原。</item>
-          <item key="Easy [output,amp] Powerful">簡單[output,amp]強大</item>
+          <item key="Easy [output,amp] Powerful">簡單又強大</item>
           <item key="Easy management right inside your [asis,WHM] interface.">在您的 [asis,WHM] 介面中即可輕鬆管理。</item>
           <item key="EasyApache (Apache Update)">EasyApache（Apache 更新）</item>
           <item key="Ecommerce Store">電子商務商店</item>
@@ -55806,7 +55806,7 @@
           <item key="Edit [asis,PHP-FPM]">編輯 [asis,PHP-FPM]</item>
           <item key="Edit [asis,SQL] Configuration">編輯 [asis,SQL] 設定</item>
           <item key="Edit [output,abbr,MX,Mail eXchange] Entries">編輯 [output,abbr,MX,Mail eXchange] 項目</item>
-          <item key="Edit [output,amp] View">編輯 [output,amp] 檢視</item>
+          <item key="Edit [output,amp] View">編輯與檢視</item>
           <item key="Edit a Filter">編輯篩選條件</item>
           <item key="Edit a Filter for All Mail on Your Account.">編輯「您帳號中所有郵件」的篩選條件。</item>
           <item key="Edit a Filter for “[_1]”.">編輯「[_1]」的篩選條件。</item>
@@ -55872,7 +55872,7 @@
           <item key="Email Disk Usage">電子郵件磁碟使用量</item>
           <item key="Email Filters">電子郵件篩選器</item>
           <item key="Email Forwarders">電子郵件轉寄</item>
-          <item key="Email Forwarders [output,amp] Filters">電子郵件轉寄 [output,amp] 篩選條件</item>
+          <item key="Email Forwarders [output,amp] Filters">電子郵件轉寄與篩選條件</item>
           <item key="Email Forwarders and Filters →">電子郵件轉發器與篩選條件→</item>
           <item key="Email Forwarders →">電子郵件轉發器→</item>
           <item key="Email Forwarding Maintenance">電子郵件轉寄維護</item>
@@ -59161,7 +59161,7 @@
           <item key="Modify Suspended Account Page">修改帳號暫停頁面</item>
           <item key="Modify Transfer Configuration Options for “[_1]”.">修改「[_1]」的轉移設定選項。</item>
           <item key="Modify [asis,cPanel amp() WHM] News">修改 [asis,cPanel amp() WHM] 消息</item>
-          <item key="Modify [output,amp] Create Locales">修改 [output,amp] 建立語系</item>
+          <item key="Modify [output,amp] Create Locales">修改與建立語系</item>
           <item key="Modify a Subdomain">修改子網域</item>
           <item key="Modify an Account">修改帳號</item>
           <item key="Modify an existing Cart">修改現有購物車</item>
@@ -60270,7 +60270,7 @@
           <item key="Password Strength ([output,block,Why?,style,display: inline,id,_1,class,action_link]):">密碼強度（[output,block,為什麼？,style,display: inline,id,_1,class,action_link]）：</item>
           <item key="Password Strength Configuration">密碼強度設定</item>
           <item key="Password Strength:">密碼強度：</item>
-          <item key="Password [output,amp] Security">密碼[output,amp]安全性</item>
+          <item key="Password [output,amp] Security">密碼與安全性</item>
           <item key="Password cannot be empty.">密碼不可留空。</item>
           <item key="Password cannot contain spaces.">密碼不可包含空白字元。</item>
           <item key="Password cannot have spaces.">密碼不可包含空白字元。</item>
@@ -62547,7 +62547,7 @@
           <item key="Show Associated Subdomains">顯示相關聯的子網域</item>
           <item key="Show Available Modules">顯示可用模組</item>
           <item key="Show Backups">顯示備份</item>
-          <item key="Show Blocked [output,amp] Failed">顯示已封鎖 [output,amp] 失敗</item>
+          <item key="Show Blocked [output,amp] Failed">顯示已封鎖與失敗</item>
           <item key="Show Control Data">顯示控制資料</item>
           <item key="Show Current Disk Usage">顯示目前磁碟使用量</item>
           <item key="Show Current Running Processes">顯示目前執行中的處理程序</item>
@@ -70222,7 +70222,7 @@
           <item key="View [asis,DS] Records for key “[_1]”">檢視金鑰「[_1]」的 [asis,DS] 記錄</item>
           <item key="View [asis,SSL] Certificate">檢視 [asis,SSL] 憑證</item>
           <item key="View [asis,SSL] certificate[comment, this is button text to view an SSL certificate]">檢視 [asis,SSL] 憑證[comment, this is button text to view an SSL certificate]</item>
-          <item key="View [output,amp] Edit">檢視 [output,amp] 編輯</item>
+          <item key="View [output,amp] Edit">檢視與編輯</item>
           <item key="View a [output,acronym,DKIM,DomainKeys Identified Mail] Private Key">檢視 [output,acronym,DKIM,DomainKeys Identified Mail] 私密金鑰</item>
           <item key="View all packages[comment,no punctuation needed for button text]">檢視所有方案[comment,no punctuation needed for button text]</item>
           <item key="View all the accounts after removing the current filter.">移除目前的篩選條件後，檢視所有帳號。</item>
@@ -70412,7 +70412,7 @@
           <item key="We have automatically retrieved your Access [asis,ID], IP address, [asis,SSH] username and [asis,SSH] port to facilitate this access. You may edit these values later in the [asis,cPanel Customer Portal].">為便於此存取，我們已自動取得您的 Access [asis,ID]、IP 位址、[asis,SSH] 使用者名稱與 [asis,SSH] 連接埠。您稍後可在 [asis,cPanel 客戶入口網站] 中編輯這些值。</item>
           <item key="We have deprecated the Change Language interface and will remove it in a future release.">我們已將「變更語言」介面列為棄用，並將在未來版本中移除。</item>
           <item key="We have deprecated the Contact Information interface and will remove it in a future release. Use the [output,url,_1,Account Preferences,data-testid,accountPreferencesLink] interface to change your contact information.">我們已將「聯絡資訊」介面列為棄用，並將在未來版本中移除。請改用[output,url,_1,帳號偏好設定,data-testid,accountPreferencesLink]介面來變更您的聯絡資訊。</item>
-          <item key="We have deprecated the Password [output,amp] Security interface and will remove it in a future release. Use the [output,url,_1,Account Preferences,data-testid,accountPreferencesLink] interface to update your password.">我們已將「密碼[output,amp]安全性」介面列為棄用，並將在未來版本中移除。請改用[output,url,_1,帳號偏好設定,data-testid,accountPreferencesLink]介面來更新您的密碼。</item>
+          <item key="We have deprecated the Password [output,amp] Security interface and will remove it in a future release. Use the [output,url,_1,Account Preferences,data-testid,accountPreferencesLink] interface to update your password.">我們已將「密碼與安全性」介面列為棄用，並將在未來版本中移除。請改用[output,url,_1,帳號偏好設定,data-testid,accountPreferencesLink]介面來更新您的密碼。</item>
           <item key="We have deprecated the [asis,Sectigo] [asis,AutoSSL] provider. It will no longer function at a future date.">我們已將 [asis,Sectigo] [asis,AutoSSL] 提供者列為棄用。它將在未來某個日期停止運作。</item>
           <item key="We have deprecated the [output,em,WordPress Site Software] interface and will remove it in a future release.">我們已將 [output,em,WordPress 網站軟體] 介面列為棄用，並將在未來版本中移除。</item>
           <item key="We have deprecated the [output,url,_1,Paper Lantern,target,PLRemoval] theme and will remove it in the future.">我們已將 [output,url,_1,Paper Lantern,target,PLRemoval] 主題列為棄用，並將在未來移除。</item>
@@ -70704,7 +70704,7 @@
           <item key="Whitelist (Emails [output,strong,Always] Allowed)">白名單（[output,strong,一律]允許的電子郵件）</item>
           <item key="Whitelist Management">白名單管理</item>
           <item key="Whitelist Selected Countries">將所選國家加入白名單</item>
-          <item key="Whitelist [output,amp] Deliver">白名單 [output,amp] 遞送</item>
+          <item key="Whitelist [output,amp] Deliver">加入白名單並遞送</item>
           <item key="Whitelist and Deliver">加入白名單並遞送</item>
           <item key="Whitelist and deliver all messages from this sender.">將此寄件者的所有郵件加入白名單並遞送。</item>
           <item key="Whitelist and deliver this message from this sender.">將此寄件者的這封郵件加入白名單並遞送。</item>
@@ -73505,7 +73505,7 @@
           <item key="[asis,syslog] System Logger Daemon">[asis,syslog] 系統記錄常駐程式</item>
           <item key="[asis,tail_logs] only accepts relative file paths; “[_1]” is not a relative path.">[asis,tail_logs] 僅接受相對檔案路徑；「[_1]」不是相對路徑。</item>
           <item key="[asis,traceroute] [asis,tracert] [asis,dns] lookup [asis,dig][comment,search text keywords]">[asis,traceroute] [asis,tracert] [asis,dns] 查詢 [asis,dig][comment,search text keywords]</item>
-          <item key="[asis,updatecontact] update contact information primary email [asis,setlang] change language account preferences consent privacy notification system position change password [output,amp] security [comment,search text keywords]">[asis,updatecontact] 更新聯絡資訊 主要電子郵件 [asis,setlang] 變更語言 帳號偏好設定 同意 隱私 通知系統 位置 變更密碼 [output,amp] 安全性 [comment,search text keywords]</item>
+          <item key="[asis,updatecontact] update contact information primary email [asis,setlang] change language account preferences consent privacy notification system position change password [output,amp] security [comment,search text keywords]">[asis,updatecontact] 更新聯絡資訊 主要電子郵件 [asis,setlang] 變更語言 帳號偏好設定 同意 隱私 通知系統 位置 變更密碼 安全性 [comment,search text keywords]</item>
           <item key="[asis,urchin] [output,abbr,stats,statistics][comment,search text keywords]">[asis,urchin] [output,abbr,stats,統計資料][comment,search text keywords]</item>
           <item key="[asis,user@example.com]">[asis,user@example.com]</item>
           <item key="[asis,webalizer] [output,abbr,stats,statistics] [asis,ftp][comment,search text keywords]">[asis,webalizer] [output,abbr,stats,統計資料] [asis,ftp][comment,search text keywords]</item>
