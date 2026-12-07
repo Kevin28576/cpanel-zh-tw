@@ -1,4 +1,5 @@
 {
+  "actionResultCard.emptyValue": "無",
   "actionResultCard.label": "帳號資料",
   "alert.close": "關閉",
   "assistantLauncher.ask": "詢問 AI",
@@ -169,7 +170,9 @@
   "header.accountMenuFor": "{{username}} 的帳號選單",
   "header.aiAssistant": "AI 助理",
   "header.colorMode": "色彩模式",
+  "header.contactSupport": "聯絡支援",
   "header.cpanelHome": "cPanel 首頁",
+  "header.documentation": "說明文件",
   "header.help": "說明",
   "header.notifications": "通知",
   "header.notificationsWithCount_one": "通知（{{count}}）",

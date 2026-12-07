@@ -2,3 +2,6 @@
 *.md text eol=lf
 *.js text eol=lf
 *.xml -text
+upstream/** text eol=lf
+*.json text eol=lf
+*.pl text eol=lf

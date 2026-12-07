@@ -59,6 +59,8 @@
   "hubs.files": "檔案",
   "hubs.databases": "資料庫",
   "hubs.websites": "網站",
+  "hubs.security": "安全性",
+  "hubs.preferences": "偏好設定",
   "disabled.title": "無法使用 AI 助理",
   "disabled.notEnabled": "此伺服器未啟用 AI 助理，請聯絡您的管理員。",
   "disabled.notAuthorized": "您沒有使用 AI 助理的權限。",

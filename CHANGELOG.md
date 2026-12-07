@@ -2,6 +2,28 @@
 
 版本號格式：`v<對應的 cPanel 版本>-<修訂次數>`。
 
+## v138.0.36-1 — 2026-12-08
+
+對應 cPanel & WHM 138.0.36。
+
+### Meridian 主題
+- 新增 244 條字串的翻譯，主要是：Node.js 應用程式的健康狀態與診斷、Nova for WordPress 編輯、電子郵件轉寄程式頁面，
+  以及各列表的搜尋功能；新增 `extension-runtime.js`（共 30 個檔案、4,817 條字串）。
+- 更新 6 條英文原文有修改的譯文。
+- 移除 33 條新版已不再使用的字串。
+
+### cPanel / WHM 翻譯（`whm/zh_tw.xml`）
+- **修正**：v138.0.18-1 把中文也寫進了 `en.yaml` 與 `queue/pending.yaml` 兩個英文區塊，匯入後英文介面會顯示中文。
+  本版把這兩個區塊還原成官方原本的內容（外掛字串的鍵保留、值留空），繁中翻譯只寫在 zh_tw 的兩個區塊。
+  用過 v138.0.18-1 的主機，重新上傳 XML 無法修正，請執行新增的 `scripts/repair-en-locale.sh`
+  （把伺服器上這兩個英文語系檔的值清回空白並重建英文語系資料庫，會先備份）。
+
+### 其他
+- 新增 `scripts/check-upstream.sh` 與 `upstream/` 基準線：cPanel 更新後比對官方有沒有新增或修改字串、修補腳本有沒有失敗，
+  有變更就在 GitHub 自動開 PR（需要設定 Fine-grained 權杖，見 README 第 7 步）。
+- 新增 `scripts/install-update-hook.sh` 與 `scripts/postupcp-hook.sh`：用 cPanel 的 Standardized Hooks（`System::upcp` post）
+  在每次 cPanel 更新後自動重新套用 Meridian 繁中、語言選單名稱與「試用 Meridian」彈窗的修改。
+
 ## v138.0.18-1 — 2026-12-07
 
 對應 cPanel & WHM 138.0.18。

@@ -16,6 +16,7 @@
 
 | 版本 | 對應 cPanel | 說明 |
 |---|---|---|
+| [v138.0.36-1](CHANGELOG.md) | 138.0.36 | Meridian 新增 244 條字串的翻譯；cPanel 更新後自動重新套用 |
 | [v138.0.18-1](CHANGELOG.md) | 138.0.18 | 第一版 |
 
 目前版本也寫在 [`VERSION`](VERSION)。不同版本的 cPanel 大多也能用，但新增的字串會是英文，腳本遇到格式不同時會停下來、不做任何修改。
@@ -28,6 +29,10 @@
 | `meridian/` | Meridian 主題繁中翻譯檔（`_assets/meridian-shell/locales/zh-TW/*.js`）與安裝腳本 `apply-zh-tw.sh` |
 | `scripts/apply-locale-names.sh` | 修改語言選單上的中文名稱 |
 | `scripts/apply-meridian-promo.sh` | 讓「試用 Meridian」彈窗把 zh_tw 當成已支援的語言 |
+| `scripts/install-update-hook.sh` | 註冊 cPanel 掛勾，更新後自動重新套用第 3～5 步並檢查官方變更（執行的是 `scripts/postupcp-hook.sh`） |
+| `scripts/repair-en-locale.sh` | 修正用過 v138.0.18-1 XML 後英文介面變中文的問題 |
+| `scripts/check-upstream.sh` | 比對官方字串有沒有新增或修改；有變更就在 GitHub 開 PR |
+| `upstream/` | 比對用的基準線（每條英文字串的雜湊值，不含 cPanel 原文）與歷次變更報告 |
 | `docs/zh_tw-changes.txt` | 這一版和 cPanel 原本繁中翻譯的差異對照（英文原文／舊譯／新譯） |
 
 ## 安裝
@@ -39,8 +44,14 @@
 1. 先到 WHM「**Locales → Locale XML Download**」下載目前的 `zh_tw.xml` 留作備份（要還原時上傳這份即可）。
 2. 到「**Locales → Locale XML Upload**」上傳本倉庫的 `whm/zh_tw.xml`。
 
-> XML 裡同一條字串會出現在好幾個區塊（`en.yaml`、`pending.yaml`、官方 `zh_tw.yaml`、`/var/cpanel/locale.local/zh_tw.yaml`）。
-> 本機自訂區塊會覆寫其他區塊，所以這份檔案把新翻譯寫進了所有區塊；自己修改時也要每個區塊都改，否則不會生效。
+> XML 裡同一條字串會出現在好幾個區塊。繁中翻譯寫在 `zh_tw.yaml` 與 `/var/cpanel/locale.local/zh_tw.yaml` 兩個區塊，
+> 自己修改時兩個都要改，否則會被本機自訂區塊的舊值蓋掉。
+> `en.yaml` 與 `queue/pending.yaml` 是**英文語系**，值保持空白（代表顯示英文原文），**不要填中文**，否則英文介面也會變成中文。
+
+> ⚠️ **用過 v138.0.18-1 的 `whm/zh_tw.xml` 請注意**：那一版把中文也寫進了英文區塊，選英文的使用者會看到中文。
+> 重新上傳 XML **無法**修正（匯入不會用空白值覆蓋已有的值），請在取得本倉庫（第 2 步）後執行：
+> `bash /root/cpanel-zh-tw/scripts/repair-en-locale.sh`
+> 之後用 `https://你的主機:2083/?locale=en` 確認登入頁是英文。
 
 ### 2. 在伺服器上取得本倉庫
 
@@ -78,6 +89,48 @@ bash /root/cpanel-zh-tw/scripts/apply-meridian-promo.sh
 在 `/usr/local/cpanel/Cpanel/Plugins/Components/cpanel/all/MeridianThemePromo.pm` 的 `@SUPPORTED_LOCALES` 加上 `zh_tw`，並重新啟動 cpsrvd。
 請先完成第 3 步，否則繁中使用者切到 Meridian 會看到英文。
 
+### 6. cPanel 更新後自動重新套用與檢查（建議）
+
+```bash
+bash /root/cpanel-zh-tw/scripts/install-update-hook.sh
+```
+
+用 cPanel 官方的 Standardized Hooks 註冊 `System::upcp`（post）掛勾。之後每次 cPanel 更新完成，會自動：
+
+1. 重跑第 3～5 步的腳本。
+2. 執行 `scripts/check-upstream.sh`，比對官方有沒有新增或修改字串、第 3～5 步的腳本有沒有因為官方改寫法而失敗。
+   有設定第 7 步的 GitHub 權杖就自動開 PR；沒設定的話，報告存在 `/var/log/cpanel-zh-tw-reports/`。
+
+結果寫在 `/var/log/cpanel-zh-tw.log`。不會修改 `/usr/local/cpanel/scripts/postupcp`；掛勾執行失敗也不會影響更新本身。
+
+掛勾執行的是 `/root/cpanel-zh-tw/` 裡的腳本，裝好後請不要移動或刪除這個資料夾。
+要移除掛勾：`bash /root/cpanel-zh-tw/scripts/install-update-hook.sh --remove`。
+
+### 7. 官方有變更時自動開 PR（選用）
+
+1. 在 GitHub 建立 **Fine-grained personal access token**（Settings → Developer settings → Personal access tokens → Fine-grained tokens）：
+   - Repository access：**Only select repositories** → 只選 `cpanel-zh-tw`
+   - Permissions：**Contents** Read and write、**Pull requests** Read and write（其他都不用）
+   - 設一個到期日，到期前更新權杖。
+2. 在伺服器上把權杖存成只有 root 能讀的檔案（執行後貼上權杖，按 Enter，再按 Ctrl+D）：
+
+```bash
+install -d -m 700 /root/.config/cpanel-zh-tw
+( umask 077; printf "GITHUB_TOKEN=%s
+" "$(cat)" > /root/.config/cpanel-zh-tw/github.env )
+```
+
+3. 手動試一次（只看報告、不開 PR）：`bash /root/cpanel-zh-tw/scripts/check-upstream.sh --dry-run`
+
+開出來的 PR 只更新 `upstream/` 的基準線與報告，分支名稱是 `upstream/<cPanel 版本>`，同一個版本只會開一次。
+補完翻譯、合併 PR 之後，在伺服器上更新：
+
+```bash
+cd /root/cpanel-zh-tw && git pull && bash meridian/apply-zh-tw.sh
+```
+
+伺服器**不會自動 `git pull`**：比對時只讀取 GitHub 上最新的基準線資料，不會執行下載的程式，避免 GitHub 帳號外洩時被拿來在伺服器上執行指令。
+
 ### 腳本的安全措施
 
 三支腳本都會：
@@ -89,7 +142,10 @@ bash /root/cpanel-zh-tw/scripts/apply-meridian-promo.sh
 ## cPanel 更新之後
 
 cPanel 更新（upcp）可能會把上面修改過的系統檔案換回原版，介面就會變回英文或原本的名稱。
-這時重新執行第 3～5 步的腳本即可。第 1 步匯入的翻譯存在 `/var/cpanel/locale.local/`，一般不會被更新覆蓋。
+裝了第 6 步的掛勾就會自動處理；沒裝的話，重新執行第 3～5 步的腳本即可。第 1 步匯入的翻譯存在 `/var/cpanel/locale.local/`，一般不會被更新覆蓋。
+
+更新到新版 cPanel 時，Meridian 可能新增字串，這些字串在本倉庫發布對應版本之前會顯示英文（第 7 步會自動開 PR 通知）。
+更新本倉庫：`cd /root/cpanel-zh-tw && git pull`，再執行一次 `bash meridian/apply-zh-tw.sh`。
 
 ## 還原
 

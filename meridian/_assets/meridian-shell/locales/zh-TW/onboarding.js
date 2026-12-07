@@ -96,6 +96,7 @@
   "welcome.heading": "您的網站從這裡開始",
   "welcome.skipToDashboard": "略過並前往儀表板",
   "welcome.subtitle": "我們會在幾分鐘內帶您設定網域、電子郵件和網站。",
+  "wizard.pageTitle": "網站設定",
   "wpInstall.ariaLabel": "WordPress 安裝進度",
   "wpInstall.atCapacity": "您一次最多只能在 {{count}} 個網站上安裝 WordPress。請等待其中一項安裝完成後再試一次。",
   "wpInstall.chooseDifferent": "選擇其他網域",

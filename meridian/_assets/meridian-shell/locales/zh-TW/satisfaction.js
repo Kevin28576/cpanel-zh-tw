@@ -19,6 +19,8 @@
   "question.first_email_created": "為您的電子郵件設定體驗評分。",
   "title.sitejet_website_published": "發布網站的過程還順利嗎？",
   "question.sitejet_website_published": "為您的 Sitejet 發布體驗評分。",
+  "title.ai_app_hosting_deployed": "部署應用程式的過程還順利嗎？",
+  "question.ai_app_hosting_deployed": "請為 AI 應用程式代管的部署體驗評分。",
   "title.first_wordpress_work": "您的 WordPress 網站進行得如何？",
   "question.first_wordpress_work": "為您的 WordPress 使用體驗評分。"
 }
