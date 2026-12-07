@@ -16,6 +16,7 @@
 
 | 版本 | 對應 cPanel | 說明 |
 |---|---|---|
+| [v138.0.36-2](CHANGELOG.md) | 138.0.36 | 新增 14 條外掛選單名稱翻譯 |
 | [v138.0.36-1](CHANGELOG.md) | 138.0.36 | Meridian 新增 244 條字串的翻譯；cPanel 更新後自動重新套用 |
 | [v138.0.18-1](CHANGELOG.md) | 138.0.18 | 第一版 |
 
@@ -156,6 +157,7 @@ cPanel 更新（upcp）可能會把上面修改過的系統檔案換回原版，
 ## 已知限制
 
 下列字串不在語系 XML 裡，這個方式翻不到，會維持英文：
+- SocialBee（社群媒體管理）頁面內的主要內容
 - 頁尾的 Privacy Policy 連結、首頁的 cPanel AI 橫幅
 - Monitoring、WP Toolkit 等外掛自帶的 JavaScript 字串
 

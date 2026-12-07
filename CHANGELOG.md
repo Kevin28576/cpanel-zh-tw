@@ -2,6 +2,18 @@
 
 版本號格式：`v<對應的 cPanel 版本>-<修訂次數>`。
 
+## v138.0.36-2 — 2026-12-08
+
+對應 cPanel & WHM 138.0.36。
+
+### cPanel / WHM 翻譯（`whm/zh_tw.xml`）
+- 新增 14 條外掛選單名稱的繁中翻譯：社群媒體管理（SocialBee）、WordPress 管理、資源使用量、選擇 PHP 版本、
+  設定 Node.js／Python／Ruby 應用程式、SitePad 網站建置工具、Softaculous 應用程式安裝工具、LiteSpeed 快取管理員、X-Ray 應用程式。
+  AccelerateWP、Backuply、Imunify360、JetBackup 5 為品牌名稱，維持英文。
+
+### 其他
+- 修正 `scripts/install-update-hook.sh`：已安裝的掛勾被誤判為註冊失敗。
+
 ## v138.0.36-1 — 2026-12-08
 
 對應 cPanel & WHM 138.0.36。
