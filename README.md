@@ -71,7 +71,7 @@ bash /root/cpanel-zh-tw/meridian/apply-zh-tw.sh
 ```
 
 腳本會：
-- 在 Meridian 的語言清單（`assets/src.js`）加上 `zh-TW`，原檔備份成 `src.js.bak-日期時間`。
+- 在 Meridian 的語言清單加上 `zh-TW`。清單所在的檔案會依內容自動尋找（目前是 `assets/index.js`，舊版是 `src.js`），原檔備份成 `<檔名>.bak-日期時間`，只保留最新 3 份。
 - 把翻譯檔複製到 `/usr/local/cpanel/base/frontend/meridian/_assets/meridian-shell/locales/zh-TW/`，權限比照官方的 `en`。
 
 ### 4. 語言選單名稱（選用）

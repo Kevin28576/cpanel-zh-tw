@@ -153,5 +153,9 @@
   "wpInstall.php.serverTooOld": "這台伺服器的 PHP 版本是 {{current}}，但 WordPress 需要 PHP {{required}} 或更新版本。",
   "wpInstall.php.domainTooOld": "{{domain}} 使用 PHP {{current}}，但 WordPress 需要 PHP {{required}} 或更新版本。請在網站設定中變更 PHP 版本，然後重新設定 WordPress。",
   "wpInstall.php.unknown": "WordPress 需要 PHP {{required}} 或更新版本，而這台伺服器的 PHP 版本不符合要求。",
-  "wpInstall.tryAgain": "再試一次"
+  "wpInstall.tryAgain": "再試一次",
+  "builder.webAppLimitReached": "已達應用程式數量上限（{{used}}/{{max}}）。請移除一個應用程式後再建立新的。",
+  "builder.webAppLimitReachedNoCounts": "已達應用程式數量上限。請移除一個應用程式後再建立新的。",
+  "wpInstall.replacementWarning_one": "取代 {{domain}} 上的網站會永久刪除這個安裝的檔案、資料庫與資料庫使用者：{{sites}}。此動作無法復原。",
+  "wpInstall.replacementWarning_other": "取代 {{domain}} 上的網站會永久刪除這些安裝的檔案、資料庫與資料庫使用者：{{sites}}。此動作無法復原。"
 }

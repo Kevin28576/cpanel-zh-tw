@@ -228,5 +228,11 @@
   "createToken.copied": "已複製",
   "createToken.copy": "複製",
   "createToken.copyWarning": "請立即複製此權杖，之後將無法再次查看。",
-  "createToken.done": "完成"
+  "createToken.done": "完成",
+  "mcp.linked.claudeCodeLabel": "Claude Code",
+  "mcp.linked.codexLabel": "Codex",
+  "mcp.linked.connectorDescription": "用這個網址新增自訂連接器，並在出現提示時登入您的 WebPros 帳號。",
+  "mcp.linked.connectorLabel": "從 Claude 或 ChatGPT 連線",
+  "mcp.linked.manualSetupToggle": "手動設定",
+  "page.extensionTabLoading": "正在載入分頁"
 }

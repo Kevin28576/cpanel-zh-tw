@@ -243,5 +243,6 @@
   "selectDbForUsers.userCount_one": "{{count}} 位使用者",
   "selectDbForUsers.userCount_other": "{{count}} 位使用者",
   "selectDbForUsers.engine.mysql": "MySQL",
-  "selectDbForUsers.engine.postgresql": "PostgreSQL"
+  "selectDbForUsers.engine.postgresql": "PostgreSQL",
+  "detail.extensionTabLoading": "正在載入分頁"
 }
