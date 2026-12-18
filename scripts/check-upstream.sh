@@ -69,23 +69,28 @@ if [ "$DRY" = 1 ]; then
   exit 0
 fi
 
+# 用變更內容產生識別碼：同樣的變更每次都得到同一個（不會重複開 PR），
+# 同一個 cPanel 版本裡 Meridian 外掛又更新時會得到新的（會再開一個 PR）
+CID="$(cat "$TMP/out/upstream/"* "$TMP/out/report.md" | sha1sum | cut -c1-8)"
+ID="$VER-$CID"
+
 mkdir -p "$REPORT_DIR" && chmod 700 "$REPORT_DIR"
-cp "$TMP/out/report.md" "$REPORT_DIR/$VER.md"
+cp "$TMP/out/report.md" "$REPORT_DIR/$ID.md"
 
 if [ "$HAVE_TOKEN" != 1 ]; then
-  echo "發現官方變更，但沒有設定 GitHub 權杖（$CONF），不開 PR。報告：$REPORT_DIR/$VER.md"
+  echo "發現官方變更，但沒有設定 GitHub 權杖（$CONF），不開 PR。報告：$REPORT_DIR/$ID.md"
   exit 0
 fi
 if [ "$BASE" != "$TMP/repo" ]; then
-  echo "發現官方變更，但連不到 GitHub，不開 PR。報告：$REPORT_DIR/$VER.md"
+  echo "發現官方變更，但連不到 GitHub，不開 PR。報告：$REPORT_DIR/$ID.md"
   exit 1
 fi
 GIT_NAME="${GIT_AUTHOR_NAME:-Kevin28576}"
 GIT_EMAIL="${GIT_AUTHOR_EMAIL:-89570292+Kevin28576@users.noreply.github.com}"
-BRANCH="upstream/$VER"
+BRANCH="upstream/$ID"
 
 if [ -n "$("$GIT" ls-remote --heads "$URL" "$BRANCH")" ]; then
-  echo "分支 $BRANCH 已經存在（這個版本的 PR 開過了），略過。報告：$REPORT_DIR/$VER.md"
+  echo "分支 $BRANCH 已經存在（同樣的變更已經開過 PR），略過。報告：$REPORT_DIR/$ID.md"
   exit 0
 fi
 
@@ -93,7 +98,7 @@ cd "$TMP/repo"
 "$GIT" checkout -q -b "$BRANCH"
 mkdir -p upstream/reports
 cp "$TMP/out/upstream/"* upstream/
-cp "$TMP/out/report.md" "upstream/reports/$VER.md"
+cp "$TMP/out/report.md" "upstream/reports/$ID.md"
 "$GIT" add upstream
 "$GIT" -c user.name="$GIT_NAME" -c user.email="$GIT_EMAIL" commit -q -m "$(read_json title)"
 "$GIT" push -q origin "$BRANCH"

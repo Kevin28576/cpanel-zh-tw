@@ -124,7 +124,7 @@ install -d -m 700 /root/.config/cpanel-zh-tw
 
 3. 手動試一次（只看報告、不開 PR）：`bash /root/cpanel-zh-tw/scripts/check-upstream.sh --dry-run`
 
-開出來的 PR 只更新 `upstream/` 的基準線與報告，分支名稱是 `upstream/<cPanel 版本>`，同一個版本只會開一次。
+開出來的 PR 只更新 `upstream/` 的基準線與報告，分支名稱是 `upstream/<cPanel 版本>-<變更識別碼>`。同樣的變更只會開一次 PR；同一個 cPanel 版本裡 Meridian 外掛又更新的話，會再開一個新的 PR。
 補完翻譯、合併 PR 之後，在伺服器上更新：
 
 ```bash
