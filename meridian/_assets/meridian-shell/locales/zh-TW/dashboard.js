@@ -129,5 +129,8 @@
   "actions.viewPerformance.actionLabel": "檢視統計資料",
   "actions.connectMcp.label": "連接 MCP 伺服器",
   "actions.connectMcp.description": "設定連線，讓 AI 助理能透過 Model Context Protocol 操作您的帳號。",
-  "actions.connectMcp.actionLabel": "連接"
+  "actions.connectMcp.actionLabel": "連接",
+  "statCards.showLess": "顯示較少",
+  "statCards.showMore_one": "再顯示 {{count}} 項",
+  "statCards.showMore_other": "再顯示 {{count}} 項"
 }

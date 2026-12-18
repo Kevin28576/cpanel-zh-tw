@@ -558,5 +558,7 @@
   "confirmStep.covers": "憑證涵蓋：",
   "confirmStep.skipped": "將略過（不在此伺服器上）：",
   "confirmStep.matchingKey.found": "已在儲存空間中找到相符的私密金鑰。",
-  "confirmStep.matchingKey.missing": "儲存空間中找不到相符的私密金鑰。"
+  "confirmStep.matchingKey.missing": "儲存空間中找不到相符的私密金鑰。",
+  "advanced.ssh.backToAddWebsite": "返回新增網站",
+  "hub.extensionTabLoading": "正在載入分頁"
 }

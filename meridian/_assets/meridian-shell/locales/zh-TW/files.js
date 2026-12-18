@@ -18,7 +18,6 @@
   "tab.diskUsage": "磁碟使用量",
   "tab.backups": "備份",
   "stat.diskUsage.title": "磁碟使用量",
-  "stat.diskUsage.loading": "載入中…",
   "stat.diskUsage.usedOfLimit": "已使用 {{used}}，上限 {{limit}}",
   "stat.diskUsage.unlimited": "無限制儲存空間",
   "stat.diskUsage.action": "管理磁碟使用量",
@@ -36,7 +35,6 @@
   "stat.lastBackup.title": "上次備份",
   "stat.lastBackup.never": "從未備份",
   "stat.lastBackup.action": "管理備份",
-  "stat.value.placeholder": "–",
   "stat.barAriaLabel": "{{title}}：{{percent}}%",
   "backupHook.alreadyRunning": "已有備份正在執行。請等它完成後再開始新的備份。",
   "backupHook.deleteFailed": "無法刪除備份。",
@@ -394,5 +392,6 @@
   "fileManager.toast.uploaded_one": "已上傳 {{count}} 個檔案",
   "fileManager.toast.uploaded_other": "已上傳 {{count}} 個檔案",
   "fileManager.toast.downloadStarted": "已開始下載。請查看瀏覽器的下載項目。",
-  "fileManager.toast.trashEmptied": "垃圾桶已清空"
+  "fileManager.toast.trashEmptied": "垃圾桶已清空",
+  "hub.extensionTabLoading": "正在載入分頁"
 }

@@ -12,7 +12,6 @@
   "table.columns.reset": "重設為自動",
   "hub.title": "效能",
   "hub.subtitle": "帳號指標與最佳化。",
-  "metrics.gridLabel": "效能指標",
   "tabs.byWebsites": "依網站",
   "tabs.recentErrors": "最近的錯誤",
   "bandwidthCard.title": "頻寬",
@@ -67,5 +66,6 @@
   "errors.loadData": "無法載入資料。",
   "errors.loadDomains": "無法載入網域。",
   "errors.loadResourceUsage": "無法載入資源使用量。",
-  "errors.loadSiteBreakdown": "無法載入網站明細。"
+  "errors.loadSiteBreakdown": "無法載入網站明細。",
+  "hub.extensionTabLoading": "正在載入分頁"
 }

@@ -451,5 +451,6 @@
   "webmail.loaderConnecting": "正在連線至網頁郵件…",
   "webmail.loaderLoadingAria": "載入中",
   "webmail.failedCloseTabHint": "您可以關閉此分頁，並從電子郵件帳號頁面再試一次。",
-  "webmail.genericError": "發生錯誤"
+  "webmail.genericError": "發生錯誤",
+  "detail.extensionTabLoading": "正在載入分頁"
 }
