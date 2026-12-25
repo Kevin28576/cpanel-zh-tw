@@ -12,6 +12,9 @@ set -euo pipefail
 REPO="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
 HOOK="$REPO/scripts/postupcp-hook.sh"
 MH=/usr/local/cpanel/bin/manage_hooks
+DNF_ROOT=/etc/dnf/universal-hooks/multi_pkgs/transaction   # cPanel 內建的 dnf 掛勾
+DNF_DIR="$DNF_ROOT/imunify-ui__WILDCARD__"
+DNF_LINK="$DNF_DIR/900-cpanel-zh-tw.sh"
 ARGS=(--manual --category System --event upcp --stage post)
 
 [ -x "$MH" ] || { echo "錯誤：找不到 $MH，未做任何變更。"; exit 1; }
@@ -25,6 +28,10 @@ installed() {
 }
 
 if [ "${1:-}" = "--remove" ]; then
+  if [ -L "$DNF_LINK" ]; then
+    rm -f "$DNF_LINK"; rmdir --ignore-fail-on-non-empty "$DNF_DIR"
+    echo "已移除 Imunify 更新後自動套用的掛勾。"
+  fi
   if installed; then
     "$MH" delete script "$HOOK" "${ARGS[@]}"
     echo "已移除更新後自動套用的掛勾。"
@@ -41,6 +48,15 @@ else
   "$MH" add script "$HOOK" "${ARGS[@]}"
   installed || { echo "錯誤：註冊掛勾失敗，請執行 $MH list 檢查。"; exit 1; }
   echo "已安裝掛勾：每次 cPanel 更新完成後會自動執行 $HOOK"
+fi
+# Imunify 的介面套件和 cPanel 分開更新，用 dnf 掛勾在套件更新後立刻重新套用
+if [ -d "$DNF_ROOT" ]; then
+  chmod 700 "$REPO/imunify/dnf-hook.sh"
+  mkdir -p "$DNF_DIR"
+  ln -sfn "$REPO/imunify/dnf-hook.sh" "$DNF_LINK"
+  echo "已安裝掛勾：Imunify 介面套件更新後會自動重新套用繁體中文。"
+else
+  echo "找不到 $DNF_ROOT，Imunify 的繁中只會在 cPanel 更新後重新套用。"
 fi
 echo "執行紀錄會寫在 /var/log/cpanel-zh-tw.log。"
 echo "注意：掛勾執行的是這個資料夾裡的腳本，請不要移動或刪除 $REPO。"

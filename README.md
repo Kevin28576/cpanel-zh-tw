@@ -5,9 +5,10 @@
 - 把 cPanel / WHM 的繁中翻譯全部校對過，統一成臺灣慣用語（帳號、網域、憑證、重新導向…）。
 - 為新版 **Meridian** 主題加上繁體中文。官方目前（cPanel v138）沒有提供繁中，這份是我們自己翻譯的。
 - 把語言選單裡的「中文（台湾）」改成「繁體中文（臺灣）」、「中文」改成「简体中文」。
+- 為 **Imunify360 / ImunifyAV** 加上繁體中文。官方只有簡體中文，繁中使用者原本會看到簡體。
 - 讓 Jupiter 首頁的「試用 Meridian」彈窗把繁中視為已支援的語言，不再提示「您的語言尚未支援」。
 
-> 這是非官方的社群專案，與 cPanel / WebPros 沒有隸屬關係。
+> 這是非官方的社群專案，與 cPanel / WebPros、CloudLinux / Imunify 沒有隸屬關係。
 
 ## 版本
 
@@ -16,6 +17,7 @@
 
 | 版本 | 對應 cPanel | 說明 |
 |---|---|---|
+| [v138.0.37-3](CHANGELOG.md) | 138.0.37 | 新增 Imunify360 繁體中文 |
 | [v138.0.36-3](CHANGELOG.md) | 138.0.36 | 「密碼&安全性」等 16 條譯文改用中文連接詞 |
 | [v138.0.36-2](CHANGELOG.md) | 138.0.36 | 新增 14 條外掛選單名稱翻譯 |
 | [v138.0.36-1](CHANGELOG.md) | 138.0.36 | Meridian 新增 244 條字串的翻譯；cPanel 更新後自動重新套用 |
@@ -29,6 +31,7 @@
 |---|---|
 | `whm/zh_tw.xml` | WHM 語系 XML，從 WHM 上傳匯入 |
 | `meridian/` | Meridian 主題繁中翻譯檔（`_assets/meridian-shell/locales/zh-TW/*.js`）與安裝腳本 `apply-zh-tw.sh` |
+| `imunify/` | Imunify360 / ImunifyAV 繁中翻譯檔（`zh-tw.json`）與安裝腳本 `apply-zh-tw.sh` |
 | `scripts/apply-locale-names.sh` | 修改語言選單上的中文名稱 |
 | `scripts/apply-meridian-promo.sh` | 讓「試用 Meridian」彈窗把 zh_tw 當成已支援的語言 |
 | `scripts/install-update-hook.sh` | 註冊 cPanel 掛勾，更新後自動重新套用第 3～5 步並檢查官方變更（執行的是 `scripts/postupcp-hook.sh`） |
@@ -91,6 +94,15 @@ bash /root/cpanel-zh-tw/scripts/apply-meridian-promo.sh
 在 `/usr/local/cpanel/Cpanel/Plugins/Components/cpanel/all/MeridianThemePromo.pm` 的 `@SUPPORTED_LOCALES` 加上 `zh_tw`，並重新啟動 cpsrvd。
 請先完成第 3 步，否則繁中使用者切到 Meridian 會看到英文。
 
+### Imunify360 / ImunifyAV 繁中（選用，有安裝才需要）
+
+```bash
+bash /root/cpanel-zh-tw/imunify/apply-zh-tw.sh
+```
+
+在 WHM、Jupiter、Meridian 的 Imunify 介面加上繁中，重新整理頁面即可看到。還原：加上 `--remove`。
+曾在 Imunify 選單裡手動選過語言的使用者會沿用原本的選擇，請在選單改選「繁體中文」。
+
 ### 6. cPanel 更新後自動重新套用與檢查（建議）
 
 ```bash
@@ -99,9 +111,11 @@ bash /root/cpanel-zh-tw/scripts/install-update-hook.sh
 
 用 cPanel 官方的 Standardized Hooks 註冊 `System::upcp`（post）掛勾。之後每次 cPanel 更新完成，會自動：
 
-1. 重跑第 3～5 步的腳本。
+1. 重跑第 3～5 步與 Imunify 的腳本。
 2. 執行 `scripts/check-upstream.sh`，比對官方有沒有新增或修改字串、第 3～5 步的腳本有沒有因為官方改寫法而失敗。
    有設定第 7 步的 GitHub 權杖就自動開 PR；沒設定的話，報告存在 `/var/log/cpanel-zh-tw-reports/`。
+
+Imunify 的介面套件和 cPanel 分開更新，所以另外用 cPanel 內建的 dnf universal-hooks，在套件更新後立刻重新套用繁中。
 
 結果寫在 `/var/log/cpanel-zh-tw.log`。不會修改 `/usr/local/cpanel/scripts/postupcp`；掛勾執行失敗也不會影響更新本身。
 
@@ -167,5 +181,5 @@ cPanel 更新（upcp）可能會把上面修改過的系統檔案換回原版，
 ## 授權與聲明
 
 - 本倉庫的**腳本**與**我們撰寫的翻譯**以 [MIT License](LICENSE) 授權。
-- 語系檔中的英文原文、官方既有翻譯，以及 cPanel、WHM、Meridian、Jupiter 等名稱與商標，版權屬 cPanel, L.L.C. / WebPros International, LLC 所有，不在上述授權範圍內。
+- 語系檔中的英文原文、官方既有翻譯，以及 cPanel、WHM、Meridian、Jupiter 等名稱與商標，版權屬 cPanel, L.L.C. / WebPros International, LLC 所有；Imunify360 相關原文與商標屬 CloudLinux 所有，不在上述授權範圍內。
 - 腳本會修改 cPanel 的系統檔案，使用風險自負；修改後的系統不在 cPanel 官方支援範圍。

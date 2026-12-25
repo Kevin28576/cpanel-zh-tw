@@ -1,0 +1,3202 @@
+{
+  "Not cleaned up: malicious file ID(s) {ids}: scan results that may change them are being saved. Refresh the list and try again in a moment.": "未清理：惡意檔案 ID {ids}：正在儲存可能會變更這些檔案狀態的掃描結果。請重新整理清單，稍後再試一次。",
+  "Not cleaned up: malicious file ID(s) {ids}: the results of the scan that found them again could not be saved, so they are not in the list. Scan the files again.": "未清理：惡意檔案 ID {ids}：掃描再次發現這些檔案，但結果無法儲存，因此未列在清單中。請重新掃描這些檔案。",
+  "Not cleaned up: malicious file ID(s) {ids} are no longer in the list. A scan may have just updated it: refresh the list and try again.": "未清理：惡意檔案 ID {ids} 已不在清單中，可能是剛完成的掃描更新了清單。請重新整理清單後再試一次。",
+  "Not cleaned up: files whose scan results are still being saved. Try again in a moment.": "未清理：部分檔案的掃描結果仍在儲存中。請稍後再試一次。",
+  "Not cleaned up: files a scan found again whose results could not be saved, so they are not in the list. Scan them again.": "未清理：掃描再次發現部分檔案，但結果無法儲存，因此未列在清單中。請重新掃描這些檔案。",
+  "Not cleaned up: files a scan has just listed under another account, as their owner changed. Refresh the list.": "未清理：部分檔案的擁有者已變更，掃描剛將其列在另一個帳號下。請重新整理清單。",
+  "The other files are queued for cleanup.": "其他檔案已排入清理佇列。",
+  "common": {
+    "add": "新增",
+    "addPort": "新增連接埠",
+    "apply": "套用",
+    "cancel": "取消",
+    "remove": "移除"
+  },
+  "actions": {
+    "addToIgnoreList": "加入忽略清單並回報誤判 ",
+    "sendFalsePositives": "回報誤判 ",
+    "cleanup": "清理{count, plural, =0{} other{項目}}",
+    "delete": "永久刪除",
+    "grantFullAccess": "授予完整存取權",
+    "group": "群組動作",
+    "moveToBlack": "移至黑名單",
+    "moveToDrop": "移至封鎖清單",
+    "moveToQuarantine": "移至隔離區",
+    "moveToWhite": "移至白名單",
+    "other": "其他動作",
+    "removeFullAccess": "移除完整存取權",
+    "restoreFromQuarantine": "從隔離區還原",
+    "scopeToLocal": "將範圍變更為本機",
+    "scopeToGroup": "將範圍變更為群組",
+    "restoreOriginal": "還原原始{count, plural, =0{內容} other{項目}}",
+    "tryToRestore": "嘗試從備份還原乾淨版本",
+    "viewFile": "檢視項目"
+  },
+  "table": {
+    "dynamicColumns": "欄位設定",
+    "confirmDialog": "儲存",
+    "importantFields": "此欄位為重要欄位，無法隱藏。",
+    "dialogTitle": "欄位設定"
+  },
+  "attributions": {
+    "license": "授權條款",
+    "link": "連結",
+    "name": "名稱"
+  },
+  "backup": {
+    "date": {
+      "everyDay": "每天",
+      "first": "第一個",
+      "fourth": "第四個",
+      "friday": "星期五",
+      "last": "最後一個",
+      "lastDay": "最後一天",
+      "monday": "星期一",
+      "mondayToFriday": "星期一至星期五",
+      "ofEachMonth": "（每月）",
+      "saturday": "星期六",
+      "second": "第二個",
+      "sunday": "星期日",
+      "third": "第三個",
+      "thursday": "星期四",
+      "tuesday": "星期二",
+      "wednesday": "星期三",
+      "onStartup": "系統啟動時",
+      "onShutdown": "系統關機時",
+      "timeSinceBackupHours": "距離上次備份 {count, plural, other{# 小時}}",
+      "timeSinceBackupDays": "距離上次備份 {count, plural, other{# 天}}"
+    },
+    "systems": {
+      "acronis": "Acronis Backup",
+      "cloudlinux": "CloudLinux Backup",
+      "cloudlinux_on_premise": "CloudLinux Backup On-Premises",
+      "cpanel": "cPanel 備份",
+      "directadmin": "DirectAdmin 備份",
+      "plesk": "Plesk 備份",
+      "clusterlogics": "Clusterlogics Backup"
+    },
+    "time": {
+      "at": "，於 {startAt}",
+      "repeat": " 從 {from} 到 {to}，每 {intervalType, select, minutes{{repeatInterval, plural, other{# 分鐘}}} hours{{repeatInterval, plural, other{# 小時}}} other{}}重複一次"
+    }
+  },
+  "blockedPorts": {
+    "addIpToPortModal": {
+      "commentPlaceholder": "輸入說明",
+      "confirmText": "新增 IP／子網路",
+      "ipPlaceholder": "輸入 IP",
+      "title": "新增 IP／子網路"
+    },
+    "addItemTab": {
+      "commentPlaceholder": "輸入註解",
+      "ipsNote": "以逗號分隔的 IP 或子網路清單（CIDR 格式）。",
+      "ipsPlaceholder": "白名單 IP",
+      "portNote": "除了下方欄位指定的 IP 之外，此連接埠將對所有 IP 封鎖。",
+      "portPlaceholder": "連接埠",
+      "tcp": "TCP",
+      "udp": "UDP"
+    },
+    "notifications": {
+      "ipAdded": "已成功將 IP {ip} 新增至連接埠 {port}",
+      "ipDeleteConfirm": "從連接埠 {port} 刪除 IP {ip}",
+      "ipDeleted": "已成功從連接埠 {port} 刪除 IP {ip}",
+      "ipPortCommentEdited": "已成功編輯連接埠 {port} 中 IP {ip} 的註解",
+      "portAdded": "已新增連接埠 {port}{count, plural, =0{} other{（IP：{ip}）}}",
+      "portCommentEdited": "已成功編輯連接埠 {port} 的註解",
+      "portDeleteConfirm": "刪除連接埠 {port}{count, plural, =0{} other{，包含以下 IP：}}",
+      "portDeleted": "已成功刪除連接埠 {port}"
+    },
+    "table": {
+      "filterByIp": "依 IP 篩選",
+      "headers": {
+        "ips": "白名單 IP",
+        "note": "備註",
+        "port": "連接埠"
+      },
+      "ipsTooltip": "此連接埠不封鎖的 IP 清單",
+      "loadMore": "載入更多"
+    },
+    "defaultBlocking": {
+      "title": "預設封鎖模式",
+      "options": {
+        "open": "全部開放，指定項目除外",
+        "close": "全部關閉，指定項目除外"
+      }
+    },
+    "tcpInbound": {
+      "title": "TCP 傳入連接埠",
+      "description": "開放 TCP 傳入流量的連接埠清單，以逗號分隔（{ipVersion}）"
+    },
+    "tcpOutbound": {
+      "title": "TCP 傳出連接埠",
+      "description": "開放 TCP 傳出流量的連接埠清單，以逗號分隔（{ipVersion}）"
+    },
+    "udpInbound": {
+      "title": "UDP 傳入連接埠",
+      "description": "開放 UDP 傳入流量的連接埠清單，以逗號分隔（{ipVersion}）"
+    },
+    "udpOutbound": {
+      "title": "UDP 傳出連接埠",
+      "description": "開放 UDP 傳出流量的連接埠清單，以逗號分隔（{ipVersion}）"
+    },
+    "confirmModal": {
+      "description": "您即將切換為封鎖模式，除了下列連接埠之外，所有連接埠都會被封鎖。請確認 SSH 與主機控制台的連接埠已加入開放清單。",
+      "aboutItems": "下列連接埠將對 {ipVersion} 開放：",
+      "titles": "注意！",
+      "confirms": "套用",
+      "tableTitles": {
+        "portsType": "連接埠類型",
+        "ports": "開放的連接埠",
+        "tcpInbound": "TCP 傳入",
+        "tcpOutbound": "TCP 傳出",
+        "udpInbound": "UDP 傳入",
+        "udpOutbound": "UDP 傳出"
+      }
+    },
+    "submit": "套用"
+  },
+  "comingSoon": {
+    "teaser": "這項功能即將推出"
+  },
+  "country": {
+    "AD": "安道爾",
+    "AE": "阿拉伯聯合大公國",
+    "AF": "阿富汗",
+    "AG": "安地卡及巴布達",
+    "AI": "安圭拉",
+    "AL": "阿爾巴尼亞",
+    "AM": "亞美尼亞",
+    "AO": "安哥拉",
+    "AQ": "南極洲",
+    "AR": "阿根廷",
+    "AS": "美屬薩摩亞",
+    "AT": "奧地利",
+    "AU": "澳洲",
+    "AW": "阿魯巴",
+    "AX": "奧蘭群島",
+    "AZ": "亞塞拜然",
+    "BA": "波士尼亞與赫塞哥維納",
+    "BB": "巴貝多",
+    "BD": "孟加拉",
+    "BE": "比利時",
+    "BF": "布吉納法索",
+    "BG": "保加利亞",
+    "BH": "巴林",
+    "BI": "蒲隆地",
+    "BJ": "貝南",
+    "BL": "聖巴瑟米",
+    "BM": "百慕達",
+    "BN": "汶萊",
+    "BO": "玻利維亞",
+    "BQ": "波奈、聖佑達修斯及沙巴",
+    "BR": "巴西",
+    "BS": "巴哈馬",
+    "BT": "不丹",
+    "BW": "波札那",
+    "BY": "白俄羅斯",
+    "BZ": "貝里斯",
+    "CA": "加拿大",
+    "CC": "科科斯（基林）群島",
+    "CD": "剛果民主共和國",
+    "CF": "中非共和國",
+    "CG": "剛果共和國",
+    "CH": "瑞士",
+    "CI": "象牙海岸",
+    "CK": "庫克群島",
+    "CL": "智利",
+    "CM": "喀麥隆",
+    "CN": "中國",
+    "CO": "哥倫比亞",
+    "CR": "哥斯大黎加",
+    "CU": "古巴",
+    "CV": "維德角",
+    "CW": "古拉索",
+    "CX": "聖誕島",
+    "CY": "賽普勒斯",
+    "CZ": "捷克",
+    "DE": "德國",
+    "DJ": "吉布地",
+    "DK": "丹麥",
+    "DM": "多米尼克",
+    "DO": "多明尼加",
+    "DZ": "阿爾及利亞",
+    "EC": "厄瓜多",
+    "EE": "愛沙尼亞",
+    "EG": "埃及",
+    "ER": "厄利垂亞",
+    "ES": "西班牙",
+    "ET": "衣索比亞",
+    "FI": "芬蘭",
+    "FJ": "斐濟",
+    "FK": "福克蘭群島",
+    "FM": "密克羅尼西亞聯邦",
+    "FO": "法羅群島",
+    "FR": "法國",
+    "GA": "加彭",
+    "GB": "英國",
+    "GD": "格瑞那達",
+    "GE": "喬治亞",
+    "GF": "法屬圭亞那",
+    "GG": "根西",
+    "GH": "迦納",
+    "GI": "直布羅陀",
+    "GL": "格陵蘭",
+    "GM": "甘比亞",
+    "GN": "幾內亞",
+    "GP": "瓜地洛普",
+    "GQ": "赤道幾內亞",
+    "GR": "希臘",
+    "GS": "南喬治亞與南三明治群島",
+    "GT": "瓜地馬拉",
+    "GU": "關島",
+    "GW": "幾內亞比索",
+    "GY": "蓋亞那",
+    "HK": "香港",
+    "HN": "宏都拉斯",
+    "HR": "克羅埃西亞",
+    "HT": "海地",
+    "HU": "匈牙利",
+    "ID": "印尼",
+    "IE": "愛爾蘭",
+    "IL": "以色列",
+    "IM": "曼島",
+    "IN": "印度",
+    "IO": "英屬印度洋領地",
+    "IQ": "伊拉克",
+    "IR": "伊朗",
+    "IS": "冰島",
+    "IT": "義大利",
+    "JE": "澤西",
+    "JM": "牙買加",
+    "JO": "約旦",
+    "JP": "日本",
+    "KE": "肯亞",
+    "KG": "吉爾吉斯",
+    "KH": "柬埔寨",
+    "KI": "吉里巴斯",
+    "KM": "葛摩",
+    "KN": "聖克里斯多福及尼維斯",
+    "KP": "北韓",
+    "KR": "南韓",
+    "KW": "科威特",
+    "KY": "開曼群島",
+    "KZ": "哈薩克",
+    "LA": "寮國",
+    "LB": "黎巴嫩",
+    "LC": "聖露西亞",
+    "LI": "列支敦斯登",
+    "LK": "斯里蘭卡",
+    "LR": "賴比瑞亞",
+    "LS": "賴索托",
+    "LT": "立陶宛",
+    "LU": "盧森堡",
+    "LV": "拉脫維亞",
+    "LY": "利比亞",
+    "MA": "摩洛哥",
+    "MC": "摩納哥",
+    "MD": "摩爾多瓦",
+    "ME": "蒙特內哥羅",
+    "MF": "法屬聖馬丁",
+    "MG": "馬達加斯加",
+    "MH": "馬紹爾群島",
+    "MK": "北馬其頓",
+    "ML": "馬利",
+    "MM": "緬甸",
+    "MN": "蒙古",
+    "MO": "澳門",
+    "MP": "北馬利安納群島",
+    "MQ": "馬丁尼克",
+    "MR": "茅利塔尼亞",
+    "MS": "蒙哲臘",
+    "MT": "馬爾他",
+    "MU": "模里西斯",
+    "MV": "馬爾地夫",
+    "MW": "馬拉威",
+    "MX": "墨西哥",
+    "MY": "馬來西亞",
+    "MZ": "莫三比克",
+    "NA": "納米比亞",
+    "NC": "新喀里多尼亞",
+    "NE": "尼日",
+    "NF": "諾福克島",
+    "NG": "奈及利亞",
+    "NI": "尼加拉瓜",
+    "NL": "荷蘭",
+    "NO": "挪威",
+    "NP": "尼泊爾",
+    "NR": "諾魯",
+    "NU": "紐埃",
+    "NZ": "紐西蘭",
+    "OM": "阿曼",
+    "PA": "巴拿馬",
+    "PE": "秘魯",
+    "PF": "法屬玻里尼西亞",
+    "PG": "巴布亞紐幾內亞",
+    "PH": "菲律賓",
+    "PK": "巴基斯坦",
+    "PL": "波蘭",
+    "PM": "聖皮耶與密克隆",
+    "PN": "皮特肯群島",
+    "PR": "波多黎各",
+    "PS": "巴勒斯坦",
+    "PT": "葡萄牙",
+    "PW": "帛琉",
+    "PY": "巴拉圭",
+    "QA": "卡達",
+    "RE": "留尼旺",
+    "RO": "羅馬尼亞",
+    "RS": "塞爾維亞",
+    "RU": "俄羅斯",
+    "RW": "盧安達",
+    "SA": "沙烏地阿拉伯",
+    "SB": "索羅門群島",
+    "SC": "塞席爾",
+    "SD": "蘇丹",
+    "SE": "瑞典",
+    "SG": "新加坡",
+    "SH": "聖赫勒拿",
+    "SI": "斯洛維尼亞",
+    "SJ": "斯瓦巴與揚馬延",
+    "SK": "斯洛伐克",
+    "SL": "獅子山",
+    "SM": "聖馬利諾",
+    "SN": "塞內加爾",
+    "SO": "索馬利亞",
+    "SR": "蘇利南",
+    "SS": "南蘇丹",
+    "ST": "聖多美普林西比",
+    "SV": "薩爾瓦多",
+    "SX": "荷屬聖馬丁",
+    "SY": "敘利亞",
+    "SZ": "史瓦帝尼",
+    "TC": "土克凱可群島",
+    "TD": "查德",
+    "TF": "法屬南方領地",
+    "TG": "多哥",
+    "TH": "泰國",
+    "TJ": "塔吉克",
+    "TK": "托克勞",
+    "TL": "東帝汶",
+    "TM": "土庫曼",
+    "TN": "突尼西亞",
+    "TO": "東加",
+    "TR": "土耳其",
+    "TT": "千里達及托巴哥",
+    "TV": "吐瓦魯",
+    "TW": "臺灣",
+    "TZ": "坦尚尼亞",
+    "UA": "烏克蘭",
+    "UG": "烏干達",
+    "UM": "美國本土外小島嶼",
+    "US": "美國",
+    "UY": "烏拉圭",
+    "UZ": "烏茲別克",
+    "VA": "梵蒂岡",
+    "VC": "聖文森及格瑞那丁",
+    "VE": "委內瑞拉",
+    "VG": "英屬維京群島",
+    "VI": "美屬維京群島",
+    "VN": "越南",
+    "VU": "萬那杜",
+    "WF": "瓦利斯及富圖納",
+    "WS": "薩摩亞",
+    "XK": "科索沃",
+    "YE": "葉門",
+    "YT": "馬約特",
+    "ZA": "南非",
+    "ZM": "尚比亞",
+    "ZW": "辛巴威"
+  },
+  "dashboard": {
+    "recommendations": {
+      "status": {
+        "title": "防護狀態",
+        "issuesCount": "{count, plural, other{個問題}}",
+        "poor": {
+          "title": "不佳",
+          "subtitle": "伺服器未受保護"
+        },
+        "medium": {
+          "title": "中等",
+          "subtitle": "伺服器有一些問題"
+        },
+        "good": {
+          "title": "良好",
+          "subtitle": "伺服器已受到完整保護"
+        },
+        "unknown": {
+          "title": "未知",
+          "subtitle": "未知"
+        }
+      },
+      "lists": {
+        "title": "該怎麼做？",
+        "updateInterval": "每天更新",
+        "no": "目前沒有建議事項",
+        "titles": {
+          "poor": "重要",
+          "medium": "中等",
+          "good": "選用"
+        }
+      }
+    },
+    "charts": {
+      "events": "事件：{numberOfEvents}",
+      "incidents": "資安事件",
+      "timeFrom": "從：{from}",
+      "timeTo": "至：{to}",
+      "total": "總計"
+    },
+    "haveNewIncidents": "您有新的資安事件",
+    "incidents": {
+      "abuserIp": "濫用者 IP",
+      "addIpToBlack": "將 IP 加入黑名單",
+      "byAbuserIpTooltip": "按一下即可依 IP 搜尋",
+      "descriptionIp": "說明／IP",
+      "descriptionWidget": "說明",
+      "details": {
+        "abuser": "濫用者",
+        "domain": "網域",
+        "rule": "規則",
+        "sensor": "感測器"
+      },
+      "differentSensorsTooltip": "不同感測器的資安事件採用不同的嚴重性等級。",
+      "disableAction": "停用規則",
+      "domainWidget": "網域",
+      "eventTypeWidget": "事件類型",
+      "headers": {
+        "country": "國家／地區",
+        "date": "日期",
+        "event": "事件",
+        "ip": "IP",
+        "numberOfTimes": "次數",
+        "severity": "嚴重性"
+      },
+      "mappedTooltip": "OSSEC 的等級已對應至 ModSecurity 的等級。",
+      "modal": {
+        "commaSeparatedWarning": "若只要針對部分網域停用此規則，請在這裡輸入網域清單，並以逗號分隔。",
+        "confirmText": "是，停用",
+        "otherwiseWarning": "否則會對所有網域停用此規則",
+        "title": "停用 {plugin} 規則",
+        "warning": "停用此規則後，您的網站可能有部分內容不受保護"
+      },
+      "moveToBlackAction": "移至黑名單",
+      "moveToBlackWithGroupScopeAction": "移至黑名單（群組範圍）",
+      "moveToWhiteAction": "移至白名單",
+      "moveToWhiteWithGroupScopeAction": "移至白名單（群組範圍）",
+      "noSeverityTooltip": "沒有嚴重性等級的資安事件會排在清單最後。",
+      "numberOfTimes": "{count, plural, other{（# 次）}}",
+      "removeAction": "從 IP 清單中移除",
+      "title": "資安事件"
+    },
+    "statusWarning": {
+      "text": "您有 {count} {count, plural, other{台伺服器}}的防護狀態不佳",
+      "tooltip": "請從伺服器下拉式清單中查看伺服器"
+    },
+    "incidentsAndAlerts": {
+      "bottomWarning": {
+        "text": "圖表可能會有空白，代表當天沒有記錄到任何資安事件或警示。如果所選期間內沒有某類警示，對應的圖表可能會隱藏。詳細資訊與疑難排解提示請參閱|儀表板說明|。",
+        "title": "注意！"
+      },
+      "bruteforce_attacks": {
+        "description": "針對 CMS 與主機控制台的網頁暴力破解攻擊，以及 ModSecurity 記錄的資安事件。",
+        "numTitle": "暴力破解攻擊",
+        "title": "網頁暴力破解攻擊"
+      },
+      "captcha_blocked": {
+        "description": "所選期間內，偵測到的攻擊者或惡意機器人所發出、並顯示 SplashScreen 驗證的請求。詳情請參閱說明文件：|SplashScreen。",
+        "numTitle": "SplashScreen 事件",
+        "title": "SplashScreen 事件"
+      },
+      "denied_bot_attacks": {
+        "description": "由 Imunify360 Bot-Detector 外掛以啟發式分析偵測到的攻擊。Bot-Detector 是 Imunify360「群體免疫」功能的一部分，會收集並分析全球大量的新型攻擊資訊，用來防止多台伺服器遭受攻擊。",
+        "numTitle": "已拒絕的惡意機器人請求",
+        "title": "已拒絕的惡意機器人請求"
+      },
+      "num_of_mrs": {
+        "description": "所選期間內偵測到的惡意檔案數量（不重複計算）。|請參閱「使用者」|分頁瞭解詳情。",
+        "numTitle": "偵測到的惡意軟體",
+        "title": "偵測到的惡意軟體"
+      },
+      "num_of_cleanups": {
+        "description": "所選期間內清理的惡意檔案數量（不重複計算）。|請參閱「歷史記錄」|分頁瞭解詳情。",
+        "numTitle": "已清理的惡意檔案",
+        "title": "已清理的惡意檔案"
+      },
+      "description": "這些圖表概略呈現所選期間內記錄的資安事件、估計的攻擊強度，並將所有來源的事件互相關聯。",
+      "empty": "所選期間內沒有記錄到警示或重大事件。您可以選擇較長的期間，或稍後重新載入儀表板。",
+      "failedToFetch": "無法取得資料。請指定較短的期間，或稍後再試。",
+      "noGeoIp": "這些資安事件都沒有 GeoIP 資料。",
+      "heatmap": "熱度圖",
+      "help": "詳細資訊與疑難排解提示請參閱|儀表板說明|。",
+      "histogram": "長條圖",
+      "num_of_alerts": {
+        "description": "所選期間內記錄的資安事件，包含所有 ModSecurity 事件、Imunify360 DoS 外掛警示、OSSEC 警示及其他警示。這是所有主要警示來源的總覽。",
+        "numTitle": "警示總數",
+        "title": "警示總數"
+      },
+      "ossec_alerts": {
+        "description": "所選期間內，由 OSSEC IDS 記錄、針對 FTP、SSH、POP、IMAP 等網路服務的攻擊，包括驗證失敗、來自已封鎖 IP 的請求、入侵嘗試警示等。",
+        "numTitle": "OSSEC 警示",
+        "title": "OSSEC：網路層級攻擊"
+      },
+      "spam_ham": {
+        "description": "這些圖表概略呈現所選期間內記錄的資安事件、估計的攻擊強度，並將所有來源的事件互相關聯。",
+        "numTitle": "垃圾郵件",
+        "title": "正常郵件與垃圾郵件",
+        "ham": "正常郵件（HAM）",
+        "spam": "垃圾郵件"
+      },
+      "title": "資安事件與警示",
+      "waf_alerts": {
+        "description": "所選期間內由 ModSecurity 記錄的網頁攻擊，可能包括 CMS 暴力破解與登入嘗試、網站入侵嘗試、存取「敏感」檔案或限制區域的嘗試，以及其他惡意請求。",
+        "numTitle": "WAF 警示",
+        "title": "WAF 警示"
+      }
+    },
+    "menu": {
+      "chart": "圖表",
+      "heatmap": "熱度圖"
+    },
+    "serverIdWidget": {
+      "keyButtonText": "複製金鑰",
+      "serverStatus": "狀態：{severity, select, poor{不佳} medium{中等} good{良好} other{未知}}",
+      "trashButtonText": "移除伺服器",
+      "addModal": {
+        "authenticationError": "註冊程序尚未完成，請過幾秒再試一次。",
+        "confirmNote": "展示版不允許執行此動作",
+        "description": "請輸入伺服器金鑰，將伺服器新增至 Imunify360 儀表板",
+        "description2": "按一下金鑰圖示|按鈕，即可將伺服器金鑰複製到剪貼簿。",
+        "description3": "您也可以在下列檔案的 id 欄位中找到伺服器金鑰：|檔案。",
+        "description4": "請在此閱讀更多資訊。",
+        "nearInputTooltip": "伺服器金鑰是已安裝的 Imunify360 的唯一識別碼。",
+        "note": "若要新增多組金鑰，請以逗號分隔。",
+        "placeholder": "伺服器金鑰",
+        "title": "新增伺服器金鑰"
+      },
+      "addServerButtonText": "新增伺服器",
+      "deleteModal": {
+        "body": "下列伺服器將從儀表板中移除：",
+        "title": "從儀表板移除伺服器"
+      },
+      "keyButtonTooltip": "將伺服器金鑰複製到剪貼簿",
+      "placeholder": "伺服器",
+      "trashButtonTooltip": "從儀表板移除此伺服器"
+    },
+    "advisorModal": {
+      "title": "Imunify 建議助手",
+      "subTitle": "建議變更的伺服器設定：",
+      "description": "備註：",
+      "description1": "* 取消勾選的項目不會套用",
+      "description2": "* 您隨時可以在「設定」分頁中改回原本的設定。",
+      "confirmText": "套用"
+    },
+    "title": "儀表板"
+  },
+  "eula": {
+    "accept": "接受",
+    "acceptOrUninstall": "您必須接受更新後的使用者授權合約（EULA）才能使用 {productName}。請接受 EULA，或解除安裝 {productName}",
+    "acceptUpdated": "我們已更新使用者授權合約（EULA），您必須接受才能繼續使用 {productName}",
+    "back": "返回",
+    "decline": "拒絕",
+    "sorry": "很抱歉 :("
+  },
+  "featuresDisabled": {
+    "contactProvider": "請聯絡您的主機服務商以啟用這些功能。",
+    "noFeatures": "目前沒有可用的功能。"
+  },
+  "forLinguists": {
+    "description": "您可以在這個區塊找到語法說明文件的連結，以及一些語法範例",
+    "helpCut": "含有 | 符號的字串會被分割：https://github.com/ngx-translate/core/issues/223#issuecomment-333335132",
+    "helpUrl": "http://messageformat.github.io/messageformat/",
+    "plural": "{count, plural, =0{沒有任何項目} other{有 # 個項目}}",
+    "pluralUrl": "https://unicode-org.github.io/cldr-staging/charts/latest/supplemental/language_plural_rules.html",
+    "selectAndVariable": "{gender, select, male{他} female{她} other{他們}}{how}",
+    "translation": "繁體中文"
+  },
+  "interceptors": {
+    "sessionExpired": {
+      "connectionReset": "連線已重設或工作階段已過期。請重新載入頁面",
+      "internalError": "內部錯誤",
+      "sessionExpired": "您的工作階段已過期。請重新載入頁面"
+    }
+  },
+  "kernelcare": {
+    "autoUpdate": "自動更新：",
+    "detecting": "偵測中…",
+    "effectiveKernelVersion": "生效的核心版本",
+    "fetchPatchButton": "查看修補資訊",
+    "fetching": "取得中…",
+    "installing": "安裝中…",
+    "latest": "已是最新版本，不需要修補",
+    "notInstalled": "尚未安裝 KernelCare。您可以從<strong>設定</strong>分頁安裝",
+    "patchInfo": "修補資訊",
+    "realKernelVersion": "實際的核心版本",
+    "removing": "移除中…",
+    "unsupported": "不支援 KernelCare。",
+    "unsupportedKernel": "不支援此核心，請聯絡|以取得更多資訊",
+    "update": {
+      "no": "否",
+      "yes": "是"
+    },
+    "updateButton": "立即更新",
+    "updateMode": "更新模式",
+    "updatesAvailable": "有可用的更新",
+    "uptime": "運作時間"
+  },
+  "license": {
+    "checkButton": "檢查",
+    "disabled": "您的 {productName} 授權已停用。",
+    "exceeded": "您已超過 {productName} 的使用上限。",
+    "exceededText": "您的伺服器授權僅支援 {limit} 位使用者，目前有 {count} 位使用者。",
+    "howToUpdate": "若要更新啟用金鑰，請使用下方表單，或以 SSH 登入伺服器並執行下列指令：",
+    "upgradeLicense": "升級授權",
+    "login": "登入|並查看您的授權與啟用金鑰。",
+    "notInstalled": "尚未安裝授權",
+    "placeholder": "輸入啟用金鑰",
+    "sales": "如有任何購買相關問題，請聯絡",
+    "supportHelp": "如需授權方面的協助，請寄電子郵件給支援團隊：",
+    "toBuy": "若要購買授權，請按一下此連結：",
+    "toBuyInMarket": "購買授權",
+    "noValidLicenseForImunify360Installation": "找不到此 Imunify360 的有效授權。請續訂授權以繼續使用所有功能，或降級為 ImunifyAV/AV+。",
+    "downgradeTitle": "授權需要處理",
+    "downgradeToFreeAV": "繼續降級",
+    "licenseDowngraded": "降級程序已開始。",
+    "upgrade": "續訂授權"
+  },
+  "lists": {
+    "addForm": {
+      "fullAccess": "完整存取權",
+      "ipNote": "IP 或子網路（CIDR 格式）",
+      "ipTooltip": "範例：1.2.3.4, 1.2.3.0/24, 1111:2222:3333:4444::/64, 1111:2222:3333::/48",
+      "placeholders": {
+        "comment": "輸入註解",
+        "country": "輸入國家／地區",
+        "countryWarning": "不適用於已同步的 IP",
+        "ip": "輸入 IP"
+      },
+      "radioList": "{type, select, white{白名單} black{黑名單} drop{黑名單} other{}}",
+      "radioScope": "{type, select, local{本機} group{群組} other{}}"
+    },
+    "firewall": {
+      "menu": {
+        "all": "所有清單",
+        "blockedPorts": "連接埠"
+      },
+      "placeholders": {
+        "comments": "註解"
+      },
+      "searchResults": "搜尋結果：",
+      "title": "防火牆"
+    },
+    "lists": {
+      "purpose": {
+        "drop": "封鎖",
+        "white": "白名單",
+        "captcha": "灰名單",
+        "splashscreen": "SplashScreen"
+      },
+      "search": {
+        "blockTitle": "搜尋結果",
+        "white": "白名單",
+        "drop": "封鎖",
+        "black": "黑名單",
+        "captcha": "灰名單",
+        "splashscreen": "SplashScreen",
+        "server": "伺服器",
+        "cloud": "雲端"
+      },
+      "searchHints": {
+        "white": "此 IP 不會被封鎖",
+        "drop": "此 IP 將在所有連接埠與服務上全面封鎖",
+        "captcha": "此 IP 在非網頁連接埠（SSH、FTP 等）上會被完全封鎖，在網頁連接埠（80、443、主機控制台連接埠）上則會顯示 SplashScreen",
+        "splashscreen": "此 IP 在網頁連接埠上會顯示 SplashScreen 驗證，在其他連接埠上不會被封鎖"
+      },
+      "csfWarning": "警告：CSF 已啟用。請使用|CSF 使用者介面|或設定檔來管理 CSF 中的 IP。",
+      "webshieldWarning": {
+        "title": "WebShield 關閉時，SplashScreen 會停用。",
+        "note": "您可以在此開啟 WebShield：|設定->一般->WebShield->啟用|"
+      },
+      "scope": {
+        "local": "本機",
+        "group": "群組"
+      },
+      "headers": {
+        "comment": "註解",
+        "list": "清單",
+        "purpose": "用途",
+        "country": "國家／地區",
+        "ip": "IP",
+        "source": "來源",
+        "scope": "範圍",
+        "ttl": "有效時間"
+      },
+      "notifications": {
+        "fullAccess": "已成功{action, select, removed{移除} granted{授予} other{}}{count, plural, other{ IP}} {ips} 的完整存取權",
+        "scope": "已成功將 {ips} 的範圍變更為 {type}"
+      },
+      "onlyManual": "只顯示手動新增的項目",
+      "tooltips": {
+        "fullAccess": "此 IP 擁有所有連接埠的完整存取權",
+        "usersIp": "使用者的 IP"
+      }
+    }
+  },
+  "login": {
+    "error": {
+      "credentials": "使用者名稱或密碼不正確",
+      "service": "無法連線至代理程式。請檢查應用程式的 PHP 部分。"
+    },
+    "passwordPlaceholder": "密碼",
+    "submit": "登入",
+    "usernamePlaceholder": "使用者名稱"
+  },
+  "malware": {
+    "resourceType": "類型",
+    "appRoot": "應用程式根目錄",
+    "dbName": "資料庫名稱",
+    "appLocation": "位置",
+    "confirmModal": {
+      "addToIgnore": "加入忽略清單",
+      "changeIn": "您可以在此變更這項行為：",
+      "link": "設定。",
+      "send": "{count, plural, other{檔案}}將傳送給 {productName} 團隊進行分析。"
+    },
+    "ignoreList": {
+      "add": "新增項目",
+      "addPathModal": {
+        "confirmText": "新增",
+        "pathPlaceholder": {
+          "file": "檔案或目錄",
+          "db": "應用程式路徑"
+        },
+        "typePlaceholder": "類型",
+        "type": {
+          "file": "檔案",
+          "db": "資料庫"
+        },
+        "title": "新增項目"
+      },
+      "description": "惡意軟體掃描程式會略過的檔案清單",
+      "headers": {
+        "addedDate": "日期",
+        "path": "路徑"
+      },
+      "removeAction": "從忽略清單中移除",
+      "removeModal": {
+        "confirmText": "是，從忽略清單中刪除",
+        "subtitle": "從忽略清單移除後，檔案將會重新掃描",
+        "title": "從忽略清單中刪除"
+      },
+      "title": "忽略清單"
+    },
+    "statusTooltips": {
+      "cleanup_requires_myimunify_protection": {
+        "admin": "此檔案未自動清理，因為使用者必須具備 MyImunify 帳號防護。此類別僅涵蓋前端惡意軟體，不會威脅伺服器安全",
+        "client": "沒有 MyImunify 帳號防護，無法清理此惡意檔案。如需進階清理，請聯絡您的主機服務商。"
+      },
+      "requires_myimunify_protection": {
+        "admin": "此檔案未自動清理，因為使用者必須具備 MyImunify 帳號防護。此類別僅涵蓋前端惡意軟體，不會威脅伺服器安全",
+        "client": "沒有 MyImunify 帳號防護，無法清理此惡意檔案。如需進階清理，請聯絡您的主機服務商。"
+      },
+      "partially_restored_original": {
+        "admin": "此檔案目前混雜了清理後與原始版本的內容，很可能已損毀。此項目仍顯示為已清理，因此需要手動處理。",
+        "client": "此檔案目前混雜了清理後與原始版本的內容，很可能已損毀。請從備份還原，或聯絡您的主機服務商。"
+      }
+    },
+    "inlineScanStatus": {
+      "clean": "已清理惡意軟體，|請參閱「歷史記錄」分頁|",
+      "cleanup-running": "清理中…",
+      "infected": "{file, plural, =0{} other{# 個檔案{db, plural, =0{} other{、}}}}{db, plural, =0{} other{# 個資料庫}}{threat, plural, =0{} other{有威脅}}",
+      "new": "尚未掃描",
+      "notFound": "未發現惡意軟體",
+      "scan-queued-background": "已排定掃描",
+      "scan-queued-on-demand": "掃描已排入佇列",
+      "scan-queued-user": "使用者掃描已排入佇列",
+      "scan-running-background": "背景掃描中…",
+      "scan-running-on-demand": "隨選掃描中…",
+      "scan-running-user": "使用者掃描中…"
+    },
+    "malicious": {
+      "alsoRestore": "{count, plural, =0{} other{（同時還原 # 個檔案）}}",
+      "cleanupAll": "全部清理",
+      "cleanupAllEndUserWarning": {
+        "title": "需要授權",
+        "description": "請聯絡伺服器管理員，以取得 ImunifyAV+ 或 Imunify360！"
+      },
+      "cleanupBackupWarning": "清理完成後，原始（受感染）檔案的備份會保留 {days, plural, other{# 天}}。在備份移除之前，您會在「惡意檔案」表格中看到「已清理」與「已移除」的項目。",
+      "cleanupBackupWarning_2": "清理完成後，原始備份會保留 {days, plural, other{# 天}}。在備份移除之前，您會在「惡意檔案」表格中看到「已清理」與「已移除」的項目。",
+      "extraData": {
+        "backup_ttl": "原始（受感染）檔案的移除時間",
+        "cleaned_at": "已清理",
+        "ctime": "ctime",
+        "modified": "修改時間",
+        "scanType": "掃描類型",
+        "snippet": "惡意程式碼片段"
+      },
+      "headers": {
+        "detectionDate": "掃描日期",
+        "malicious": "惡意項目",
+        "reason": "原因",
+        "scanType": "掃描類型",
+        "status": "狀態",
+        "user": "使用者名稱"
+      },
+      "no": "否",
+      "quarantineCleanupWarning": "清理期間，所有已隔離的檔案都會從隔離區還原。",
+      "quarantineCleanupWarning_2": "清理期間，所有已隔離的檔案與資料庫都會從隔離區還原。",
+      "scanAll": "全部掃描",
+      "status": {
+        "cleanup_done": "已清理",
+        "cleanup_removed": "內容已移除",
+        "cleanup_requires_myimunify_protection": "受感染（進階）",
+        "cleanup_started": "清理中",
+        "cleanup_pending": "清理中",
+        "restore_from_backup_started": "正在從備份還原",
+        "cleanup_restore_started": "正在從備份還原",
+        "found": "受感染",
+        "infected": "受感染",
+        "quarantined": "已隔離"
+      },
+      "subtitle": "{productName} 偵測到的惡意軟體",
+      "summary": {
+        "label": "摘要",
+        "lastScan": "上次掃描：",
+        "pill": {
+          "found": "{count} 個受感染",
+          "cleanup_started": "{count} 個清理中",
+          "cleanup_done": "{count} 個已清理",
+          "cleanup_removed": "{count} 個內容已移除"
+        }
+      },
+      "title": "惡意項目 {count, plural, =0{} other{(#)}}",
+      "yes": "是",
+      "view": {
+        "tabs": {
+          "content": "檢視內容",
+          "diff": "差異"
+        }
+      }
+    },
+    "onDemand": {
+      "advanced": "進階",
+      "featuresDisabled": "因為有衝突，即時掃描的部分功能已停用。",
+      "filenameMask": "檔名遮罩",
+      "folderToScan": "要掃描的資料夾：",
+      "followSymlinks": "追蹤符號連結",
+      "headers": {
+        "path": "路徑",
+        "result": "結果",
+        "started": "掃描日期",
+        "total": "物件總數",
+        "totalTooltip": "已掃描的物件總數",
+        "viewResults": "檢視結果"
+      },
+      "ignoreMask": "忽略遮罩",
+      "links": {
+        "malicious": "惡意項目",
+        "history": "歷史記錄",
+        "ignoreList": "忽略清單",
+        "onDemandScan": "掃描",
+        "userList": "使用者"
+      },
+      "needAction": "{count} 個仍受感染",
+      "notifications": {
+        "scannerStopped": "惡意軟體隨選掃描程式已停止",
+        "youCanSeeResults": "您可以查看結果"
+      },
+      "scannerStopped": "掃描程式已停止",
+      "scannerStoppedEndUser": "即時掃描程式已開啟",
+      "AutomaticallyScanTooltip": "自動掃描所有修改過的檔案",
+      "scanning": "掃描中…",
+      "severalPatternsFilename": "檔名遮罩可以加入多個模式，並以「, 」分隔。\n範例：\n/home/*/mail/, /home/*/tmp, *.php",
+      "severalPatternsIgnore": "忽略遮罩可以加入多個模式，並以「, 」分隔。\n範例：\n/home/*/mail/, /home/*/tmp, *.php",
+      "start": "開始",
+      "status": {
+        "filenameMask": "檔名遮罩：",
+        "folder": "資料夾：",
+        "ignoreMask": "忽略遮罩：",
+        "running": "執行參數",
+        "status": "狀態：",
+        "status-background": "排程掃描狀態：",
+        "status-on-demand": "隨選掃描狀態：",
+        "status-user": "使用者掃描狀態：",
+        "stopped": "已停止"
+      },
+      "stop": "停止",
+      "viewDetails": "檢視詳細資料。",
+      "userScan": {
+        "start": "開始掃描",
+        "stop": "停止掃描",
+        "inProgress": "正在掃描…",
+        "queued": "掃描已排入佇列…",
+        "cloudInProgress": "正在進行雲端掃描…"
+      }
+    },
+    "title": "惡意軟體掃描程式",
+    "upgradeWarning": {
+      "warning": "您的伺服器已受感染。要|進行清理|嗎？",
+      "title": "清理{count, plural, other{檔案}}",
+      "description": "您要執行一鍵自動清理，還是手動清理檔案？",
+      "notice": "手動清理需要具備作業系統、程式設計及惡意軟體防治的相關技能。",
+      "manual": "手動清理",
+      "auto": "自動清理"
+    },
+    "userList": {
+      "cleanAction": "清理檔案",
+      "analystCleanup": "申請資安分析師人工清理",
+      "analystCleanupDisabled": "資安分析師正在為此使用者進行人工清理。您可以在「已申請的清理」分頁追蹤狀態",
+      "cleanup": "清理",
+      "cleanupModal": {
+        "confirmText": "是，清理",
+        "title": "清理{count, plural, other{使用者的}}檔案"
+      },
+      "filterAction": "檢視報告",
+      "headers": {
+        "home": "主目錄",
+        "infected": "感染狀態",
+        "operation": "作業狀態",
+        "user": "使用者名稱",
+        "scanDate": "掃描日期"
+      },
+      "notAllowed": "不允許執行此動作",
+      "reportAction": "顯示報告",
+      "restore": "還原",
+      "restoreAction": "還原原始（可能受感染的）檔案",
+      "restoreModal": {
+        "confirmText": "是，還原",
+        "title": "確定要還原{count, plural, other{這些使用者的}}檔案在清理前的複本（可能受感染）嗎？"
+      },
+      "scan": "掃描",
+      "scanModal": {
+        "confirmText": "是，掃描",
+        "title": "掃描{count, plural, other{使用者的}}檔案"
+      },
+      "searchAction": "掃描惡意軟體",
+      "stop": "停止",
+      "stopAction": "停止掃描",
+      "stopModal": {
+        "confirmText": "是，停止掃描",
+        "title": "停止掃描{count, plural, other{使用者的}}檔案"
+      },
+      "title": "使用者清單"
+    },
+    "analystCleanup": {
+      "requestModal": {
+        "title": "申請資安分析師人工清理",
+        "description_1": "您已選擇",
+        "description_2": "帳號進行人工清理。如果您懷疑此網站或帳號已感染惡意軟體，請簡要說明您認為它可能遭到入侵的原因",
+        "commentLabel": "訊息",
+        "beforeSubmit": "送出申請後，我們會建立支援工單。工單會包含預先準備好的 SSH 存取權，讓我們的分析師調查所選的使用者帳號並採取必要措施。工單結案後，SSH 存取權即會終止。",
+        "emailLabel": "聯絡電子郵件",
+        "create": "建立"
+      },
+      "confirmation": {
+        "title": "已成功建立您的申請",
+        "description": "您可以透過下列 Zendesk 工單追蹤狀態，並管理與此申請相關的所有往來訊息：",
+        "whereCanFind": "已申請的清理可在此查看：",
+        "linkToTab": "惡意軟體掃描程式 - 已申請的清理"
+      },
+      "list": {
+        "title": "已申請的清理",
+        "username": "使用者名稱",
+        "ticketUrl": "工單網址",
+        "status": "狀態",
+        "createdAt": "建立時間",
+        "lastUpdate": "上次更新"
+      },
+      "statuses": {
+        "pending": "待處理",
+        "in_progress": "進行中",
+        "completed": "已完成"
+      }
+    }
+  },
+  "imunifyPatch": {
+    "tabs": {
+      "users": "使用者",
+      "files": "檔案"
+    },
+    "banner": {
+      "off": "折扣",
+      "patchAll": "全部修補",
+      "description": "保護您的網站，自動修復 CMS 應用程式與外掛的漏洞！立即取得 Imunify Patch 授權"
+    },
+    "actions": {
+      "applyPatch": "套用修補",
+      "revertPatch": "還原修補"
+    },
+    "list": {
+      "appName": "應用程式名稱",
+      "userName": "使用者名稱",
+      "filePath": "檔案路徑",
+      "vulnerableFiles": "有漏洞的檔案",
+      "subscribed": "已訂閱",
+      "subscribed_to_patch": "已訂閱 Imunify Patch",
+      "not_subscribed": "未訂閱 Imunify Patch",
+      "status": "狀態",
+      "itemStatus": {
+        "patched": "已修補",
+        "vulnerable": "有漏洞",
+        "patch_in_progress": "修補中",
+        "revert_in_progress": "還原中",
+        "vulnerable_patch_reverted": "有漏洞，修補已還原"
+      },
+      "expanderColumn": {
+        "cve_id": " CVE ID",
+        "type": "類型",
+        "description": "說明"
+      }
+    }
+  },
+  "menu": {
+    "changeLanguage": "變更語言",
+    "panelLanguage": "控制台語言",
+    "dashboard": "儀表板",
+    "vulnerabilities": "漏洞",
+    "firewall": "防火牆",
+    "webshield": "WebShield",
+    "email": "電子郵件",
+    "history": "歷史記錄",
+    "incidents": "資安事件",
+    "kernelCare": "KernelCare",
+    "logo": "標誌",
+    "logout": "登出",
+    "lowResourcesUsage": "低資源用量",
+    "malware": "惡意軟體",
+    "malwareScanner": "惡意軟體掃描程式",
+    "more": "顯示更多分頁",
+    "open": "開啟選單",
+    "proactiveDefense": "主動防禦",
+    "cmsProtection": "CMS WAF",
+    "profileMenu": "個人資料選單",
+    "reputationManagement": "信譽管理",
+    "settings": "設定",
+    "support": "支援",
+    "upgrade": "升級",
+    "helpVideo": "Imunify360 導覽影片",
+    "enableProtection": "啟用防護",
+    "protectionEnabled": "防護已啟用",
+    "protectionDisabled": "防護已停用",
+    "packageVersions": "及其他 {count} 個"
+  },
+  "news": {
+    "adminContacts": {
+      "confirmation": {
+        "description": "您可以在此編輯或移除您的電子郵件地址： ",
+        "descriptionLink": "設定 - 一般 - 聯絡資訊",
+        "title": "感謝您提供電子郵件地址"
+      },
+      "notificationText": "我們的支援團隊現在可以透過電子郵件通知您伺服器上的重大安全警示",
+      "request": {
+        "emailPlaceholder": "Email@admin.co",
+        "line1": "我們的支援團隊現在可以通知您伺服器上的重大安全事件與應用程式設定錯誤。",
+        "note": "請注意：我們只會將重大安全警示或應用程式設定錯誤警告寄到指定的電子郵件，絕不會將您的電子郵件用於其他類型的訊息。",
+        "specifyEmail": "請輸入您的電子郵件以啟用此功能",
+        "specifyEmailHint": "若要新增多個電子郵件地址，請以逗號分隔。",
+        "title": "別錯過伺服器上的重要事件"
+      },
+      "specifyEmail": "指定電子郵件"
+    },
+    "attention": "注意",
+    "fixLicense": "您可以在此修正這個問題",
+    "supportEmail": "支援信箱：",
+    "takeALook": "嗨，來看看…"
+  },
+  "noContent": {
+    "title": "404：找不到頁面"
+  },
+  "notifications": {
+    "addServerIds": {
+      "partialFailure": "輸入的伺服器金鑰中，有 {count, plural, other{{count} 組}}無效：",
+      "partialSuccess": "已成功將 {count, plural, other{{count} 台伺服器}}新增至儀表板："
+    },
+    "cleanup": {
+      "partialFailure": "部分檔案未清理：",
+      "partialSuccess": "清理的檔案：",
+      "success": "已啟動清理"
+    },
+    "cleanupInitiated": "已開始清理",
+    "countryAction": "{count, plural, other{國家／地區}}已{action, select, deleted{刪除} added{新增} moved{移動} other{}}",
+    "delete": {
+      "partialFailure": "無法刪除部分檔案：",
+      "partialSuccess": "已刪除的檔案：",
+      "success": "已刪除"
+    },
+    "deleted": "已刪除",
+    "details": "詳細資料",
+    "editUserFeatures": {
+      "notifications": {
+        "success": "{feature, select, proactive{主動防禦} av{惡意軟體清理} webshield{WebShield} other{}}功能已{action, select, enable{啟用} disable{停用} other{}}"
+      },
+      "partialFailure": "無法為下列使用者{action, select, enable{啟用} disable{停用} other{變更}}{feature, select, proactive{主動防禦} av{惡意軟體清理} webshield{ WebShield } other{}}功能：",
+      "partialSuccess": "已為下列使用者{action, select, enable{啟用} disable{停用} other{}}{feature, select, proactive{主動防禦} av{惡意軟體清理} webshield{ WebShield } other{}}功能："
+    },
+    "error": "錯誤",
+    "internalError": "內部錯誤",
+    "ipAction": "{count, plural, other{IP}} 已{action, select, deleted{刪除} added{新增} moved{移動} updated{更新} other{}}",
+    "moveToIgnore": {
+      "failed": "無法加入忽略清單",
+      "partialFailure": "無法加入忽略清單：",
+      "partialSuccess": "已加入忽略清單：",
+      "success": "已加入忽略清單"
+    },
+    "sendFalsePositive": {
+      "failed": "無法回報誤判",
+      "partialFailure": "無法回報誤判",
+      "partialSuccess": "已加入誤判回報",
+      "success": "已加入誤判回報"
+    },
+    "permissionError": "您沒有檢視此檔案的權限",
+    "generalPermissionError": "您沒有執行此動作的權限",
+    "quarantineMalicious": {
+      "partialFailure": "無法隔離部分檔案：",
+      "partialSuccess": "已隔離的檔案：",
+      "success": "已加入隔離區"
+    },
+    "restoreFromBackup": {
+      "success": "已開始從備份還原"
+    },
+    "restoreFromQuarantine": {
+      "partialFailure": "無法還原部分檔案：",
+      "partialSuccess": "已還原的檔案：",
+      "success": "已從隔離區還原"
+    },
+    "restoreOriginal": {
+      "partialFailure": "部分檔案未還原：",
+      "partialNotExist": "這些檔案已不存在，無法還原：",
+      "partialSuccess": "已還原的檔案：",
+      "success": "已還原"
+    },
+    "vulnerabilities": {
+      "applyPatch": {
+        "success": "已成功套用修補"
+      },
+      "revertPatch": {
+        "success": "已成功還原修補"
+      }
+    },
+    "emails": {
+      "releaseAction": "已成功放行電子郵件",
+      "deleteAction": "已成功刪除電子郵件",
+      "deleteAccountAction": "已成功刪除電子郵件",
+      "resetAccountAction": "已成功重設帳號",
+      "updateSpace": "已成功更新空間",
+      "updateLimit": "已成功更新限制",
+      "releasesLimit": "已成功更新放行限制",
+      "incomingFiltration": "已成功更新傳入郵件過濾設定",
+      "updateQuarantine": "已成功更新隔離區",
+      "addAccount": "已成功新增帳號",
+      "updatedLimit": "已成功更新限制",
+      "add-white-list": "已成功將項目加入白名單。",
+      "remove-white-list": "已成功將項目從白名單移除。"
+    },
+    "ruleAction": "規則已{action, select, enabled{啟用} disabled{停用} edited{編輯} other{}}",
+    "ruleActionDelayed": "規則即將{action, select, enabled{啟用} disabled{停用} other{}}",
+    "scanInitiated": "掃描已加入佇列",
+    "scanStopped": "掃描已從佇列移除",
+    "seeLogsForDetails": "詳情請查看記錄",
+    "serviceNotStarted": "Imunify 服務未啟動",
+    "versionMismatch": "介面與代理程式的版本不符，頁面將重新載入",
+    "success": "成功",
+    "fileNotFound": "找不到檔案！",
+    "warning": "警告",
+    "warnings": "警告",
+    "myImunifyPageNotSpecified": "尚未指定 MyImunify 購買頁面。請聯絡您的主機服務商"
+  },
+  "pd": {
+    "addToIgnoreModal": {
+      "confirm": "是，加入忽略清單",
+      "path": "路徑： ",
+      "rules": "規則： ",
+      "title": {
+        "all": "對這些檔案忽略所有規則",
+        "detectedOnly": "對這些檔案忽略偵測到的規則"
+      }
+    },
+    "details": {
+      "blockIp": "封鎖 IP",
+      "environment": "環境",
+      "headers": {
+        "name": "名稱",
+        "value": "值"
+      },
+      "ignore": {
+        "all": "對此檔案忽略所有規則",
+        "detected": "對此檔案忽略偵測到的規則"
+      },
+      "onlyOne": "可能有不只一個 IP，但只記錄到一個",
+      "titles": {
+        "action": "動作：",
+        "ip": "IP：",
+        "numberOfTimes": "次數：",
+        "scriptPath": "指令碼路徑：",
+        "time": "時間：",
+        "url": "網址："
+      },
+      "viewFileContent": "檢視檔案內容"
+    },
+    "events": {
+      "actions": {
+        "ignoreAll": "對此檔案忽略所有規則",
+        "ignoreDetected": "對此檔案忽略偵測到的規則",
+        "viewDetails": "檢視詳細資料",
+        "viewFileContent": "檢視檔案內容"
+      },
+      "groupActions": {
+        "ignoreAll": "忽略所有規則",
+        "ignoreDetected": "忽略偵測到的規則"
+      },
+      "headers": {
+        "action": "動作",
+        "detectionTime": "偵測日期／時間",
+        "host": "主機",
+        "ip": "首次呼叫指令碼的來源",
+        "reason": "說明",
+        "scriptPath": "指令碼路徑"
+      },
+      "notifications": {
+        "successfullyAddedToIgnore": "已加入忽略清單"
+      }
+    },
+    "ignoreList": {
+      "actions": {
+        "remove": "從忽略清單中移除",
+        "viewFile": "檢視檔案內容"
+      },
+      "allRulesChip": "所有規則",
+      "groupActions": {
+        "remove": "從忽略清單中移除"
+      },
+      "headers": {
+        "dateTime": "新增日期／時間",
+        "path": "指令碼路徑",
+        "rules": "要忽略的規則",
+        "username": "使用者名稱"
+      },
+      "notifications": {
+        "successfullyRemoved": "已從忽略清單移除"
+      },
+      "removeModal": {
+        "confirm": "是，從忽略清單移除",
+        "path": "路徑：",
+        "rule": "規則：",
+        "title": "從忽略清單中移除"
+      }
+    },
+    "mode": {
+      "modes": {
+        "descriptions": {
+          "kill": "偵測到攻擊時立即終止指令碼，提供最高等級的防護",
+          "log": "僅記錄事件"
+        },
+        "disabled": "已停用",
+        "kill": "終止模式",
+        "log": "僅記錄"
+      },
+      "notifications": {
+        "changed": "主動防禦模式已變更為{mode, select, DISABLED{「已停用」} LOG{「僅記錄」} BLOCK{「封鎖」} KILL{「終止」} other{}}"
+      },
+      "title": "模式設定"
+    },
+    "protectionStatus": {
+      "malwareProtection": "惡意軟體防護",
+      "protectionEnabled": "防護已啟用",
+      "protectionDisabled": "防護已停用",
+      "malwareFixed": "惡意軟體已修復",
+      "malwareDetected": "偵測到惡意軟體",
+      "noMalware": "未發現惡意軟體",
+      "upgradeToCleanup": "請升級您的訂閱方案以進行清理。",
+      "upgradeToKeepProtected": "若要持續保護您的網站，請升級您的訂閱方案。",
+      "on": "開啟",
+      "off": "關閉"
+    },
+    "navigation": {
+      "detectedEvents": "偵測到的事件",
+      "ignoreList": "忽略清單"
+    },
+    "subtitle": "防範以 PHP 為基礎的攻擊",
+    "title": "主動防禦"
+  },
+  "cmsProtection": {
+    "title": "CMS WAF",
+    "incidents": "資安事件",
+    "site": "網站",
+    "domain": "網域",
+    "ruleDescriptionIp": "規則／說明／IP",
+    "ruleAlreadyDisabled": "規則已停用",
+    "incidentsModal": {
+      "areYouSure": "確定要停用下列規則嗎： ",
+      "disableWarning": "您可以對所有網域停用（預設），或從下方清單選擇特定網域。",
+      "selectDomains": "選擇網域"
+    },
+    "disabledRules": {
+      "title": "已停用的規則",
+      "emptyMessage": "您可以在此停用規則：|資安事件|分頁",
+      "enable": "啟用",
+      "enableModal": {
+        "body": "規則|將會啟用。",
+        "title": "確定嗎？"
+      },
+      "headers": {
+        "rule": "規則",
+        "version": "版本",
+        "component": "元件"
+      }
+    },
+    "actions": "動作",
+    "wpDelayNotice": "注意：變更可能需要幾分鐘才會生效。"
+  },
+  "readMore": {
+    "readMore": "閱讀更多",
+    "showLess": "收合"
+  },
+  "reputation": {
+    "affectedDomains": "受影響的網域",
+    "headers": {
+      "action": "動作",
+      "detectionTime": "偵測時間",
+      "domain": "網域",
+      "id": "ID",
+      "type": "威脅類型",
+      "vendor": "供應商"
+    },
+    "threatType": {
+      "MALWARE": "惡意軟體",
+      "SOCIAL_ENGINEERING": "社交工程",
+      "UNWANTED_SOFTWARE": "垃圾軟體",
+      "THREAT_TYPE_UNSPECIFIED": "未指定",
+      "POTENTIALLY_HARMFUL_APPLICATION": "可能有害的應用程式",
+      "spam domain": "垃圾郵件",
+      "phish domain": "網路釣魚",
+      "malware domain": "惡意軟體",
+      "botnet C&C domain": "殭屍網路 C&C",
+      "abused legit spam": "遭濫用於垃圾郵件的合法網域",
+      "abused spammed redirector domain": "遭濫用於垃圾郵件的重新導向網域",
+      "abused legit phish": "遭濫用於網路釣魚的合法網域",
+      "abused legit malware": "遭濫用於惡意軟體的合法網域",
+      "abused legit botnet C&C": "遭濫用於殭屍網路 C&C 的合法網域",
+      "ANY": "未指定"
+    },
+    "title": "信譽管理",
+    "infoAction": "檢視處理指南"
+  },
+  "settings": {
+    "backup": {
+      "component": {
+        "backupAndRestore": "備份與還原",
+        "choose": "選擇",
+        "chooseProvider": "選擇備份服務商",
+        "description": "此功能可讓 {productName} 從備份還原惡意與可疑檔案的乾淨版本",
+        "disabled": "已停用",
+        "enabled": "{backupSystem} 已啟用",
+        "manageBackups": "管理備份"
+      },
+      "connectBackup": "連接備份",
+      "credentials": {
+        "activationInProgress": "啟用中…",
+        "password": "密碼",
+        "username": "使用者名稱"
+      },
+      "disableModal": {
+        "body": "此功能可讓 {productName} 從備份還原惡意與可疑檔案的乾淨版本。",
+        "confirmText": "是，停用備份",
+        "destroy": "永久銷毀此伺服器的所有備份，並在 CLN 中停用 CloudLinux Backup",
+        "title": "要停用 {backupSystem} 嗎？",
+        "warning": "確定要停用備份整合嗎？"
+      },
+      "schedule": {
+        "noSchedule": "沒有排程！請按一下「管理備份」設定備份排程。"
+      },
+      "systems": {
+        "acronis": {
+          "current": "目前的 Acronis 帳號",
+          "description": "如果您有 Acronis 帳號，且已啟用 Acronis 備份代理程式，請選擇此項。（允許 {productName} 使用 Acronis 備份，尋找伺服器上受感染檔案的乾淨版本。）",
+          "existing": "使用現有的 Acronis 帳號連接"
+        },
+        "cl": {
+          "bonus": "免費取得 10GB",
+          "connect": "使用 CloudLinux 帳號連接",
+          "getGbs": "並免費取得 10GB",
+          "resize": "調整大小",
+          "titles": {
+            "region": "備份伺服器區域",
+            "size": "備份儲存空間大小"
+          },
+          "used": "已使用：{used}GB，總計：{total}GB"
+        },
+        "clPremise": {
+          "connect": "使用 CloudLinux Backup On-Premises 連接",
+          "current": "目前的 CloudLinux Backup On-Premises 帳號",
+          "description": "如果您已安裝 CloudLinux Backup On-Premises，請選擇此項。",
+          "support": "請聯絡|支援團隊|以安裝 CloudLinux Backup On-Premises。"
+        },
+        "local": {
+          "connect": "連接本機備份"
+        },
+        "notifications": {
+          "activation": "啟用中…",
+          "configured": "備份已設定",
+          "disabled": "備份已停用",
+          "errorDuringStage": "在「{state, select, done{完成} init{初始化} backup{備份} not_running{未執行} activation{啟用} other{}}」階段發生錯誤",
+          "installing": "已啟用，安裝中…",
+          "windowClosed": "訂購視窗已關閉"
+        }
+      }
+    },
+    "blockedRules": {
+      "addForm": {
+        "description": "說明",
+        "domains": "網域",
+        "domainsNote": "要停用此規則的網域清單，以逗號分隔。留空則對所有網域停用。",
+        "id": "規則 ID",
+        "plugin": "外掛"
+      },
+      "allDomains": "全部",
+      "domainsNotAllowed": "不適用",
+      "emptyMessage": "您可以在此停用規則：|資安事件|分頁",
+      "enable": "啟用",
+      "enableModal": {
+        "body": "規則|將會啟用。",
+        "title": "確定嗎？"
+      },
+      "headers": {
+        "actions": "動作",
+        "description": "說明",
+        "domains": "網域",
+        "domainsTooltip": "已停用此規則的網域清單",
+        "id": "規則 ID",
+        "plugin": "外掛"
+      }
+    },
+    "component": {
+      "backupInProgress": "備份中…",
+      "mysqlFrozen": "備份期間 MySQL 將會凍結，使用 MySQL 的程序（Plesk 等）可能暫時無法使用。"
+    },
+    "feature": {
+      "modal": {
+        "confirmTextInstall": "是，安裝",
+        "confirmTextRemove": "是，移除",
+        "title": "確定嗎？",
+        "willBeInstalled": "{feature}|將會安裝",
+        "willBeRemoved": "{feature}|將會移除"
+      },
+      "lve": {
+        "installed": "HardenedPHP 由 |LVE Manager| 管理",
+        "notInstalled": "請安裝 |LVE Manager| 以管理 HardenedPHP"
+      },
+      "titles": {
+        "install": "安裝 {feature}",
+        "installing": "正在安裝 {feature}…",
+        "remove": "移除 {feature}",
+        "uninstalling": "正在解除安裝 {feature}…"
+      },
+      "showExtendedLog": "顯示完整記錄",
+      "installFailed": "安裝未完成。",
+      "tryAgain": "再試一次"
+    },
+    "featuresManagement": {
+      "cleanup": "惡意軟體清理",
+      "description": "您可以在此為每位客戶啟用或停用 {productName} 功能。",
+      "descriptionNote": "注意：使用者端介面可能已完全隱藏，請使用 /usr/share/av-userside-plugin.sh 啟用。",
+      "domains": "網域",
+      "headerDescription": "新使用者的預設值",
+      "hideDomains": "隱藏網域",
+      "name": "名稱",
+      "newFeaturesManagement": {
+        "action": "同意並切換",
+        "featuresManagementDisabled": {
+          "descriptionRest": "可在 | 編輯套件 | 中針對特定套件設定、在 | 列出帳號 -> 修改帳號 | 中設定，或透過 | cPanel API",
+          "packageExtensions": {
+            "description": "所有使用者功能都可以設定",
+            "title": "您已啟用以 WHM/cPanel 套件擴充功能管理功能",
+            "plesk": {
+              "title": "您正在使用 Plesk 服務方案管理功能",
+              "switchBack": "切換回 Imunify 功能管理"
+            }
+          },
+          "myImunify": {
+            "description": "您可以|設定您的計費系統|，為已購買的使用者自動啟用 MyImunify 帳號防護",
+            "title": "Imunify{packageName} 功能的存取權現在由 MyImunify 帳號防護狀態決定"
+          }
+        },
+        "modalText": {
+          "modalText-1": "此選項會切換至使用 WHM/cPanel 套件擴充功能的新版功能管理。原本的 Imunify{packageName} 功能管理將會關閉，並為 WHM/cPanel 中每個現有套件建立 Imunify{packageName} 套件擴充功能",
+          "modalText-2": "請注意 (!) | 切換至 WHM/cPanel 套件擴充功能後，將無法使用 Imunify{packageName} 功能管理介面。",
+          "modalText-3": "目前的 Imunify{packageName} 功能管理使用者設定將重設為下列預設值： | 惡意軟體掃描程式 - 僅檢視報告 | 主動防禦 - 可用，僅記錄模式",
+          "modalText-4": "您隨時可以在 WHM 的「編輯套件」選單或透過 cPanel API 進行設定。"
+        },
+        "supportedText": "現在可以透過 WHM/cPanel 套件擴充功能使用新版功能管理。",
+        "pleskSupportedText": "您可以使用 Plesk 服務方案管理功能。"
+      },
+      "proactive": "主動防禦",
+      "selectedItems": "{count, plural, other{已選擇 # 個項目}}",
+      "showDomains": "顯示全部 {size} 個網域",
+      "webshield": "WebShield"
+    },
+    "general": {
+      "adminContacts": {
+        "email": {
+          "description": "我們的支援團隊會透過此信箱通知您伺服器上的重大安全警示",
+          "label": "電子郵件"
+        },
+        "groupName": "聯絡資訊"
+      },
+      "autoWhiteList": {
+        "groupName": "自動白名單",
+        "timeout": {
+          "descriptions": {
+            "permanently": "「0」- 永久加入",
+            "removed": "幾分鐘後將 IP 從白名單移除。"
+          },
+          "label": "逾時"
+        }
+      },
+      "dos": {
+        "checkDelay": {
+          "descriptions": "每次 DoS 偵測檢查的間隔秒數。最小值為 30，數值過低會導致誤判。",
+          "label": "檢查間隔"
+        },
+        "enableDos": "以連線數為基礎的 DoS 防護",
+        "groupName": "DoS 防護",
+        "maxConnections": {
+          "descriptions": "封鎖 IP 之前允許的最大同時連線數",
+          "label": "最大連線數"
+        }
+      },
+      "enhancedDos": {
+        "groupName": "進階 DoS 防護",
+        "enable": "進階 DoS 防護",
+        "maxConnections": {
+          "label": "最大連線數",
+          "description": "封鎖 IP 之前允許的最大同時連線數"
+        },
+        "timeframe": {
+          "label": "時間範圍（秒）",
+          "description": "每次進階 DoS 偵測檢查的間隔秒數"
+        },
+        "action": {
+          "label": "偵測到時的預設動作",
+          "placeholder": "選擇預設動作",
+          "values": {
+            "graylist": "灰名單",
+            "blacklist": "黑名單"
+          }
+        }
+      },
+      "portLimits": {
+        "label": "個別連接埠的最大連線數",
+        "description": "封鎖 IP 之前，每個連接埠允許的最大同時連線數",
+        "manage": "管理個別連接埠的限制",
+        "dialog": {
+          "title": "個別連接埠的最大連線數"
+        },
+        "port": {
+          "label": "連接埠",
+          "description": "單一連接埠（1–65535）或範圍 n-m"
+        },
+        "limit": {
+          "label": "最大連線數"
+        }
+      },
+      "myImunify": {
+        "enable": {
+          "label": "啟用 MyImunify",
+          "description": "向使用者銷售額外的 Imunify 功能。"
+        },
+        "enableForAll": {
+          "label": "為所有使用者啟用防護"
+        },
+        "purchasePageUrl": {
+          "label": "您的計費系統主機",
+          "description": "例如：https://whmcs.example.com/"
+        },
+        "groupName": "MyImunify"
+      },
+      "wordPress": {
+        "groupName": "WordPress 外掛",
+        "install": {
+          "label": "安裝 WordPress 外掛",
+          "description": "啟用此選項後，會在所有 WordPress 網站安裝 Imunify Security WP 外掛。您的客戶可以看到網站正受到主動監控，以及已自動清理的感染詳情。"
+        },
+        "waf": {
+          "label": "啟用 WordPress WAF",
+          "description": "為 WordPress 網站啟用 WAF 防護。停用後，會從此伺服器上的所有網站移除 WAF 規則。",
+          "warningOff": "此伺服器上所有帳號的 WordPress WAF 皆已停用"
+        },
+        "wafDefault": {
+          "label": "預設為新帳號啟用 WAF",
+          "description": "啟用後，新建立的主機帳號會自動啟用 WAF 防護。"
+        },
+        "aiBot": {
+          "label": "啟用 AI 機器人防護",
+          "description": "保護 WordPress 網站，防範濫用資源的 AI 爬蟲與自動化機器人。",
+          "preset": {
+            "label": "AI 機器人防護預設組合",
+            "placeholder": "選擇預設組合"
+          },
+          "presets": {
+            "balanced": "平衡",
+            "strict": "嚴格",
+            "monitor": "監控"
+          },
+          "default": {
+            "label": "預設為新帳號啟用 AI 機器人防護",
+            "description": "啟用後，新建立的主機帳號會自動啟用 AI 機器人防護。"
+          }
+        }
+      },
+      "smtpBlocking": {
+        "groupName": "SMTP 流量管理",
+        "enable": {
+          "label": "啟用 SMTP 流量管理",
+          "description": "啟用後，會依照下方設定封鎖傳出的 SMTP 流量。"
+        },
+        "ports": {
+          "label": "SMTP 連接埠",
+          "description": "要封鎖的 SMTP 連接埠清單，以逗號分隔。"
+        },
+        "allowUsers": {
+          "label": "允許的使用者",
+          "description": "不受 SMTP 封鎖限制的 Unix 使用者清單，以逗號分隔。"
+        },
+        "allowGroups": {
+          "label": "允許的群組",
+          "description": "不受 SMTP 封鎖限制的 Unix 群組清單，以逗號分隔。"
+        },
+        "allowLocal": {
+          "label": "允許本機",
+          "description": "啟用後，允許伺服器上的本機 SMTP 連線。"
+        },
+        "redirect": {
+          "label": "重新導向至本機",
+          "description": "啟用後，傳出的郵件流量會重新導向至本機連接埠。"
+        }
+      },
+      "errorReporting": {
+        "enableSentry": {
+          "descriptions": "將報告傳送至 {productName} 錯誤回報伺服器",
+          "label": "啟用 Sentry 錯誤回報"
+        },
+        "groupName": "錯誤回報"
+      },
+      "incidentsLogging": {
+        "autoRefresh": {
+          "descriptions": "秒數",
+          "label": "資安事件頁面的自動重新整理時間"
+        },
+        "groupName": "資安事件記錄",
+        "keepCount": "資安事件的最大保留數量",
+        "keepIncidents": "保留最近幾天的資安事件",
+        "logLevel": {
+          "descriptions": "資安事件中顯示的最低記錄等級",
+          "label": "記錄等級",
+          "modsec": "ModSecurity：",
+          "ossec": "OSSEC：",
+          "sliderTitle": "記錄等級："
+        },
+        "sendAdditional": {
+          "descriptions": "將經過混淆處理的敏感資料傳送至中央伺服器。",
+          "title": "傳送額外資料"
+        }
+      },
+      "installation": {
+        "groupName": "安裝",
+        "hardenedPhp": {
+          "description": "自動修補舊版 PHP，納入向後移植的修正。",
+          "label": "Hardened PHP"
+        },
+        "kernelCare": {
+          "description": "自動更新核心安全性，不需重新開機。",
+          "label": "KernelCare"
+        },
+        "more": "更多…"
+      },
+      "logLevels": {
+        "1": "無",
+        "2": "系統低優先順序通知",
+        "3": "成功／已授權的事件",
+        "4": "系統低優先順序錯誤",
+        "5": "使用者造成的錯誤",
+        "6": "低關聯性攻擊",
+        "7": "比對到「不良字詞」",
+        "8": "首次出現",
+        "9": "來自無效來源的錯誤",
+        "10": "多次使用者造成的錯誤",
+        "11": "完整性檢查警告",
+        "12": "高重要性事件",
+        "13": "異常錯誤",
+        "14": "高重要性安全事件",
+        "15": "嚴重攻擊"
+      },
+      "modSecLevels": {
+        "0": "EMERGENCY（緊急）- 由異常評分資料關聯產生，同時有傳入攻擊與傳出資料外洩",
+        "1": "ALERT（警報）- 由關聯分析產生，同時有傳入攻擊與傳出的應用程式層級錯誤",
+        "2": "CRITICAL（重大）- 異常分數 5。這是未經關聯分析時可能的最高嚴重性等級，通常由網頁攻擊規則產生（40 級檔案）",
+        "3": "ERROR（錯誤）- 異常分數 4。大多由傳出資料外洩規則產生（50 級檔案）",
+        "4": "WARNING（警告）- 異常分數 3。由惡意用戶端規則產生（35 級檔案）",
+        "5": "NOTICE（注意）- 異常分數 2。由通訊協定政策與異常檔案產生",
+        "6": "INFO（資訊）",
+        "7": "DEBUG（偵錯）"
+      },
+      "ossec": {
+        "active_response": {
+          "description": "主動回應是 Imunify360 由 OSSEC（IDS）驅動的功能，經過重新設計，可封鎖對受攻擊的特定伺服器連接埠的存取。\n此功能的目的是大幅降低誤判率，同時提升偵測與封鎖密集暴力破解請求的能力。",
+          "label": "主動回應"
+        },
+        "groupName": "OSSEC"
+      },
+      "csfIntegration": {
+        "catch_lfd_events": {
+          "description": "讓 Imunify360 管理 CSF 事件與 IP 清單",
+          "label": "管理 CSF 事件與清單"
+        },
+        "groupName": "第三方整合"
+      },
+      "webshield": {
+        "groupName": "WebShield",
+        "warningRequire": "需要 WebShield",
+        "enable": {
+          "label": "啟用 WebShield",
+          "description": "關閉此選項時，WebShield 與灰名單都會停用。記憶體較少的伺服器建議停用。如果停用此選項並啟用「精簡 WAF 規則集」，Imunify360 會切換至「低資源用量」模式。"
+        },
+        "known_proxies_support": {
+          "description": "可辨識並封鎖位於 Cloudflare 與 MaxCDN 後方、有可疑活動的 IP",
+          "label": "偵測 CDN 後方的 IP"
+        },
+        "splash_screen": {
+          "description": "對使用可疑 IP 的訪客顯示 JavaScript 驗證頁面，以確認是機器人還是真人。可大幅降低伺服器負載，且不影響搜尋機器人、CDN 服務商等合法機器人。",
+          "note": " 此功能需要額外 20MB 的記憶體。",
+          "label": "防機器人保護"
+        },
+        "panel_protection": {
+          "label": "cPanel 帳號防護",
+          "description": "對任何嘗試存取主機控制台介面的使用者顯示 JavaScript 驗證，防止機器人入侵並使用帳號。\n 注意：存取網頁介面／API 的合法自動化服務必須手動加入白名單。"
+        }
+      },
+      "controlPanel": {
+        "groupName": "控制台",
+        "compromisedUserPasswordReset": {
+          "label": "重設遭入侵帳號的密碼",
+          "description": "帳號遭標記為已入侵時，其擁有者在下次登入時必須重設密碼。"
+        },
+        "compromisedUserAdminNotification": {
+          "label": "啟用遭入侵帳號的電子郵件通知",
+          "description": "如果主機上發現密碼遭入侵的使用者，管理員會收到附有使用者清單的電子郵件通知。"
+        }
+      },
+      "pam": {
+        "groupName": "PAM",
+        "enable": {
+          "label": "PAM 暴力破解攻擊防護",
+          "description": "此功能結合 PAM 模組授權、RBL 檢查與 IP 黑名單，提供進階的暴力破解防護。"
+        },
+        "eximDovecotProtection": {
+          "label": "Exim+Dovecot 暴力破解攻擊防護",
+          "description": "此功能可針對 Dovecot 暴力破解攻擊提供進階防護。"
+        },
+        "ftpProtection": {
+          "label": "FTP 暴力破解攻擊防護",
+          "description": "此功能可針對 FTP 暴力破解攻擊提供進階防護。",
+          "warningMoreText": "詳情請參閱 Imunify360 說明文件。"
+        }
+      },
+      "mod_sec": {
+        "groupName": "WAF 設定",
+        "appSpecificRuleset": {
+          "label": "套用 CMS 專屬 WAF 規則",
+          "description": "依照偵測到的內容管理系統（WordPress、Joomla、Drupal 等）\n及其外掛套用網域規則，讓 WAF 規則更有效保護網站並減少誤判。\n所有變更（新增或移除網域、新增或移除內容管理系統）會在一天內套用。\n停用時，所有網域都會套用預設的 Imunify360 WAF 規則。"
+        },
+        "ruleSet": {
+          "label": "精簡 ModSec 規則集",
+          "description": "開啟此選項時，會停用記憶體用量高的 Imunify WAF 規則，但仍啟用關鍵規則集，可大幅降低記憶體用量。建議用於記憶體較少的伺服器。如果啟用此選項並停用 WebShield，Imunify360 會切換至「低資源用量」模式。"
+        },
+        "wordPressAccountCompromise": {
+          "label": "WordPress 帳號入侵防護",
+          "description": "此選項會為 WordPress 網站啟用一項安全設定，適用於使用者採用暴力破解字典中的弱密碼時。嘗試登入 WordPress 的使用者會被帶到顯示警示訊息的特殊頁面，並必須重設密碼，以防帳號遭未經授權使用。",
+          "warning": "此開關會停用「弱密碼登入防護」並允許使用弱密碼，但不會停用對遭入侵帳號的啟發式防護。"
+        }
+      }
+    },
+    "malware": {
+      "cleanup": {
+        "groupName": "清理",
+        "keepOriginalFilesDays": {
+          "label": "原始檔案保留天數"
+        },
+        "trimFiles": "清空檔案，而不是移除",
+        "description": "將檔案截斷為零長度，而不是移除檔案。",
+        "stopProcessOnCleanup": {
+          "label": "停止執行惡意檔案的程序",
+          "description": "清理惡意軟體時，停止檔案擁有者正在執行或開啟該檔案的程序，避免檔案被還原。網頁伺服器、多個帳號共用的工作程序、root 與系統程序一律不會停止。",
+          "modes": "僅回報：不會停止任何程序，但會在惡意軟體歷史記錄與代理程式記錄中列出原本會停止的程序。預設：由 Imunify 管理此設定，並可能逐步開啟。",
+          "reportOnly": "選擇「停止程序」時，Imunify 只會針對已在此伺服器啟用的比對類型停止程序。其他比對結果會在惡意軟體歷史記錄中顯示為「原本會停止的程序」，因此即使選擇「停止程序」，您仍可能看到這類項目。",
+          "options": {
+            "default": "預設（由 Imunify 管理）",
+            "disabled": "已停用",
+            "log": "僅回報",
+            "kill": "停止程序"
+          }
+        }
+      },
+      "general": {
+        "backupMaxDays": "使用不早於幾天的備份",
+        "defaultAction": {
+          "label": "偵測到時的預設動作",
+          "options": {
+            "notify": "僅在儀表板中顯示",
+            "cleanup": "清理"
+          },
+          "placeholder": "選擇預設動作"
+        },
+        "rapidScan": {
+          "descriptions": "大幅提升重複掃描的速度。採用雲端輔助掃描並快取本機結果，不必重新掃描未變更的檔案。",
+          "title": "啟用 RapidScan"
+        },
+        "enableScanCpanel": {
+          "descriptions": "透過 cPanel 檔案管理員增加一層防護。封鎖惡意檔案上傳，並防止惡意內容加入正常檔案。",
+          "label": "封鎖透過 cPanel 檔案管理員上傳的惡意檔案"
+        },
+        "enableScanFtp": {
+          "descriptions": "需要 pure-ftpd",
+          "label": "自動掃描透過 FTP 上傳的所有檔案"
+        },
+        "optimizeRealtimeScan": {
+          "descriptions": "使用 fanotify 與 CloudLinux FileChange API 監控檔案變更，相較於 inotify 可降低系統負載",
+          "label": "最佳化即時掃描"
+        },
+        "enableScanInotify": {
+          "descriptions": "即時監控使用者主資料夾中的檔案變更，偵測到新增或修改的檔案時立即執行惡意軟體掃描。",
+          "label": "自動掃描所有修改過的檔案"
+        },
+        "enableScanModsec": {
+          "descriptions": "需要 mod_security",
+          "label": "自動掃描透過網頁上傳的所有檔案"
+        },
+        "groupName": "一般",
+        "sendForAnalysis": "自動傳送可疑與惡意檔案以供分析",
+        "tryToRestore": {
+          "descriptions": {
+            "ifExists": "如果有乾淨的複本，則從備份還原。",
+            "otherwise": "否則套用預設動作"
+          },
+          "label": "優先嘗試從備份還原"
+        },
+        "detectElf": {
+          "label": "二進位（ELF）惡意軟體偵測",
+          "description": "搜尋使用者主目錄中的所有二進位檔（ELF 檔案），並視為惡意檔案。"
+        },
+        "prioritizeUserOnDemandScans": {
+          "label": "優先執行使用者啟動的掃描",
+          "description": "讓一般使用者啟動的隨選掃描優先於佇列中的背景掃描。"
+        },
+        "crontabs": {
+          "label": "啟用 crontab 檔案掃描",
+          "description": "掃描系統與使用者的 crontab 檔案，找出惡意工作。"
+        },
+        "hyperscan": {
+          "label": "啟用 Hyperscan",
+          "description": "使用 Hyperscan 正規表示式引擎，大幅提升掃描速度。注意：啟用此選項後，掃描可能會額外使用最多 50MB 的記憶體。"
+        },
+        "mdsEnable": {
+          "label": "惡意軟體資料庫掃描程式",
+          "description": "資料庫防毒：自動偵測並清理 WordPress 資料庫中的惡意軟體。"
+        }
+      },
+      "proactive": {
+        "blamer": {
+          "description": "追蹤惡意 PHP 程式碼的執行並回報給 CloudLinux，以改善 {productName} 的伺服器防護與惡意軟體偵測。",
+          "title": "啟用 Blamer"
+        },
+        "phpImmunity": {
+          "description": "在主動防禦層級自動偵測並修補軟體漏洞，防止透過相同漏洞再次感染。",
+          "title": "PHP 免疫"
+        },
+        "groupName": "主動防禦"
+      },
+      "resourceConsumption": {
+        "groupName": "資源用量",
+        "low": "低",
+        "high": "高",
+        "cpu": {
+          "label": "CPU 用量",
+          "descriptions": "惡意軟體掃描程式的 CPU 用量等級。請注意：CPU 用量低代表掃描速度慢"
+        },
+        "io": {
+          "label": "I/O 用量",
+          "descriptions": "惡意軟體掃描程式的 I/O 用量等級。請注意：I/O 用量低代表掃描速度慢"
+        }
+      },
+      "scheduledScanning": {
+        "groupName": "背景掃描",
+        "hour": {
+          "label": "執行時間",
+          "placeholder": "要執行的時間"
+        },
+        "interval": {
+          "label": "執行掃描",
+          "options": {
+            "day": "每天",
+            "month": "每月",
+            "none": "永不",
+            "week": "每週"
+          },
+          "placeholder": "選擇週期"
+        },
+        "monthDay": {
+          "label": "每月執行日",
+          "placeholder": "每月執行日"
+        },
+        "weekDay": {
+          "label": "執行日",
+          "placeholder": "每週執行日"
+        }
+      }
+    },
+    "notification": {
+      "emails": {
+        "label": "預設管理員電子郵件",
+        "description": "用於所有已啟用的管理員電子郵件通知的預設信箱清單。"
+      },
+      "from": {
+        "label": "寄件者",
+        "description": "指定 Hooks 寄出的所有電子郵件的寄件者。"
+      },
+      "panelNotifications": {
+        "button": {
+          "label": "控制台通知",
+          "description": "管理透過主機控制台寄出的伺服器安全電子郵件。",
+          "action": "管理控制台通知"
+        },
+        "dialog": {
+          "title": "控制台電子郵件通知",
+          "description": "這些電子郵件會透過您的主機控制台寄出。請選擇您想收到通知的事件類型；其他控制台通知僅由主開關控制。"
+        },
+        "enable": {
+          "label": "啟用控制台通知",
+          "description": "透過主機控制台寄送伺服器安全電子郵件。關閉此選項可一次停止所有通知。"
+        },
+        "types": {
+          "malware_found": {
+            "label": "發現惡意軟體",
+            "description": "惡意軟體掃描程式在伺服器上發現惡意檔案時，寄送電子郵件。"
+          },
+          "malware_detected": {
+            "label": "在網站上偵測到惡意軟體",
+            "description": "網站網址掃描發現惡意軟體時，寄送電子郵件。"
+          },
+          "malicious_redirect_detected": {
+            "label": "偵測到惡意重新導向",
+            "description": "在網站上偵測到惡意重新導向時，寄送電子郵件。"
+          },
+          "aibolit_vulnerable": {
+            "label": "掃描程式版本有漏洞",
+            "description": "已安裝的 AI-Bolit 元件有已知漏洞、需要更新 Imunify 時，寄送電子郵件。"
+          },
+          "insecure_wp_core": {
+            "label": "WordPress 版本不安全",
+            "description": "已安裝的 WordPress 核心有已知漏洞時，寄送電子郵件。"
+          },
+          "outdated_wp_core": {
+            "label": "WordPress 版本過舊",
+            "description": "已安裝的 WordPress 核心版本過舊時，寄送電子郵件。"
+          },
+          "scan_not_scheduled": {
+            "label": "未排定惡意軟體掃描",
+            "description": "伺服器上未設定惡意軟體排程掃描時，寄送電子郵件。"
+          },
+          "wordpress_themes_and_plugins": {
+            "label": "WordPress 外掛與佈景主題過舊或有漏洞",
+            "description": "已安裝的 WordPress 外掛或佈景主題過舊或有已知漏洞時，寄送電子郵件。"
+          }
+        }
+      },
+      "groups": {
+        "realtimeScanMalwareDetected": {
+          "label": "即時掃描：偵測到惡意軟體",
+          "tooltip": "即時掃描偵測到惡意軟體時傳送通知"
+        },
+        "userScanStarted": {
+          "label": "使用者掃描：已開始",
+          "tooltip": "使用者掃描開始後立即傳送通知"
+        },
+        "userScanFinished": {
+          "label": "使用者掃描：已完成",
+          "tooltip": "使用者掃描完成後立即傳送通知，無論是否發現惡意軟體"
+        },
+        "customScanStarted": {
+          "label": "自訂掃描：已開始",
+          "tooltip": "隨選（手動）掃描開始後立即傳送通知"
+        },
+        "customScanFinished": {
+          "label": "自訂掃描已完成",
+          "tooltip": "隨選（手動）掃描完成後立即傳送通知，無論是否發現惡意軟體"
+        },
+        "customScanMalwareFound": {
+          "label": "自訂掃描：偵測到惡意軟體",
+          "tooltip": "隨選掃描完成並發現惡意軟體時傳送通知"
+        },
+        "userScanMalwareFound": {
+          "label": "使用者掃描：偵測到惡意軟體",
+          "tooltip": "使用者帳號的惡意軟體掃描完成並發現惡意軟體時傳送通知"
+        },
+        "scriptBlocked": {
+          "label": "已封鎖指令碼",
+          "tooltip": "主動防禦封鎖惡意指令碼時傳送通知"
+        }
+      },
+      "fields": {
+        "adminEmails": {
+          "label": "管理員電子郵件",
+          "description": "此事件專用的自訂信箱清單。寄送電子郵件通知時，會與預設信箱一併使用",
+          "checkboxTitle": "預設管理員電子郵件"
+        },
+        "enableEmailNotification": {
+          "label": "為管理員啟用電子郵件通知",
+          "description": "事件發生時寄送電子郵件通知。通知會寄到下方指定的自訂清單；勾選「預設管理員電子郵件」時，也會寄到預設的管理員信箱。"
+        },
+        "notifyEvery": {
+          "mins": {
+            "label": "通知間隔（分鐘）",
+            "description": "通知間隔的分鐘數。間隔內發生的所有事件資料會彙整後一併傳送。"
+          },
+          "sec": {
+            "label": "通知間隔（秒）",
+            "description": "通知間隔的秒數。間隔內發生的所有事件資料會彙整後一併傳送。"
+          }
+        },
+        "enableScriptExecute": {
+          "label": "啟用指令碼執行",
+          "description": "事件發生時執行指令碼（事件處理程式）。"
+        },
+        "runScript": {
+          "label": "執行指令碼",
+          "description": "事件發生時要執行的指令碼或其他 Linux 執行檔的完整路徑。請確認指令碼已設定執行權限（+x）。支援每行一個的指令碼清單。"
+        }
+      }
+    },
+    "menu": {
+      "attributions": "版權聲明",
+      "backups": "備份",
+      "disabledRules": "已停用的規則",
+      "featuresManagement": "功能管理",
+      "general": "一般",
+      "malware": "惡意軟體",
+      "notifications": "通知"
+    },
+    "saveSettings": "儲存變更",
+    "successSaveMessage": "設定已儲存",
+    "title": "設定"
+  },
+  "warning": {
+    "scan_pure_ftpd": "偵測到第三方的 pure-uploadscript 程序，因此已停用對 pure-ftpd 上傳檔案的即時掃描",
+    "scan_inotify_control_panel": "未偵測到有效的控制台，因此已停用 inotify 掃描",
+    "scan_inotify_cxswatch_daemon": "偵測到執行中的 cxswatch 常駐程式，因此已停用 inotify 掃描",
+    "scan_modsec": "未安裝 mod_security，因此已停用對網頁上傳檔案的即時掃描",
+    "csf_dos_protector": "CSF 正在執行，因此已停用 DoS 防護",
+    "mod_sec_app_specific_ruleset_apache_v24": "此選項適用於執行 Apache v2.4 與 ModSecurity 2 的伺服器",
+    "smtp_blocking_enable": "與「WHM >> SMTP 限制」衝突，兩者皆為 SMTP 流量管理功能。",
+    "smtp_blocking_kernel_support": "核心不支援 SMTP 封鎖",
+    "smtp_blocking_CSF_block": "Imunify360 的 SMTP 封鎖功能與 CSF 的 SMTP 封鎖衝突",
+    "smtp_blocking_ip6table_nat": "缺少 ip6table_nat 核心模組，因此此選項只對 IPv4 流量有效，對 IPv6 無效",
+    "webshield_ssl_cache_not_configured": "尚未設定 WebShield SSL 快取",
+    "remoteip_loopback_untrusted": "Apache 可能未將 127.0.0.1 視為受信任的代理伺服器；若是如此，經由 WebShield 代理的訪客會顯示為 127.0.0.1，其 WAF 事件也會遺失。原因可在 /var/log/imunify360/console.log 與 imunify360-agent doctor 的輸出中找到。通常是缺少 i360.remoteip.conf：請重新安裝適用於您控制台的 Imunify360 防火牆套件（imunify360-firewall-cpanel、-plesk、-directadmin）以還原該檔案（在 Ubuntu/Debian 上請加上 -o Dpkg::Options::=--force-confmiss）",
+    "waf_incidents_attributed_to_loopback": "WAF 事件被歸於 127.0.0.1，但請求其實是透過 WebShield 等本機代理伺服器傳入，因此無法得知真正的訪客，這些事件也會被捨棄。請讓網頁伺服器從 127.0.0.1 傳送的 X-Forwarded-For 取得用戶端位址（Apache：使用 mod_remoteip，並設定 RemoteIPInternalProxy 127.0.0.1 與 RemoteIPHeader X-Forwarded-For；LiteSpeed：將「Use Client IP in Header」設為「Trusted IP Only」，並在 Access Control 的允許清單中加入 127.0.0.1T）",
+    "scan_intensity_io_cfq": "此選項僅在使用 CFQ IO 排程器時有效",
+    "scan_hyperscan_no_ssse3": "需要 SSSE3 CPU 指令集。如果您使用 QEMU/KVM，請勿使用預設或過舊的 CPU 型號。",
+    "scan_hyperscan_el6": "不支援 CentOS 6。",
+    "pam_ftp_not_available": "此功能在目前的 FTP 伺服器設定中無法使用。",
+    "set_by_admin": "此值由伺服器管理員設定",
+    "php_immunity_enabled": "因 PHP 免疫而強制開啟。請先關閉 PHP 免疫，才能設定此選項",
+    "stand-alone": {
+      "title": "內部錯誤",
+      "error-description": "請確認 Imunify 的安裝設定正確。請參閱|說明文件。",
+      "socketError": "無法存取 socket 檔案，可能是因為權限不足"
+    }
+  },
+  "support": {
+    "attachments": "附件",
+    "cln": {
+      "description": "請填寫您的 CLN 帳號名稱。如不適用，請填 NONE",
+      "placeholder": "CLN 帳號",
+      "title": "CLN 帳號（選填）"
+    },
+    "description": {
+      "description": "請輸入您的需求詳情。我們的支援人員會盡快回覆",
+      "placeholder": "說明",
+      "title": "說明"
+    },
+    "email": {
+      "placeholder": "您的電子郵件地址",
+      "title": "您的電子郵件地址"
+    },
+    "subject": {
+      "placeholder": "主旨",
+      "title": "主旨"
+    },
+    "submit": "送出",
+    "success": {
+      "link": "直接連結如下：",
+      "subtitle": "您很快會收到一封包含進一步資訊的電子郵件。",
+      "title": "已成功將需求傳送給支援團隊。",
+      "checkEmail": "請查看您的電子郵件收件匣，以取得工單連結！"
+    },
+    "title": "聯絡支援團隊"
+  },
+  "tooltips": {
+    "clickToCopyDomain": "按一下即可將網域複製到剪貼簿",
+    "ipAdd": "範例：1.2.3.4, 1.2.3.0/24, 1111:2222:3333:4444::/64, 1111:2222:3333::/48"
+  },
+  "uam": {
+    "title": "WebShield",
+    "description": "受攻擊模式會在訪客進入網域之前，先顯示 JavaScript 驗證頁面。",
+    "tabs": {
+      "underAttackMode": "受攻擊模式"
+    },
+    "rulesNote": "規則由上而下比對，並套用第一條符合的規則，與 iptables/nftables 相同。未啟用的規則會略過。",
+    "settings": {
+      "enableService": "啟用服務",
+      "enableServiceDescription": "開啟或關閉整台伺服器的服務。",
+      "allowUsers": "對一般使用者顯示此服務",
+      "allowUsersDescription": "讓非特權使用者管理自己網域的規則。"
+    },
+    "table": {
+      "headers": {
+        "id": "ID",
+        "active": "啟用中",
+        "owner": "擁有者",
+        "domain": "網域",
+        "cookieTtl": "Cookie 有效時間",
+        "hits": "命中次數：",
+        "label": "標籤"
+      }
+    },
+    "actions": {
+      "add": "新增",
+      "view": "檢視",
+      "edit": "編輯",
+      "delete": "移除"
+    },
+    "tooltips": {
+      "notOwner": "只有規則擁有者可以管理此規則。"
+    },
+    "filters": {
+      "searchBy": "篩選條件",
+      "domain": "網域",
+      "owner": "擁有者",
+      "domainPlaceholder": "依網域篩選",
+      "ownerPlaceholder": "依擁有者篩選",
+      "periodsShort": {
+        "today": "今天",
+        "1h": "1 小時",
+        "4h": "4 小時",
+        "24h": "24 小時",
+        "4d": "4 天",
+        "7d": "7 天"
+      },
+      "periods": {
+        "today": "今天",
+        "1h": "最近 1 小時",
+        "4h": "最近 4 小時",
+        "24h": "最近 24 小時",
+        "4d": "最近 4 天",
+        "7d": "最近 7 天"
+      }
+    },
+    "dialog": {
+      "addTitle": "新增規則",
+      "editTitle": "編輯規則",
+      "viewTitle": "規則詳細資料",
+      "noDomains": "沒有符合的網域",
+      "domainLocked": "無法變更",
+      "ttlCustom": "自訂…",
+      "ttlCustomPlaceholder": "例如 90m 或 6h",
+      "close": "關閉",
+      "subtitle": "規則 #{id} · 擁有者 {owner}",
+      "subtitleReadonly": "規則 #{id} · 擁有者 {owner} · 唯讀",
+      "domain": "網域",
+      "domainPlaceholder": "選擇網域",
+      "domainPlaceholderWildcard": "選擇網域或輸入其萬用字元",
+      "cookieTtl": "驗證 Cookie 的有效時間",
+      "label": "標籤",
+      "labelPlaceholder": "標籤（選填）",
+      "paths": "路徑",
+      "pathsMode": {
+        "all": "整個網域",
+        "include": "僅限列出的路徑",
+        "exclude": "列出的路徑以外的所有路徑"
+      },
+      "condition": {
+        "equals": "等於",
+        "prefix": "開頭為",
+        "suffix": "結尾為",
+        "contains": "包含",
+        "wildcard": "符合萬用字元",
+        "query_contains": "查詢字串包含",
+        "query_regex": "查詢字串符合正規表示式"
+      },
+      "matcherValuePlaceholder": "路徑，例如 /api",
+      "addMatcher": "新增路徑",
+      "removeMatcher": "移除路徑",
+      "confirmAdd": "新增",
+      "confirmEdit": "儲存"
+    },
+    "warnings": {
+      "serviceDisabledAdmin": "服務已停用。請在上方設定中啟用服務，才能管理規則。",
+      "serviceDisabledClient": "服務已停用。伺服器管理員已關閉此服務。",
+      "unavailable": "服務無法使用。請稍後再試。"
+    },
+    "notifications": {
+      "ruleAdded": "已新增規則。",
+      "ruleUpdated": "已更新規則。",
+      "ruleActivated": "已啟用規則。",
+      "ruleDeactivated": "已停用規則。",
+      "ruleDeleted": "已移除規則。",
+      "settingsSaved": "已儲存設定。"
+    },
+    "test": {
+      "label": "以規則測試網址：",
+      "placeholder": "例如 example.com/path",
+      "button": "測試",
+      "testing": "測試中…",
+      "clear": "清除",
+      "match": "符合規則 #{id}",
+      "noMatch": "沒有符合的規則 — 訪客不需要驗證",
+      "invalid": "請輸入有效的網域或網址，例如 example.com/path"
+    }
+  },
+  "l7prot": {
+    "description": "速率限制可設定訪客在一段時間內對網域發出的請求數上限，並對超出上限的流量進行驗證、封鎖或放行。",
+    "tabs": {
+      "rateLimiting": "速率限制"
+    },
+    "rulesNote": "規則由上而下比對，並套用第一條符合的規則；伺服器管理員的規則會優先比對。未啟用的規則會略過。",
+    "settings": {
+      "enableService": "啟用服務",
+      "enableServiceDescription": "開啟或關閉整台伺服器的服務。",
+      "allowUsers": "對一般使用者顯示此服務",
+      "allowUsersDescription": "讓非特權使用者管理自己網域的規則。"
+    },
+    "defaults": {
+      "title": "預設設定",
+      "description": "套用於沒有符合任何規則的請求，以及規則中保留預設值的欄位。",
+      "limit": "限制",
+      "timeframe": "時間範圍",
+      "action": "動作",
+      "logEvents": "記錄事件",
+      "on": "開啟",
+      "off": "關閉",
+      "change": "變更",
+      "dialogTitle": "變更預設設定",
+      "limitPlaceholder": "例如 300 或 10k",
+      "timeframePlaceholder": "例如 30s、5m 或 1h（10s 至 12h）",
+      "logEventsDescription": "將超出上限的事件寫入存取記錄",
+      "confirm": "儲存"
+    },
+    "action": {
+      "continue": "繼續",
+      "allow": "允許",
+      "deny": "拒絕",
+      "splash": "顯示驗證頁面"
+    },
+    "table": {
+      "headers": {
+        "id": "ID",
+        "active": "啟用中",
+        "owner": "擁有者",
+        "domains": "網域",
+        "ips": "IP",
+        "limit": "限制",
+        "timeframe": "時間範圍",
+        "action": "動作",
+        "label": "標籤"
+      },
+      "inherited": "沿用預設設定"
+    },
+    "actions": {
+      "add": "新增",
+      "view": "檢視",
+      "edit": "編輯",
+      "delete": "移除"
+    },
+    "tooltips": {
+      "notOwner": "只有規則擁有者可以管理此規則。"
+    },
+    "filters": {
+      "searchBy": "篩選條件",
+      "domain": "網域",
+      "ip": "IP",
+      "owner": "擁有者",
+      "domainPlaceholder": "依網域篩選",
+      "ipPlaceholder": "依 IP 或網路篩選",
+      "ownerPlaceholder": "依擁有者篩選"
+    },
+    "dialog": {
+      "addTitle": "新增規則",
+      "editTitle": "編輯規則",
+      "viewTitle": "規則詳細資料",
+      "close": "關閉",
+      "subtitle": "規則 #{id} · 擁有者 {owner}",
+      "subtitleReadonly": "規則 #{id} · 擁有者 {owner} · 唯讀",
+      "domains": "網域",
+      "domainPlaceholder": "選擇網域",
+      "domainPlaceholderWildcard": "選擇網域或輸入其萬用字元",
+      "noDomains": "沒有符合的網域",
+      "addDomain": "新增網域",
+      "removeDomain": "移除網域",
+      "ips": "IP 位址",
+      "ipsPlaceholder": "例如 1.2.3.4, 10.0.0.0/24, 2001:db8::/32",
+      "scopeHint": "請至少新增一個網域或 IP 位址。",
+      "scopeHintUser": "請至少新增一個您的網域。",
+      "limit": "限制",
+      "timeframe": "時間範圍",
+      "action": "動作",
+      "inherited": "預設：{value}",
+      "label": "標籤",
+      "labelPlaceholder": "標籤（選填）",
+      "confirmAdd": "新增",
+      "confirmEdit": "儲存"
+    },
+    "warnings": {
+      "serviceDisabledAdmin": "服務已停用。請在上方設定中啟用服務，才能管理規則。",
+      "serviceDisabledClient": "服務已停用。伺服器管理員已關閉此服務。",
+      "unavailable": "服務無法使用。請稍後再試。"
+    },
+    "notifications": {
+      "ruleAdded": "已新增規則。",
+      "ruleUpdated": "已更新規則。",
+      "ruleActivated": "已啟用規則。",
+      "ruleDeactivated": "已停用規則。",
+      "ruleDeleted": "已移除規則。",
+      "settingsSaved": "已儲存設定。",
+      "defaultsSaved": "已儲存預設設定。"
+    },
+    "test": {
+      "label": "以規則測試請求：",
+      "ipPlaceholder": "來源 IP，例如 1.2.3.4",
+      "urlPlaceholder": "例如 example.com/path",
+      "button": "測試",
+      "testing": "測試中…",
+      "clear": "清除",
+      "match": "符合規則 #{id}",
+      "noMatch": "沒有符合的規則 — 將套用預設設定",
+      "invalidIp": "請輸入有效的 IPv4 或 IPv6 位址或網路。",
+      "invalidUrl": "請輸入有效的網域或網址，例如 example.com/path"
+    }
+  },
+  "upgrade": {
+    "perMonth": "／月",
+    "av": {
+      "improvedTitle": "一鍵清理惡意軟體",
+      "title": "Antivirus Plus",
+      "titleInDescription": "不需要專業技能",
+      "description": "若要可靠地一鍵清理\n 受惡意軟體感染的檔案，請升級至 ImunifyAV+",
+      "benefits": {
+        "malwareDetection": "以特徵碼與啟發式分析偵測惡意軟體",
+        "malwareCleanup": "一鍵清理惡意軟體",
+        "scheduledScanning": "排程掃描"
+      }
+    },
+    "im360": {
+      "allInOneSecuritySuite": "全方位安全防護套件",
+      "improvedTitle": "自動清理 + 即時防護",
+      "title": "全方位安全防護套件：\n防毒與即時伺服器防護",
+      "description": "自動清理惡意軟體\n保護網站免於遭駭與被列入黑名單",
+      "fullProtection": "完整防護",
+      "includes": "包含",
+      "benefits": {
+        "realTimeExecutions": "主動防禦可即時封鎖\n 惡意 PHP 執行",
+        "stopBots": "阻擋惡意機器人與垃圾留言",
+        "outdatedAndSoftware": "KernelCare、HardenedPHP 與網頁應用程式防火牆可保護過舊及有漏洞的軟體",
+        "comprehensiveSecurity": "開箱即用的全面防護",
+        "professionalSupport": "全年無休的專業支援"
+      }
+    },
+    "readMore": "閱讀更多",
+    "buyButton": "立即購買"
+  },
+  "upgradeNeeded": {
+    "title": "{name, select, firewall{防火牆} pd{主動防禦} kernelcare{ KernelCare } other{}}整合僅在 Imunify360 中提供",
+    "reputationManagementTitle": "信譽管理整合僅在 ImunifyAV+ 中提供",
+    "upgrade": "升級 Imunify",
+    "firewall": "升級以防範已知的網頁攻擊。",
+    "pd": "升級以主動抵禦已知與新型的網頁攻擊。",
+    "reputationManagement": "升級以追蹤網站信譽，避免影響 Google 等搜尋引擎的排名。",
+    "kernelcare": "升級以提升伺服器的運作時間，並防範核心漏洞。"
+  },
+  "userside": {
+    "bigWarning": {
+      "body": "上次惡意軟體掃描發現 {count} 個檔案受到感染並已隔離。這些問題無法自動修復，必須手動處理。檔案清單請見|儀表板",
+      "title": "警告！"
+    },
+    "history": {
+      "malware": {
+        "logLine": "行",
+        "logAttackHint": "請檢查網站是否有檔案引入（file include）漏洞，並輪替記錄檔。",
+        "events": {
+          "added_to_ignore": "已加入忽略清單",
+          "cleanup_done": "已清理",
+          "cleanup_pending": "清理中",
+          "cleanup_removed": "清理程序已移除內容",
+          "cleanup_started": "已開始清理",
+          "deleted": "已永久刪除",
+          "deleted_from_ignore": "已從忽略清單刪除",
+          "failed_to_cleanup": "清理失敗",
+          "failed_to_delete": "無法刪除",
+          "failed_to_delete_from_ignore": "無法從忽略清單刪除",
+          "failed_to_ignore": "無法加入忽略清單",
+          "failed_to_quarantine": "無法隔離",
+          "failed_to_restore_from_backup": "無法從備份還原",
+          "failed_to_restore_from_quarantine": "無法從隔離區還原",
+          "failed_to_restore_original": "無法還原原始檔案",
+          "partially_restored_original": "已部分還原原始檔案",
+          "failed_to_store_original": "無法儲存原始檔案",
+          "failed_to_submit": "無法提交分析",
+          "found": "偵測為惡意檔案",
+          "quarantined": "已隔離",
+          "restore_from_backup_started": "正在從備份還原",
+          "restored_from_backup": "已成功從備份還原",
+          "requires_myimunify_protection": "受感染（進階）",
+          "restored_from_quarantine": "已從隔離區還原",
+          "restored_original": "已還原原始檔案",
+          "submitted_for_analysis": "已提交分析",
+          "pending": "待處理",
+          "unable_to_cleanup": "無法清理",
+          "not_exist": "已不存在",
+          "process_stopped": "程序已停止",
+          "process_would_be_stopped": "原本會停止的程序",
+          "process_not_stopped": "程序未停止",
+          "log_attack_trace": "網頁記錄中的攻擊軌跡"
+        },
+        "cleanupDetails": {
+          "reason": "原因：{reason}",
+          "onPath": "位於 {path}",
+          "accessingPath": "存取 {path} 時",
+          "user": "清理程序以使用者 {user} 的身分執行。",
+          "reasons": {
+            "no_recipe_matched": "沒有任何清理規則能移除此檔案中的惡意軟體。",
+            "cas_white": "雲端服務將此檔案判定為乾淨。",
+            "cloudav_no_clean_version": "雲端服務沒有提供乾淨的版本。",
+            "cloudav_disabled": "雲端清理已停用。",
+            "cloudav_http_402": "您的授權不包含雲端清理。請聯絡您的授權服務商以啟用（HTTP 402）。",
+            "cloudav_license_not_active": "此伺服器的授權在雲端未啟用，因此無法使用雲端清理。請以有效授權註冊伺服器，或聯絡您的授權服務商。",
+            "cloudav_api_error": "雲端服務無法完成請求。",
+            "cloudav_file_too_large": "檔案超過雲端清理的大小限制。",
+            "match_limit_reached": "檢查檔案是否含有惡意軟體時達到處理上限，因此清理已停止。",
+            "file_changed_since_detection": "檔案在偵測後已變更。",
+            "permission_denied": "檔案或目錄權限阻擋了清理。",
+            "file_not_found": "找不到檔案。",
+            "symlink_refused": "已拒絕清理此符號連結。",
+            "system_owner": "已拒絕清理系統擁有的檔案。",
+            "file_too_large": "檔案超過清理的大小限制。",
+            "read_error": "無法讀取檔案。",
+            "write_error": "無法寫入清理後的檔案。",
+            "matched_not_cleaned": "偵測到惡意軟體，但無法移除。",
+            "empty_content": "檔案是空的。",
+            "patch_unavailable": "此檔案沒有可用的修補。",
+            "patch_download_error": "無法下載修補。",
+            "patch_write_error": "無法寫入修補。",
+            "file_changed_during_cleanup": "檔案在清理期間已變更。",
+            "legacy_reason_unavailable": "此清理程式未提供原因。",
+            "report_missing": "清理程式未回報此檔案的結果。",
+            "cleanup_process_failed": "清理程序在回報此檔案之前失敗。",
+            "unsupported_result": "清理程式回傳的結果無法由此版本的代理程式解讀。",
+            "rescan_detected": "清理後仍偵測到惡意軟體。",
+            "owner_unresolved": "檔案擁有者沒有對應的使用者帳號，因此不會自動清理此檔案。請手動清理。",
+            "account_removal_in_progress": "檔案位於正在移除的帳號主目錄中。",
+            "owner_mismatch": "檔案擁有者在偵測後已變更。",
+            "ancestor_not_owned": "此檔案路徑中的某個目錄屬於 root、系統帳號或其他帳號，而清理程序以檔案擁有者的身分執行，無法進入該目錄。在該目錄變更之前，不會自動清理此檔案。請手動清理，或授予檔案擁有者該目錄的存取權。"
+          },
+          "permissionDenied": {
+            "immutable": "檔案已設定不可變更（immutable）旗標而遭鎖定，因此這次無法清理。如果旗標仍存在，伺服器管理員必須先移除（chattr -i），Imunify 才能清理檔案。",
+            "append_only": "檔案已設定僅能附加（append-only）旗標而遭鎖定，因此這次無法清理。如果旗標仍存在，伺服器管理員必須先移除（chattr -a），Imunify 才能清理檔案。",
+            "owner_root": "檔案屬於 root，而執行清理的使用者沒有存取權，因此這次無法清理。",
+            "owner_system": "檔案屬於系統帳號，而執行清理的使用者沒有存取權，因此這次無法清理。",
+            "owner_other_account": "檔案屬於其他帳號，而執行清理的使用者沒有存取權，因此這次無法清理。",
+            "mode_denied": "檔案權限不允許擁有者讀取，因此這次無法清理。"
+          }
+        },
+        "processDetails": {
+          "program": "PID {pid}：{exe}",
+          "pid": "PID {pid}",
+          "rule": "規則 {rule}：{description}",
+          "ruleOnly": "規則 {rule}",
+          "reason": "原因：{reason}",
+          "limit": "未停止：{limit}",
+          "fileGone": "檔案已刪除。",
+          "injectedCodeRemoved": "已從檔案中移除注入的程式碼；如果這是正常的工作或服務，請重新啟動。",
+          "cronLineDisabled": "已停用啟動它的 cron 工作。",
+          "rules": {
+            "R1": "該檔案本身就是正在執行的程式",
+            "R2": "允許的直譯器（shell、PHP、Python 或 Perl）開啟了該檔案",
+            "R3": "該檔案是命令列中指定的指令碼（PHP 8.0 或更早版本、Python、Perl）",
+            "R4": "該帳號的 PHP 工作程序開啟了該檔案",
+            "R5": "網頁伺服器回報該檔案是帳號工作程序正在執行的指令碼"
+          },
+          "reasons": {
+            "no_rule": "Imunify 不會停止這類程式（它只讀取了檔案）",
+            "deny_list": "該程式一律不會停止（網頁伺服器、系統服務或共用工作程序）",
+            "uid": "該程序以其他使用者的身分執行",
+            "not_hosting_account": "檔案擁有者不是主機帳號",
+            "write_only_handle": "該程序只寫入檔案",
+            "read_failed": "無法檢查該程序",
+            "no_pidfd": "伺服器核心無法安全地停止程序",
+            "could_not_freeze": "清理前無法暫停該程序",
+            "freeze_timeout": "清理時間過長，因此已恢復暫停的程序",
+            "released_after_restart": "程序暫停期間代理程式重新啟動，因此已恢復該程序",
+            "respawning": "該程序不斷重新啟動，因此已暫停對此檔案停止程序",
+            "file_not_cleaned": "檔案未清理",
+            "no_longer_matches": "該程序已不再執行此檔案",
+            "stop_cap": "單次清理中需要停止的程序過多"
+          },
+          "limits": {
+            "rule": "此伺服器未啟用對這類比對結果停止程序",
+            "gone": "檔案已刪除，而此伺服器未啟用在這種情況下停止程序",
+            "title": "該程序僅透過被截斷的程序標題與檔案產生關聯",
+            "relative": "該程序僅透過相對路徑的指令碼名稱與檔案產生關聯，可能指向其他檔案",
+            "stop_cap": "單次清理中需要停止的程序過多",
+            "LOG": "管理員選擇了「僅回報」"
+          }
+        },
+        "headers": {
+          "cause": "起因",
+          "date": "日期",
+          "event": "事件",
+          "eventTooltip": "依事件搜尋",
+          "initiator": "發起者",
+          "initiatorTooltip": "直接執行動作，或在「設定」中設定自動化行為而引發事件的使用者。",
+          "owner": "擁有者",
+          "ownerTooltip": "依擁有者搜尋",
+          "path": "路徑",
+          "pathTooltip": "依路徑搜尋"
+        },
+        "owner": "擁有者"
+      },
+      "menu": {
+        "cleanupRequestHistory": "清理申請歷史記錄",
+        "malwareHistory": "惡意軟體歷史記錄"
+      },
+      "title": "歷史記錄"
+    },
+    "my_imunify_payment_success_modal": {
+      "details": "付款成功，防護即將啟用。"
+    }
+  },
+  "utils": {
+    "experimentalLabel": "實驗性",
+    "addItemForm": {
+      "add": {
+        "Country": "新增國家／地區",
+        "IP": "新增 IP",
+        "Port": "新增連接埠",
+        "Rule": "新增規則",
+        "Account": "新增帳號"
+      },
+      "cancel": "取消",
+      "headers": {
+        "Country": "國家／地區",
+        "IP": "IP",
+        "Port": "連接埠",
+        "Rule": "規則",
+        "Account": "在隔離區新增帳號"
+      },
+      "open": "新增",
+      "addInline": {
+        "white": "加入白名單",
+        "black": "加入黑名單",
+        "drop": "加入封鎖清單"
+      }
+    },
+    "appState": {
+      "running": "執行中",
+      "stopped": "已停止"
+    },
+    "copyOnClick": {
+      "click": "按一下即可複製到剪貼簿",
+      "copied": "已成功複製到剪貼簿",
+      "manually": "複製到剪貼簿：\n選取後按 Cmd+C，再按 Enter"
+    },
+    "csf": {
+      "note": "請|使用 CSF|管理{listName, select, blocked_ports{連接埠} other{}}。",
+      "title": "停用 CSF 才能管理{listName, select, blocked_ports{連接埠} other{}}。"
+    },
+    "datepicker": {
+      "days": "天",
+      "hours": "小時",
+      "placeholder": "輸入有效時間"
+    },
+    "fileUploader": {
+      "attach": "附加檔案|或拖曳到這裡"
+    },
+    "inlineDatepicker": {
+      "remove": "移除",
+      "save": "儲存"
+    },
+    "modals": {
+      "confirm": {
+        "confirms": {
+          "cleanup": "是，清理",
+          "cleanup-all": "是，清理",
+          "delete": "是，刪除",
+          "delete-from-black": "是，從黑名單移除",
+          "delete-ip": "是，移除",
+          "delete-country": "是，移除",
+          "delete-selected": "是，移除",
+          "delete-from-white": "是，從白名單移除",
+          "delete-ip-from-port": "是，永久刪除",
+          "delete-port": "是，永久刪除",
+          "disable-av": "是，停用",
+          "disable-av-default": "是，對新使用者停用",
+          "disable-proactive": "是，停用主動防禦",
+          "disable-proactive-default": "是，對新使用者停用主動防禦",
+          "disable-webshield": "是，停用 WebShield",
+          "disable-webshield-default": "是，對新使用者停用 WebShield",
+          "done": "完成",
+          "enable-av": "是，啟用",
+          "enable-av-default": "是，為新使用者啟用",
+          "enable-proactive": "是，啟用主動防禦",
+          "enable-proactive-default": "是，為新使用者啟用主動防禦",
+          "enable-webshield": "是，啟用 WebShield",
+          "enable-webshield-default": "是，為新使用者啟用 WebShield",
+          "grant-full-access": "是，授予完整存取權",
+          "move-to-ignore": "是，加入忽略清單",
+          "new-features-management": "同意並切換",
+          "proactive-remove-from-ignore": "是，從忽略清單移除",
+          "quarantine-malicious": "是，加入隔離區",
+          "recheck": "是，移除並重新檢查",
+          "remove-full-access": "是，移除完整存取權",
+          "restore-from-backup": "是，從備份還原",
+          "restore-from-quarantine": "是，還原",
+          "restore-original": "是，還原",
+          "scope-to-group": "是，將範圍變更為群組",
+          "scope-to-local": "是，將範圍變更為本機",
+          "save": "儲存",
+          "scan-all": "是，全部掃描",
+          "to-black": "是，移至黑名單",
+          "to-white": "是，移至白名單",
+          "to-drop-group-scope": "是，移至黑名單（群組範圍）",
+          "to-black-group-scope": "是，移至黑名單（群組範圍）",
+          "to-white-group-scope": "是，移至白名單（群組範圍）",
+          "delete-ip-from-list": "是，從 IP 清單移除",
+          "add-to-black": "加入黑名單",
+          "add-to-drop": "加入封鎖清單",
+          "add-to-white": "加入白名單",
+          "add-to-drop-group-scope": "加入黑名單（群組範圍）",
+          "add-to-white-group-scope": "加入白名單（群組範圍）",
+          "scan-start": "是，開始掃描",
+          "scan-stop": "是，停止掃描",
+          "stop-all-scans": "是，停止所有掃描",
+          "release-and-send": "是，從隔離區放行",
+          "delete-emails": "是，刪除",
+          "delete-accounts": "是，清除所有郵件",
+          "reset-accounts": "是，重設為預設值",
+          "add-white-list": "是，加入白名單",
+          "remove-white-list": "是，從白名單移除",
+          "false-positive": "是，回報誤判",
+          "switch-back-to-imunify-feature-management": "確認",
+          "switch-to-plesk-service-plans": "確認",
+          "apply-patch": "是，套用修補",
+          "revert-patch": "是，還原修補",
+          "delete-uam-rule": "是，移除",
+          "delete-l7prot-rule": "是，移除"
+        },
+        "titles": {
+          "cleanup_2": "清理這些檔案中的惡意程式碼",
+          "cleanup": "清理惡意程式碼",
+          "cleanup-all": "清理所有檔案中的惡意程式碼",
+          "delete": "永久刪除",
+          "delete-ip": "移除 IP",
+          "delete-country": "移除國家／地區",
+          "delete-selected": "移除所選項目",
+          "delete-ip-from-list": "從 IP 清單中移除",
+          "delete-from-black": "從黑名單移除",
+          "delete-from-white": "從白名單移除",
+          "delete-ip-from-port": "永久刪除",
+          "delete-port": "永久刪除",
+          "disable-av": "停用惡意軟體清理",
+          "disable-av-default": "對新使用者停用惡意軟體清理",
+          "disable-proactive": "停用主動防禦",
+          "disable-proactive-default": "對新使用者停用主動防禦",
+          "disable-webshield": "停用 WebShield",
+          "disable-webshield-default": "對新使用者停用 WebShield",
+          "enable-av": "啟用惡意軟體清理",
+          "enable-av-default": "為新使用者啟用惡意軟體清理",
+          "enable-proactive": "啟用主動防禦",
+          "enable-proactive-default": "為新使用者啟用主動防禦",
+          "enable-webshield": "啟用 WebShield",
+          "enable-webshield-default": "為新使用者啟用 WebShield",
+          "grant-full-access": "授予完整存取權",
+          "move-to-ignore": "加入忽略清單",
+          "new-features-management": "新版功能管理",
+          "proactive-remove-from-ignore": "從忽略清單中移除",
+          "quarantine-malicious": "下列檔案將移至隔離區。此動作可能會損壞網站或伺服器。確定要繼續嗎？",
+          "recheck": "從忽略清單移除並重新檢查",
+          "remove-full-access": "移除完整存取權",
+          "restore-from-backup": "從備份還原",
+          "restore-from-quarantine": "從隔離區還原",
+          "restore-original": "還原清理前建立的複本（可能受感染）",
+          "scan-all": "掃描所有使用者的檔案",
+          "scope-to-group": "將範圍變更為群組",
+          "scope-to-local": "將範圍變更為本機",
+          "to-black": "移至黑名單",
+          "to-white": "移至白名單",
+          "to-drop-group-scope": "移至黑名單（群組範圍）",
+          "to-black-group-scope": "移至黑名單（群組範圍）",
+          "to-white-group-scope": "移至白名單（群組範圍）",
+          "add-to-black": "加入黑名單",
+          "add-to-drop": "加入封鎖清單",
+          "add-to-white": "加入白名單",
+          "add-to-drop-group-scope": "加入黑名單（群組範圍）",
+          "add-to-black-group-scope": "加入黑名單（群組範圍）",
+          "add-to-white-group-scope": "加入白名單（群組範圍）",
+          "false-positive": "回報誤判",
+          "scan-start": "開始使用者掃描",
+          "scan-stop": "停止使用者掃描",
+          "stop-all-scans": "要停止所有掃描嗎？",
+          "release-and-send": "確認從隔離區放行",
+          "delete-emails": "確認永久刪除",
+          "delete-accounts": "確認清除所有郵件",
+          "reset-accounts": "確認重設帳號設定",
+          "add-white-list": "確認加入白名單",
+          "remove-white-list": "確認從白名單移除",
+          "switch-to-plesk-service-plans": "要使用 Plesk 服務方案管理功能嗎？",
+          "switch-back-to-imunify-feature-management": "確認切換回 Imunify 功能管理",
+          "apply-patch": "確認套用修補",
+          "revert-patch": "確認還原修補",
+          "delete-uam-rule": "移除受攻擊模式規則",
+          "delete-l7prot-rule": "移除速率限制規則"
+        },
+        "descriptions": {
+          "stop-all-scans": "{count, plural, =0{將停止目前的掃描。佇列中沒有會被捨棄的掃描。} other{將停止目前的掃描，並捨棄佇列中的 # 個掃描。}}",
+          "delete-uam-rule": "要移除 {name} 的受攻擊模式規則嗎？",
+          "delete-l7prot-rule": "要移除速率限制規則 {name} 嗎？",
+          "release-and-send": "要從隔離區放行電子郵件嗎？\n電子郵件將寄送給下列收件者：",
+          "delete-emails": "要永久刪除電子郵件嗎？",
+          "delete-accounts": "要永久刪除帳號嗎？",
+          "reset-accounts": "要將 {name} 的設定重設為預設值嗎？",
+          "scan-all": "視檔案數量而定，可能需要一段時間。您可以調整\n效能相關的設定選項，以達到最佳效能。",
+          "add-white-list": "要將 {name} \n加入白名單嗎？",
+          "remove-white-list": "要將 {name} \n 從白名單移除嗎？",
+          "switch-to-plesk-service-plans": "切換後，一般使用者的掃描與清理權限將由 Plesk 服務方案中的權限控制。"
+        }
+      },
+      "content": {
+        "cancel": "取消",
+        "confirm": "確認",
+        "skip": "略過"
+      },
+      "fileViewer": {
+        "shownFirst": "顯示檔案的前 {size}KB。",
+        "title": "檢視 {path}"
+      },
+      "myImunifyUpsell": {
+        "modalTitle": "如何清理？",
+        "protectionEnabledLabel": "防護已啟用",
+        "protectionDisabledLabel": "防護已停用",
+        "current": "目前方案",
+        "buyNow": "立即購買",
+        "manualCleanup": {
+          "title": "必須手動移除惡意軟體",
+          "item_1": "偵測惡意軟體與感染",
+          "item_2": "偵測零時差漏洞",
+          "item_3": "需要手動清理惡意軟體",
+          "item_4": "不封鎖零時差漏洞攻擊"
+        },
+        "risks": {
+          "title": "必須手動移除惡意軟體",
+          "item_1": "流量遭竊取",
+          "item_2": "信譽受損",
+          "item_3": "資料遭竊",
+          "item_4": "SEO 排名遭懲罰",
+          "item_5": "服務中斷",
+          "item_6": "法律問題",
+          "item_7": "失去使用者信任",
+          "item_8": "財務損失",
+          "item_9": "安全漏洞"
+        },
+        "autoCleanup": {
+          "title": "自動移除惡意軟體並持續防護",
+          "item_1": "立即自動清理最近在您網站上偵測到的惡意軟體",
+          "item_2": "即時偵測並清理惡意軟體",
+          "item_3": "自動封鎖零時差威脅",
+          "item_4": "不需要手動處理",
+          "item_5": "主動防禦不斷演變的威脅"
+        },
+        "benefits": {
+          "title": "優點",
+          "item_1": "節省時間與金錢",
+          "item_2": "避免流量損失",
+          "item_3": "維護信譽",
+          "item_4": "保護使用者資料",
+          "item_5": "維持 SEO 排名",
+          "item_6": "確保服務不中斷",
+          "item_7": "避免法律問題",
+          "item_8": "建立使用者信任",
+          "item_9": "避免財務損失",
+          "item_10": "提升整體安全性"
+        }
+      }
+    },
+    "refresher": {
+      "autoRefresh": "自動重新整理",
+      "view": "檢視"
+    },
+    "table": {
+      "columnContent": {
+        "actions": "動作"
+      },
+      "noResultFound": "找不到結果",
+      "noResultInLocal": "在本機 IP 清單中找不到結果，但雲端有符合的項目，請見上方",
+      "selectAllCheckbox": "全選",
+      "selectedItems": "{count, plural, =0{} other{已選擇：# 個項目}}",
+      "widgets": {
+        "content": {
+          "countrySearch": {
+            "placeholder": "輸入國家／地區",
+            "title": "國家／地區"
+          },
+          "fields": {
+            "title": "欄位"
+          },
+          "ipSearch": {
+            "placeholder": "輸入 IP",
+            "title": "IP"
+          },
+          "list": {
+            "title": "清單",
+            "values": {
+              "black": "黑名單",
+              "drop": "封鎖",
+              "gray": "灰名單",
+              "captcha": "灰名單",
+              "white": "白名單",
+              "splashscreen": "SplashScreen"
+            }
+          },
+          "by_domain": {
+            "title": "網域",
+            "values": {
+              "all": "全部"
+            }
+          },
+          "purpose": {
+            "title": "清單",
+            "values": {
+              "drop": "封鎖",
+              "captcha": "灰名單",
+              "white": "白名單",
+              "splashscreen": "SplashScreen"
+            }
+          },
+          "type": {
+            "title": "類型",
+            "values": {
+              "all": "所有項目",
+              "ip": "僅 IP",
+              "country": "僅國家／地區"
+            }
+          },
+          "maliciousStatus": {
+            "title": "狀態"
+          },
+          "search": {
+            "placeholder": "搜尋",
+            "title": "搜尋"
+          },
+          "switcher": {
+            "title": "切換開關"
+          },
+          "timeframe": {
+            "title": "時間範圍",
+            "values": {
+              "10m": "最近 10 分鐘",
+              "1h": "最近 1 小時",
+              "24h": "最近 24 小時",
+              "30d": "最近 30 天",
+              "30m": "最近 30 分鐘",
+              "4h": "最近 4 小時",
+              "7d": "最近 7 天",
+              "today": "今天",
+              "yesterday": "昨天"
+            }
+          }
+        },
+        "limit": {
+          "limitPageSize": "每頁項目數："
+        }
+      }
+    }
+  },
+  "validators": {
+    "domainNotInList": "請從清單中選擇網域。",
+    "uamDomainWildcard": "請輸入現有的網域或其萬用字元：*.example.com 或 .example.com。",
+    "l7protDomain": "請輸入您的網域或其萬用字元：*.example.com 或 .example.com。",
+    "l7protIps": "請輸入有效的 IP 位址或網路，並以逗號分隔。",
+    "l7protLimit": "請輸入數字，可加上 k 或 m 後綴，例如 300 或 10k。",
+    "l7protTimeframe": "請輸入 10s 至 12h 的時間長度，例如 30s、5m 或 1h。",
+    "fieldRequired": "此欄位為必填。",
+    "pattern": "格式無效。",
+    "country": "國家／地區不存在。",
+    "domains": "網域清單無效。",
+    "email": "電子郵件地址無效。",
+    "emails": "請指定有效的電子郵件地址",
+    "fileSize": "{count, plural, other{檔案}} {files} 無法上傳，因為大小超過 {maxSize}MB",
+    "integer": "必須為整數。",
+    "ipWithCIDR": "網路位址無效。",
+    "listOfIP": "IP 位址清單無效。",
+    "listOfServerId": "清單中有無效的伺服器金鑰：{ids}。",
+    "max": "必須小於或等於 {max}。",
+    "maxFiles": "檔案數量上限為 {size}",
+    "min": "必須大於或等於 {min}。",
+    "maxlength": "長度必須小於或等於 {requiredLength}。",
+    "minlength": "長度必須大於或等於 {requiredLength}。",
+    "partOfIP": "IP 位址片段無效。",
+    "pathToFile": "路徑無效。",
+    "absolutePath": "路徑必須是絕對路徑",
+    "required": "{what, select, script{至少一個指令碼} backup_system{備份系統} country{國家／地區} default_action{預設動作} description{說明} message{訊息} destination{目的地} email{電子郵件} integer{整數} ip{IP} key{金鑰} password{密碼} path{路徑} plugin{外掛} port{連接埠} protocol{通訊協定} rule_id{規則 ID} subject{主旨} username{使用者名稱} emails{電子郵件} domain{網域} limit{限制} timeframe{時間範圍} other{}}為必填。",
+    "serverId": "請指定有效的伺服器金鑰。",
+    "listOfIntegers": "清單中有無效的值：{invalid}。",
+    "matDatepickerParse": "日期無效",
+    "matStartDateInvalid": "日期無效",
+    "matEndDateInvalid": "結束日期無效",
+    "accountNotFound": "找不到帳號。"
+  },
+  "widgets": {
+    "scanId": "掃描 ID",
+    "user": "使用者"
+  },
+  "installation": {
+    "tabs": {
+      "features": "功能",
+      "log": "安裝記錄"
+    },
+    "status": {
+      "stopped": "已停止",
+      "retry": "重試"
+    },
+    "cancelled": {
+      "messageText": "安裝已取消",
+      "hint": {
+        "retry": "請修正顯示的問題，再使用「重試」按鈕重新開始安裝。",
+        "support": "如果仍然失敗，請聯絡我們的|支援團隊|。"
+      }
+    },
+    "log": {
+      "title": "安裝詳細資料如下：",
+      "titleStopped": "安裝已取消。詳細資料如下："
+    },
+    "proactive": {
+      "title": "主動防禦",
+      "text": "Imunify360 的主動防禦可保護網站免於零時差攻擊，連掃描程式無法偵測的惡意軟體也能阻擋。它會即時辨識 Linux 網頁伺服器上的攻擊，並自動、零延遲地封鎖可能有害的執行。\n\n 主動防禦採用獨特的方式辨識安全風險：分析指令碼的行為，而不是程式碼的內容。"
+    },
+    "reputation": {
+      "title": "網站信譽監控",
+      "text": "我們會分析您的網站或 IP 是否被列入任何黑名單，並在發現時通知您。網站信譽非常重要。例如，如果您的網站因散布惡意軟體而被列入 Google 黑名單，就會從 Google 搜尋結果中移除，可能對業務造成重大打擊。如果您因寄送垃圾郵件而被列入 RBL 清單，寄給客戶的電子郵件可能無法送達。如果沒有主動監控網站信譽，您可能過了幾週甚至幾個月才發現被列入黑名單，屆時問題可能已難以挽回。"
+    },
+    "malware": {
+      "title": "惡意軟體掃描程式",
+      "text": "偵測各種類型的惡意檔案，包括後門程式、Web Shell、病毒、駭客工具、「黑帽 SEO」指令碼、釣魚頁面等。\n\n 偵測到惡意軟體時，一鍵即可自動移除。進階的檔案反混淆技術可偵測嵌入檔案中的加密惡意程式碼，其中超過 97% 可自動清理。"
+    },
+    "firewall": {
+      "title": "進階防火牆",
+      "text": "Imunify360 提供進階防火牆防護，運用群體免疫與人工智慧偵測新威脅，保護所有執行此軟體的伺服器。防火牆可防禦暴力破解攻擊、DoS 攻擊與連接埠掃描。\n\n 防火牆與 mod_security 網頁應用程式防火牆緊密整合，大幅提升防護效果。搭配 WAF，我們可以在大多數網頁應用程式攻擊開始之前就加以阻擋。同時採用進階的 SplashScreen 系統減少誤判，確保正常客戶可以存取您的網站。"
+    },
+    "patch": {
+      "title": "修補管理",
+      "subtitle1": "免重新開機的安全核心",
+      "subtitle2": "Hardened PHP",
+      "text1": "免重新開機的安全核心由 KernelCare 提供技術，可自動修補核心，不需要重新啟動伺服器，藉此維護伺服器安全。其代理程式每四小時檢查一次新的修補，並自動套用到執行中的伺服器，不影響效能。KernelCare 會讓您的核心保持最新，協助您避免災難性事故。",
+      "text2": "Hardened PHP 可針對已知漏洞修補所有 PHP 版本，確保網頁伺服器的安全，讓您可以執行任何版本的 PHP，不必為了配合新版本而更新程式。"
+    },
+    "start": {
+      "logoDescription": "適用於 Linux 伺服器的完整多層式網頁伺服器安全平台。",
+      "title": "已準備好安裝產品。",
+      "subtitle": "整個過程可能需要幾分鐘。",
+      "checkbox": "我已閱讀並接受|條款與條件。|",
+      "buttonText": "安裝",
+      "note": "注意：",
+      "noteDescription": "安裝完成之前，請勿解除安裝 Imunify360 擴充功能，或將伺服器重新開機／關機。",
+      "support": "Imunify 客戶支援"
+    },
+    "downgrade": {
+      "logoDescription": "正在切換至 ImunifyAV（免費版）。部分功能將會停用。"
+    },
+    "dashboard": {
+      "title": "Imunify360 儀表板",
+      "text": "您可以從控制台進入 Imunify360 儀表板，以圖表與熱度圖查看安全事件。\n \n 這是分析過去一天、一週或一個月內所發生事件的好方法。"
+    },
+    "textForUser": "Imunify 尚未安裝完成。請等待幾分鐘後重新載入頁面。",
+    "statusMessage": "安裝中…"
+  },
+  "stoppedService": {
+    "title": "Imunify 代理程式未執行",
+    "message": "請依照",
+    "guide": "疑難排解指南",
+    "or": "處理，或",
+    "support": "聯絡支援團隊"
+  },
+  "reload-page": "您所做的變更可能不會儲存。",
+  "emails": {
+    "title": "電子郵件",
+    "warnings": {
+      "any": "發生錯誤，請再試一次",
+      "internal": "批次{type, select, release{放行} delete{刪除} other{ {type} }}失敗",
+      "release": "帳號 {name} 已超過每小時放行上限",
+      "honestResultWarning": "{total} 封郵件中有 {successItemCount} 封已{type, select, release{放行} delete{刪除} other{處理}} \n {total} 封郵件中有 {failItemCount} 封無法{type, select, release{放行} delete{刪除} other{處理}}，請再試一次 "
+    },
+    "headers": {
+      "activity-monitor": "活動監控",
+      "quarantine": "隔離區",
+      "statistic": "統計資料",
+      "settings": "設定"
+    },
+    "quarantine": {
+      "tooltips": {
+        "reasons": {
+          "spam": "垃圾郵件",
+          "ratelimit": "速率限制",
+          "malware": "惡意軟體",
+          "malwareVerdicts": "惡意軟體：{verdicts}"
+        }
+      },
+      "actions": {
+        "delete": "刪除",
+        "releaseAndSend": "放行並寄送",
+        "view": "檢視電子郵件"
+      },
+      "headers": {
+        "account": "帳號",
+        "received-date": "收件日期",
+        "sender": "寄件者（From）",
+        "recipients": "收件者",
+        "reasons": "原因",
+        "scriptPath": "PHP 指令碼路徑",
+        "any": "任何欄位",
+        "emailDirection": "類型",
+        "subject": "主旨"
+      },
+      "widgets": {
+        "search-by": "搜尋條件",
+        "emailDirection": {
+          "title": "郵件類型",
+          "in": "傳入郵件",
+          "out": "傳出郵件",
+          "unknown": "已隔離的電子郵件"
+        }
+      },
+      "viewEmail": {
+        "from": "寄件者",
+        "receivedDate": "收件日期",
+        "recipients": "收件者",
+        "subject": "主旨",
+        "tabs": {
+          "body": "內文",
+          "header": "標頭",
+          "plain": "純文字"
+        }
+      },
+      "filters": {
+        "title": "進階搜尋",
+        "searchButton": "搜尋",
+        "receivedDateFrom": "收件日期起",
+        "receivedDateTo": "收件日期迄",
+        "start-date": "開始日期",
+        "reason": "原因",
+        "end-date": "結束日期"
+      }
+    },
+    "settings": {
+      "tableAction": "帳號設定",
+      "personIcon": "自訂值",
+      "headers": {
+        "account": "帳號",
+        "limit": "儲存容量 (MB)",
+        "usedSpace": "已用空間 (MB)",
+        "releasesLimit": "放行上限",
+        "incomingFiltration": "傳入郵件過濾",
+        "state": "狀態",
+        "details": "詳細資料"
+      },
+      "actions": {
+        "purgeAccount": "清除隔離區",
+        "resetToDefault": "重設為預設值",
+        "updateLimit": "更新限制",
+        "releasesLimit": "更新放行上限"
+      },
+      "form": {
+        "formGroup": "全域設定",
+        "title": {
+          "incoming_filtration_enabled": "預設行為",
+          "totalSpace": "隔離區總空間 (MB)",
+          "accountLimit": "更新 {type} 限制",
+          "limitGroup": "預設限制",
+          "quarantineGroup": "隔離區",
+          "incomingGroup": "傳入郵件過濾",
+          "accountSpace": "每個帳號的隔離區空間 (MB)",
+          "serverLimit": "伺服器（所有帳號）",
+          "accountField": "針對帳號",
+          "senderLimit": "針對寄件者（電子郵件）",
+          "releasesLimit": "放行上限",
+          "limitBytes": "儲存容量 (MB)",
+          "scriptLimit": "針對 PHP 指令碼",
+          "domainLimit": "針對網域",
+          "limitMode": {
+            "title": "寄件者限制",
+            "recipients": "依收件者數量套用限制",
+            "emails": "依電子郵件數量套用限制"
+          }
+        }
+      }
+    },
+    "activityMonitor": {
+      "pageTitle": "傳出郵件",
+      "headers": {
+        "sender": "寄件者物件",
+        "sent_out": "正常郵件（HAM）／已寄出",
+        "limit": "限制（每小時）",
+        "is_whitelisted": "已列入白名單",
+        "spam": "已隔離",
+        "actions": "動作",
+        "domains": "網域",
+        "emails": "寄件者",
+        "scripts": "指令碼",
+        "any": "任何欄位"
+      },
+      "advancedSearch": {
+        "accountName": "帳號",
+        "email": "寄件者地址",
+        "domain": "網域",
+        "any": "任何欄位",
+        "script": "指令碼"
+      },
+      "actions": {
+        "whiteListSender": "將寄件者加入白名單",
+        "removeWhiteList": "從白名單移除",
+        "goToQuarantine": "前往隔離區",
+        "updateSenderLimit": "更新寄件者限制"
+      },
+      "updateLimitModal": {
+        "sliderTitle": "啟用限制",
+        "inputTitle": "限制值",
+        "confirmButton": "設定"
+      },
+      "refresh": "重新整理",
+      "notSetLimit": "未設定限制"
+    },
+    "statistics": {
+      "pageTitle": "傳入統計資料",
+      "pageTitles": {
+        "outgoing": "傳出統計資料",
+        "incoming": "傳入統計資料"
+      },
+      "headers": {
+        "accountName": "帳號名稱",
+        "date": "收件日期",
+        "ham": "正常郵件",
+        "spam": "垃圾郵件",
+        "total": "總計"
+      }
+    }
+  }
+}

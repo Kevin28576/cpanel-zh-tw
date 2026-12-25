@@ -1,6 +1,6 @@
 #!/bin/bash
 # cPanel 更新（upcp）完成後自動執行：
-#   1. 重新套用 Meridian 繁中、語言選單名稱、「試用 Meridian」彈窗三項修改
+#   1. 重新套用 Meridian 繁中、語言選單名稱、「試用 Meridian」彈窗、Imunify360 繁中四項修改
 #   2. 執行 check-upstream.sh：官方有新增／修改字串，或上面的腳本因為官方改了寫法而失敗，就在 GitHub 開 PR
 # 由 scripts/install-update-hook.sh 註冊成 cPanel 的 System::upcp（post）掛勾，不需要手動執行。
 # 結果寫在 /var/log/cpanel-zh-tw.log。不論成功或失敗都回傳 0，不會影響 cPanel 更新本身。
@@ -14,7 +14,7 @@ trap 'rm -f "$STATUS"' EXIT
 
 {
   echo "== $(date '+%F %T') cPanel 更新完成（$(cat /usr/local/cpanel/version 2>/dev/null)），重新套用繁中修改"
-  for s in meridian/apply-zh-tw.sh scripts/apply-locale-names.sh scripts/apply-meridian-promo.sh; do
+  for s in meridian/apply-zh-tw.sh scripts/apply-locale-names.sh scripts/apply-meridian-promo.sh imunify/apply-zh-tw.sh; do
     echo "-- $s"
     out="$(bash "$REPO/$s" 2>&1)"; rc=$?
     echo "$out"

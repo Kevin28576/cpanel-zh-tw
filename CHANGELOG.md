@@ -2,6 +2,19 @@
 
 版本號格式：`v<對應的 cPanel 版本>-<修訂次數>`。
 
+## v138.0.37-3 — 2026-12-26
+
+對應 cPanel & WHM 138.0.37、Imunify360 介面 8.16.0。
+
+### Imunify360 / ImunifyAV（新增）
+- 官方只有簡體中文，並把繁中使用者直接導到簡體。新增臺灣用語的繁中翻譯（2,210 條，從英文重新翻譯），WHM、Jupiter、Meridian 都適用。
+- `imunify/apply-zh-tw.sh`：加上繁中語言檔與日期格式，把 `zh_tw` 指向繁中；`--remove` 可還原成官方原檔。
+- 官方新增、還沒翻譯的字串會顯示英文，不會變成簡體。
+
+### 其他
+- `scripts/install-update-hook.sh`：另外註冊 dnf 掛勾，Imunify 介面套件更新後立刻重新套用。已安裝過掛勾的主機要重新執行一次。
+- `scripts/check-upstream.sh`：自動 PR 也會列出 Imunify360 新增、修改、刪除的字串。
+
 ## v138.0.37-2 — 2026-12-19
 
 對應 cPanel & WHM 138.0.37，翻譯沒有變動。
