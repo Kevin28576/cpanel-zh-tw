@@ -17,6 +17,7 @@
 
 | 版本 | 對應 cPanel | 說明 |
 |---|---|---|
+| [v138.0.46-2](CHANGELOG.md) | 138.0.46 | 修正官方變更檢查把已翻譯的外掛字串誤報成新增 |
 | [v138.0.46-1](CHANGELOG.md) | 138.0.46 | 新增 138.0.46 的 10 條字串翻譯 |
 | [v138.0.37-3](CHANGELOG.md) | 138.0.37 | 新增 Imunify360 繁體中文 |
 | [v138.0.36-3](CHANGELOG.md) | 138.0.36 | 「密碼&安全性」等 16 條譯文改用中文連接詞 |
@@ -49,6 +50,12 @@
 
 1. 先到 WHM「**Locales → Locale XML Download**」下載目前的 `zh_tw.xml` 留作備份（要還原時上傳這份即可）。
 2. 到「**Locales → Locale XML Upload**」上傳本倉庫的 `whm/zh_tw.xml`。
+
+已經在伺服器上取得本倉庫（第 2 步）的話，也可以改用指令匯入，效果相同：
+
+```bash
+/usr/local/cpanel/scripts/locale_import --import=/root/cpanel-zh-tw/whm/zh_tw.xml
+```
 
 > XML 裡同一條字串會出現在好幾個區塊。繁中翻譯寫在 `zh_tw.yaml` 與 `/var/cpanel/locale.local/zh_tw.yaml` 兩個區塊，
 > 自己修改時兩個都要改，否則會被本機自訂區塊的舊值蓋掉。

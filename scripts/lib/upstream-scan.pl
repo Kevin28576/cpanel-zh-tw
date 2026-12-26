@@ -86,6 +86,18 @@ my $have_base = defined $base_mer && defined $base_whm;
 my $bm = $have_base ? JSON::PP->new->utf8->decode($base_mer) : {};
 my %bw = $have_base ? map { $_ => 1 } grep { length } split /\n/, $base_whm : ();
 
+# 匯入 whm/zh_tw.xml 時，cPanel 會把裡面的外掛字串以空白值寫進 en.yaml 與 pending.yaml。
+# 這些字串倉庫已經有譯文，不是官方新增的，不列入報告，也不寫進新的基準線。
+if ( $have_base && defined( my $xml = slurp("$o{repo}/whm/zh_tw.xml") ) ) {
+    my %ent = ( amp => '&', lt => '<', gt => '>', quot => '"', apos => "'" );
+    while ( $xml =~ m{<item key="([^"]*)">[^<]+</item>}g ) {
+        my $k = $1;
+        $k =~ s/&(amp|lt|gt|quot|apos);/$ent{$1}/g;
+        my $id = h($k);
+        delete $whm{$id} unless $bw{$id};
+    }
+}
+
 my ( @added, @changed, @removed, @newfiles );
 for my $f ( sort keys %cur ) {
     push @newfiles, $f if $have_base && !$bm->{$f};
